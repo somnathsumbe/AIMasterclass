@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-03",
   "description": "AI Masterclass tool manifest. Each tool is stored in an independent JSON file.",
   "tools": [
     {
@@ -110,6 +110,21 @@
       "status": "active",
       "mark": "G",
       "color": "violet"
+    },
+    {
+      "id": "AI-009",
+      "name": "ChatGPT – Data Analyst",
+      "slug": "data-analyst-chatgpt",
+      "category": "Data Analytics",
+      "classTitle": "Data Analyst using ChatGPT",
+      "lectureNumber": 11,
+      "lectureDate": "2026-12-03",
+      "questionCount": 8,
+      "officialUrl": "https://chatgpt.com/",
+      "file": "data/tools/data-analyst-chatgpt.json",
+      "status": "draft",
+      "mark": "DA",
+      "color": "indigo"
     }
   ]
 }
