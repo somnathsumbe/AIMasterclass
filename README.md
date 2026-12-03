@@ -21,7 +21,7 @@ https://somnathsumbe.github.io/AIMasterclass/
 
 ## Included AI tools
 
-The library currently contains 9 tools:
+The library currently contains 10 tools:
 1. ChatGPT
 2. Google Gemini
 3. Perplexity AI
@@ -31,6 +31,7 @@ The library currently contains 9 tools:
 7. AI Voice Generation
 8. Gamma AI & ChatGPT
 9. ChatGPT – Data Analyst
+10. NotebookLM
 
 ## Run locally
 
