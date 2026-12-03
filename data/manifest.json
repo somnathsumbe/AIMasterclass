@@ -118,11 +118,11 @@
       "category": "Data Analytics",
       "classTitle": "Data Analyst using ChatGPT",
       "lectureNumber": 11,
-      "lectureDate": "2026-12-03",
+      "lectureDate": "2026-12-02",
       "questionCount": 8,
       "officialUrl": "https://chatgpt.com/",
       "file": "data/tools/data-analyst-chatgpt.json",
-      "status": "draft",
+      "status": "active",
       "mark": "DA",
       "color": "indigo"
     }
