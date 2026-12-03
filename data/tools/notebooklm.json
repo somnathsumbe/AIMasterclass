@@ -1,0 +1,192 @@
+{
+  "id": "AI-010",
+  "toolName": "NotebookLM",
+  "category": "AI Research & Knowledge Assistant",
+  "classTitle": "Introduction to NotebookLM",
+  "lectureNumber": 1,
+  "lectureDate": "2026-12-03",
+  "officialUrl": "https://notebooklm.google.com/",
+  "description": "NotebookLM हे Google चे AI आधारित Research आणि Knowledge Assistant आहे. यामध्ये PDF, Documents, Website Links आणि YouTube Sources वापरून माहिती समजून घेता येते. दिलेल्या Sources वर आधारित Summary, Questions & Answers, Audio Overview, Video Overview, Mind Maps, Flashcards आणि इतर अभ्यास साहित्य तयार करता येते.",
+  "usage": "NotebookLM चा वापर विद्यार्थ्यांना अभ्यासासाठी, शिक्षकांना शिकवण्यासाठी, ऑफिसमधील Documents समजून घेण्यासाठी, Research करण्यासाठी, मोठ्या PDF मधून माहिती शोधण्यासाठी आणि विविध Documents मधील माहितीची तुलना करण्यासाठी करता येतो.",
+  "questions": [
+    {
+      "id": "Q-001",
+      "question": "NotebookLM म्हणजे काय?",
+      "answer": "NotebookLM हे Google चे AI आधारित Research आणि Knowledge Assistant आहे. ते आपल्या Documents मधील माहिती समजून घेण्यास मदत करते.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-002",
+      "question": "NotebookLM ची अधिकृत Website कोणती आहे?",
+      "answer": "NotebookLM ची अधिकृत Website https://notebooklm.google.com/ आहे.",
+      "marks": 1,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-003",
+      "question": "NotebookLM मध्ये Sources म्हणजे काय?",
+      "answer": "आपण NotebookLM मध्ये Upload केलेले PDF, Documents, Website Links आणि YouTube Links यांना Sources म्हणतात.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-004",
+      "question": "NotebookLM मध्ये PDF Upload करता येते का?",
+      "answer": "होय. NotebookLM मध्ये PDF Upload करून त्यातील माहिती समजून घेता येते आणि Summary तयार करता येते.",
+      "marks": 1,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-005",
+      "question": "NotebookLM मध्ये Documents वर आधारित प्रश्न विचारता येतात का?",
+      "answer": "होय. Upload केलेल्या Documents मधील माहितीवर आधारित प्रश्न विचारता येतात आणि उत्तरे मिळवता येतात.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-006",
+      "question": "NotebookLM आणि ChatGPT यामध्ये मुख्य फरक काय आहे?",
+      "answer": "ChatGPT विविध विषयांवर उत्तर देऊ शकते. NotebookLM मुख्यतः आपण दिलेल्या Sources मधील माहिती समजून घेऊन उत्तर देते.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "Q-007",
+      "question": "NotebookLM मध्ये Summary म्हणजे काय?",
+      "answer": "मोठ्या Document मधील महत्त्वाची माहिती थोडक्यात आणि सोप्या भाषेत समजावून सांगणे म्हणजे Summary.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-008",
+      "question": "Audio Overview म्हणजे काय?",
+      "answer": "Audio Overview हे Sources मधील माहितीचे AI तयार केलेले Audio स्वरूपातील स्पष्टीकरण आहे. यामुळे ऐकून माहिती समजून घेता येते.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-009",
+      "question": "Video Overview म्हणजे काय?",
+      "answer": "Video Overview हे उपलब्ध सुविधेनुसार Sources मधील माहितीचे Video स्वरूपातील सादरीकरण तयार करण्यास मदत करते.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "Q-010",
+      "question": "NotebookLM मध्ये Slide Deck तयार करता येते का?",
+      "answer": "होय. उपलब्ध सुविधेनुसार Sources मधील माहिती वापरून Slide Deck तयार करता येते.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-011",
+      "question": "Mind Map म्हणजे काय?",
+      "answer": "एखाद्या विषयातील मुख्य मुद्दे आणि त्यांच्यातील संबंध Diagram स्वरूपात दाखवणे म्हणजे Mind Map.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-012",
+      "question": "NotebookLM मधील Flashcards चा उपयोग काय?",
+      "answer": "Flashcards च्या मदतीने प्रश्न आणि उत्तरे तयार करून अभ्यास आणि Revision करता येते.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-013",
+      "question": "NotebookLM मध्ये Quiz तयार करता येते का?",
+      "answer": "होय. उपलब्ध सुविधेनुसार दिलेल्या Sources वर आधारित Quiz तयार करून स्वतःची तयारी तपासता येते.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-014",
+      "question": "NotebookLM मध्ये Infographics चा उपयोग काय?",
+      "answer": "Infographics च्या मदतीने महत्त्वाची माहिती चित्रे, आकृत्या आणि मुद्द्यांच्या स्वरूपात समजण्यास सोपी करता येते.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "Q-015",
+      "question": "NotebookLM मध्ये दोन Documents ची तुलना करता येते का?",
+      "answer": "होय. दोन किंवा अधिक Documents मधील माहितीची तुलना करून समान मुद्दे आणि फरक शोधता येतात.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "Q-016",
+      "question": "मोठ्या PDF मधून विशिष्ट माहिती कशी शोधता येते?",
+      "answer": "PDF Upload करून त्यातील आवश्यक माहितीबद्दल प्रश्न विचारावा. NotebookLM संबंधित माहिती शोधून उत्तर देण्यास मदत करते.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "Q-017",
+      "question": "NotebookLM चा विद्यार्थ्यांना काय फायदा होतो?",
+      "answer": "विद्यार्थ्यांना Notes, Summary, प्रश्नोत्तरे, Flashcards आणि Revision साहित्य तयार करण्यास मदत होते.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-018",
+      "question": "शिक्षक NotebookLM चा वापर कसा करू शकतात?",
+      "answer": "शिक्षक अभ्यासक्रमातील Documents वापरून Notes, Quiz, प्रश्नोत्तरे आणि शिकवण्यासाठी आवश्यक साहित्य तयार करू शकतात.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-019",
+      "question": "ऑफिसच्या कामासाठी NotebookLM कसा उपयोगी आहे?",
+      "answer": "ऑफिसमधील Reports, Policies आणि Documents समजून घेण्यासाठी, Summary तयार करण्यासाठी आणि माहिती शोधण्यासाठी NotebookLM उपयोगी आहे.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "Q-020",
+      "question": "NotebookLM मध्ये YouTube Video चा वापर करता येतो का?",
+      "answer": "होय. समर्थित Public YouTube Video Link Source म्हणून जोडून त्यातील उपलब्ध माहितीचा अभ्यास करता येतो.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "Q-021",
+      "question": "NotebookLM वापरून Union Budget चे Analysis करता येते का?",
+      "answer": "होय. Union Budget ची PDF Upload करून महत्त्वाच्या योजना, खर्च, उत्पन्न आणि इतर मुद्द्यांचे Analysis करता येते.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "Q-022",
+      "question": "NotebookLM मध्ये Prompt म्हणजे काय?",
+      "answer": "NotebookLM ला एखादे काम करण्यासाठी दिलेली सूचना किंवा प्रश्न म्हणजे Prompt.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-023",
+      "question": "NotebookLM मध्ये चांगला Prompt कसा लिहावा?",
+      "answer": "Prompt स्पष्ट आणि मुद्देसूद लिहावा. कोणत्या Document मधून माहिती हवी आहे आणि उत्तर कोणत्या स्वरूपात हवे आहे हे सांगावे.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "Q-024",
+      "question": "NotebookLM मधील उत्तरांची पडताळणी का करावी?",
+      "answer": "AI कडून कधी कधी चुकीची किंवा अपूर्ण माहिती मिळू शकते. त्यामुळे उत्तरातील Sources आणि मूळ Document तपासणे आवश्यक आहे.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "Q-025",
+      "question": "NotebookLM वापरताना कोणती काळजी घ्यावी?",
+      "answer": "महत्त्वाची माहिती तपासून वापरावी. गोपनीय किंवा वैयक्तिक Documents Upload करण्यापूर्वी Privacy आणि Data Security चा विचार करावा.",
+      "marks": 2,
+      "difficulty": "Medium"
+    }
+  ],
+  "certificateUrl": "",
+  "status": "active",
+  "mark": "N",
+  "color": "teal"
+}
