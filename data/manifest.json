@@ -125,6 +125,21 @@
       "status": "active",
       "mark": "DA",
       "color": "indigo"
+    },
+    {
+      "id": "AI-010",
+      "name": "NotebookLM",
+      "slug": "notebooklm",
+      "category": "AI Research & Knowledge Assistant",
+      "classTitle": "Introduction to NotebookLM",
+      "lectureNumber": 1,
+      "lectureDate": "2026-12-03",
+      "questionCount": 25,
+      "officialUrl": "https://notebooklm.google.com/",
+      "file": "data/tools/notebooklm.json",
+      "status": "active",
+      "mark": "N",
+      "color": "teal"
     }
   ]
 }
