@@ -1,0 +1,73 @@
+{
+  "id": "AI-009",
+  "toolName": "ChatGPT",
+  "category": "Data Analytics",
+  "classTitle": "Data Analyst using ChatGPT",
+  "lectureNumber": 11,
+  "lectureDate": "2026-12-03",
+  "officialUrl": "https://chatgpt.com/",
+  "description": "या क्लासमध्ये ChatGPT चा वापर करून Data Analyst म्हणून काम कसे करायचे हे शिकणार आहोत. Mock Data तयार करणे, CSV आणि Excel Data समजून घेणे, Data Cleaning, Sorting, Filtering, Data Analysis, Charts, KPI आणि Power BI Style Dashboard तयार करणे यांचा अभ्यास करणार आहोत.",
+  "usage": "Data Analyst म्हणजे उपलब्ध डेटाचा अभ्यास करून त्यामधून महत्त्वाची माहिती आणि निष्कर्ष शोधणारी व्यक्ती. ChatGPT च्या मदतीने आपण सरावासाठी काल्पनिक Mock Data तयार करू शकतो, CSV किंवा Excel फाइल समजून घेऊ शकतो, Data Cleaning, Sorting, Filtering, गणना, Charts आणि Dashboard तयार करू शकतो. Data Cleaning मध्ये Duplicate Records, Missing Values, चुकीचे Date Format, चुकीची Spelling आणि Inconsistent Categories दुरुस्त करतात. Sorting म्हणजे डेटाची क्रमाने मांडणी; Filtering म्हणजे आवश्यक नोंदी निवडणे. Business Insights म्हणजे डेटावरून व्यवसायासाठी उपयोगी निष्कर्ष शोधणे.\\n\\nप्रात्यक्षिक उदाहरणे:\\n1. 500 Synthetic E-commerce Records तयार करून त्यांचे CSV/Excel मध्ये Analysis करणे.\\n2. Revenue Descending Order मध्ये Sort करून Top 10 Products शोधणे.\\n3. Facebook Ads, Google Ads आणि इतर Lead Sources ची Leads, Orders, Spend आणि Revenue नुसार तुलना करणे.\\n4. Total Revenue, Orders, Conversion Rate, AOV, Monthly Sales आणि Top Products यांचा Power BI Style Dashboard तयार करणे.\\n\\nमहत्त्वाचे: Mock Data हा काल्पनिक असतो. ChatGPT कडून मिळालेली गणना आणि निष्कर्ष मूळ Dataset शी पडताळा. Power BI Style Dashboard म्हणजे ChatGPT ने तयार केलेले Visual Dashboard; ते Power BI Desktop मधील मूळ Power BI Report समजू नये.",
+  "questions": [
+    {
+      "id": "Q-001",
+      "question": "Data Analyst म्हणजे काय? आणि Data Analyst चे मुख्य काम काय असते?",
+      "answer": "Data Analyst म्हणजे डेटाचा अभ्यास करून त्यामधून महत्त्वाची माहिती आणि निष्कर्ष शोधणारी व्यक्ती. त्याचे मुख्य काम Data Collection, Data Cleaning, Data Sorting, Data Analysis आणि Reports तयार करणे हे आहे. उदाहरणार्थ, E-commerce कंपनीमध्ये किती Products विकले गेले, किती Revenue मिळाले आणि कोणत्या Marketing Channel मधून ग्राहक आले हे शोधणे.\\n\\nPractical Prompt:\\nAct as a Professional Data Analyst. मला Data Analyst चे काम सोप्या मराठीत समजावून सांगा. E-commerce कंपनीचे उदाहरण देऊन Data Collection, Data Cleaning, Data Analysis आणि Business Insights या प्रत्येक टप्प्याचे स्पष्टीकरण द्या.",
+      "marks": 5,
+      "difficulty": "basic"
+    },
+    {
+      "id": "Q-002",
+      "question": "ChatGPT च्या मदतीने Mock Data कसा तयार करायचा?",
+      "answer": "Mock Data म्हणजे सरावासाठी तयार केलेला काल्पनिक डेटा. विद्यार्थ्यांना Data Analysis शिकवण्यासाठी ChatGPT कडून 500 किंवा 1000 Sample Records तयार करून घेता येतात. E-commerce डेटामध्ये Lead ID, Customer Age, Gender, City, Lead Date, Lead Source, Product Category, Product Name, Quantity, Order Value, Marketing Spend, Lead Status, Order Status, Payment Method आणि Order Date असे Columns ठेवता येतात. हा डेटा खऱ्या ग्राहकांचा डेटा नसतो.\\n\\nPractical Prompt:\\nAct as an Expert Data Analyst and Data Generator. मला विद्यार्थ्यांना Data Analysis शिकवण्यासाठी 500 Realistic Synthetic E-commerce Records तयार करून द्या. प्रत्येक Record मध्ये Lead ID, Customer Age (18 ते 70), Gender, City, Lead Date, Lead Source, Product Category, Product Name, Quantity, Order Value in INR, Marketing Spend in INR, Lead Status, Order Status, Payment Method आणि Order Date हे Columns असावेत. Facebook Ads, Google Ads, Instagram Ads, Organic Search, Referral आणि Email Campaign हे Lead Sources वापरा. डेटा 2024 ते 2026 या कालावधीतील ठेवा. सर्व Records वेगवेगळे असावेत. डेटा CSV आणि Excel साठी योग्य स्वरूपात द्या. सर्व आकडे काल्पनिक असतील हे स्पष्ट नमूद करा.",
+      "marks": 10,
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "Q-003",
+      "question": "Data Cleaning म्हणजे काय? आणि ते कसे करायचे?",
+      "answer": "Data Cleaning म्हणजे डेटामधील चुका शोधून त्या दुरुस्त करणे. उदाहरणार्थ, एकाच Customer ची नोंद दोन वेळा असल्यास Duplicate Record शोधणे, रिकाम्या जागा म्हणजे Missing Values शोधणे, चुकीचे Date Format दुरुस्त करणे आणि चुकीची Spelling किंवा विसंगत Categories सुधारणे. Data Analysis करण्याआधी Data Cleaning करणे महत्त्वाचे आहे.\\n\\nPractical Prompt:\\nAct as a Senior Data Analyst. मी तुम्हाला एक E-commerce CSV किंवा Excel Dataset देत आहे. त्यामधील Duplicate Records, Missing Values, Incorrect Data Types, Invalid Dates, Incorrect Spellings आणि Inconsistent Categories तपासा. प्रथम सर्व समस्या एका Report मध्ये दाखवा. त्यानंतर कोणते बदल करणार आहात ते समजावून सांगा. माझ्या परवानगीशिवाय मूळ डेटा बदलू नका. शेवटी Cleaned Dataset तयार करा आणि केलेल्या बदलांचा Summary द्या.",
+      "marks": 10,
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "Q-004",
+      "question": "Data Sorting आणि Filtering म्हणजे काय? ते कसे वापरतात?",
+      "answer": "Sorting म्हणजे डेटा ठरावीक क्रमाने लावणे. उदाहरणार्थ, सर्वाधिक Revenue असलेले Products वर आणि कमी Revenue असलेले Products खाली दाखवणे. याला Descending Order म्हणतात. कमी ते जास्त क्रम म्हणजे Ascending Order. Filtering म्हणजे आवश्यक असलेला डेटा निवडणे. उदाहरणार्थ, फक्त Pune शहरातील ग्राहक किंवा फक्त Google Ads मधून आलेले Leads पाहणे.\\n\\nPractical Prompt:\\nAct as a Professional Excel Data Analyst. माझ्या E-commerce Dataset वर खालील Analysis करा: 1. Revenue Descending Order मध्ये Sort करा. 2. Top 10 Products शोधा. 3. फक्त Pune शहरातील Customers Filter करा. 4. फक्त Google Ads मधून आलेले Leads दाखवा. 5. ₹1,000 पेक्षा जास्त Order Value असलेले Orders शोधा. 6. Monthly Revenue नुसार डेटा Group करा. प्रत्येक Result सोबत त्याची संख्या आणि Revenue दाखवा. मूळ डेटामधील कोणतीही नोंद काढू नका.",
+      "marks": 5,
+      "difficulty": "basic"
+    },
+    {
+      "id": "Q-005",
+      "question": "Data Analysis करताना कोणते KPI महत्त्वाचे असतात?",
+      "answer": "KPI म्हणजे Key Performance Indicator. व्यवसायाची कामगिरी मोजण्यासाठी KPI वापरले जातात. E-commerce मध्ये महत्त्वाचे KPI म्हणजे Total Leads, Total Orders, Total Revenue, Conversion Rate, Average Order Value (AOV), Marketing Spend, Profit आणि Return on Ad Spend (ROAS). Conversion Rate = Converted Leads ÷ Total Leads × 100. AOV = Total Revenue ÷ Total Orders. ROAS = Ad-attributed Revenue ÷ Advertising Spend. Gross Profit काढण्यासाठी Product Cost किंवा इतर आवश्यक Cost Data उपलब्ध असणे गरजेचे आहे. Returned आणि Cancelled Orders कसे मोजायचे हे आधी निश्चित करा.\\n\\nPractical Prompt:\\nAct as a Senior Business Data Analyst. माझ्या E-commerce Dataset मधून Total Leads, Total Orders, Total Revenue, Conversion Rate, Average Order Value (AOV), Total Marketing Spend, Gross Profit (फक्त Cost Data उपलब्ध असल्यास), आणि ROAS Calculate करा. प्रत्येक KPI चे Formula, Actual Value आणि सोप्या मराठीत अर्थ सांगा. Returned आणि Cancelled Orders कसे हाताळले ते स्पष्ट करा. आवश्यक डेटा उपलब्ध नसेल तर अंदाज लावू नका; Missing Information नमूद करा.",
+      "marks": 10,
+      "difficulty": "important"
+    },
+    {
+      "id": "Q-006",
+      "question": "Facebook Ads आणि Google Ads मधून किती Leads आणि Revenue मिळाले हे कसे शोधायचे?",
+      "answer": "यासाठी Lead Source नुसार डेटा Group करून Analysis करतात. प्रत्येक Channel मधून किती Leads आले, किती Orders झाले, किती Marketing Spend झाला आणि किती Revenue मिळाले हे मोजतात. त्यानंतर Conversion Rate आणि ROAS ची तुलना करून कोणता Channel चांगली कामगिरी करत आहे ते समजते. योग्य निष्कर्षासाठी प्रत्येक Order चा Lead Source शी संबंध असणे आवश्यक आहे.\\n\\nPractical Prompt:\\nAct as a Digital Marketing Data Analyst. माझ्या E-commerce Dataset चे Lead Source नुसार Analysis करा. Facebook Ads, Google Ads, Instagram Ads, Organic Search, Referral आणि Email Campaign यांची स्वतंत्र तुलना करा. प्रत्येक Channel साठी Total Leads, Total Orders, Conversion Rate, Marketing Spend, Attributed Revenue आणि ROAS Calculate करा. परिणाम एका Comparison Table मध्ये द्या. कोणत्या Channel ची कामगिरी चांगली आहे आणि कुठे सुधारणा आवश्यक आहे ते सांगा. Revenue Attribution स्पष्ट करा आणि Source उपलब्ध नसल्यास अंदाज लावू नका.",
+      "marks": 10,
+      "difficulty": "important"
+    },
+    {
+      "id": "Q-007",
+      "question": "Monthly, Yearly आणि Age-wise Analysis कसे करायचे?",
+      "answer": "Monthly Analysis मध्ये प्रत्येक महिन्याचे Revenue आणि Orders मोजले जातात. Yearly Analysis मध्ये प्रत्येक वर्षाची एकूण विक्री, Orders, Leads आणि Marketing Spend मोजतात. Age-wise Analysis मध्ये ग्राहकांचे वयोगट तयार करतात. उदाहरणार्थ, 18–24, 25–34, 35–44, 45–54 आणि 55–70. प्रत्येक वयोगटात किती ग्राहक आहेत, किती Orders झाले आणि किती Revenue मिळाले हे शोधता येते.\\n\\nPractical Prompt:\\nAct as an Expert Business Data Analyst. माझ्या E-commerce Dataset मधून तीन प्रकारचे Analysis करा. 1. Monthly Analysis: प्रत्येक महिन्याचे Revenue, Orders आणि Marketing Spend. 2. Yearly Analysis: प्रत्येक वर्षाचे Total Revenue, Orders, Leads आणि Marketing Spend. 3. Age-wise Analysis: 18–24, 25–34, 35–44, 45–54 आणि 55–70 या वयोगटांनुसार Customers, Orders आणि Revenue. प्रत्येक Analysis साठी योग्य Charts तयार करा. Date Format तपासा आणि कोणत्याही महिन्याचा किंवा वर्षाचा डेटा Missing असल्यास स्पष्ट सांगा.",
+      "marks": 10,
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "Q-008",
+      "question": "ChatGPT च्या मदतीने Power BI Style Dashboard कसा तयार करायचा?",
+      "answer": "Dashboard म्हणजे व्यवसायातील महत्त्वाची माहिती Charts आणि KPI Cards च्या स्वरूपात एकाच ठिकाणी दाखवणारा Report. ChatGPT च्या मदतीने HTML किंवा इतर समर्थित स्वरूपात Power BI Style Interactive Dashboard तयार करता येतो. यामध्ये KPI Cards, Monthly Revenue Chart, Category-wise Sales, City-wise Customer Analysis, Lead Conversion Funnel, Top 10 Products, Payment Method Analysis आणि Marketing Performance यांचा समावेश करता येतो. ChatGPT ने तयार केलेले Dashboard हे Power BI Desktop मधील मूळ Power BI Report नाही.\\n\\nPractical Prompt:\\nAct as a Senior Power BI Developer and Business Intelligence Analyst. माझ्या E-commerce Dataset चा वापर करून एक Professional, Interactive Power BI Style Dashboard तयार करा. Dashboard मध्ये KPI Cards: Total Leads, Total Orders, Total Revenue, Conversion Rate, Average Order Value, Marketing Spend आणि ROAS; Monthly Revenue and Sales Trends; Year-wise Revenue Comparison; Category-wise Sales; City-wise Customer Analysis; Age-wise Customer Analysis; Facebook Ads vs Google Ads Performance; Lead Conversion Funnel; Top 10 Products; Payment Method Analysis; Marketing Spend vs Revenue; Business Insights and Recommendations समाविष्ट करा. Year, City, Category आणि Lead Source साठी Filters द्या. सर्व KPI आणि Charts मूळ डेटावरून Calculate करा. Dashboard INR मध्ये दाखवा. डेटा उपलब्ध नसल्यास बनावट आकडे दाखवू नका. Dashboard सुंदर, Responsive आणि समजण्यास सोपा ठेवा.",
+      "marks": 10,
+      "difficulty": "important"
+    }
+  ],
+  "certificateUrl": "",
+  "status": "draft",
+  "mark": "DA",
+  "color": "indigo"
+}
