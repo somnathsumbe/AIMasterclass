@@ -131,3 +131,15 @@ body{background:#f5f7fc}
 .section-heading h2{letter-spacing:-.035em}
 @media(max-width:760px){.hero{gap:8px}.hero-mascot{position:absolute;right:8px;bottom:0;opacity:.25;transform:scale(.8);transform-origin:bottom right}.hero-copy{max-width:100%}.hero h1,.hero-subtitle{max-width:75%}}
 @media(max-width:540px){.hero{min-height:205px}.hero h1{max-width:82%;font-size:28px}.hero-subtitle{max-width:82%;font-size:12px}.hero-chips{max-width:80%;gap:5px}.hero-chips span{font-size:9px;padding:6px 8px}.hero-mascot{right:0;transform:scale(.68);opacity:.2}}
+
+
+/* Structured chapter content */
+.detail-subcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:14px}
+.detail-subcard{padding:16px;border:1px solid #e2e8f0;border-radius:14px;background:rgba(248,250,252,.72)}
+.dark .detail-subcard{border-color:#334155;background:rgba(15,23,42,.55)}
+.detail-subcard h3{font-size:1rem;font-weight:700;margin:0 0 8px}
+.detail-subcard p{margin:0;line-height:1.75;white-space:pre-wrap}
+.qa-prompt{margin-top:18px;padding:16px;border-radius:12px;background:#eef2ff;border:1px solid #c7d2fe}
+.dark .qa-prompt{background:#1e1b4b;border-color:#4338ca}
+.qa-prompt strong{display:block;margin-bottom:8px}
+.qa-prompt pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;line-height:1.7}
