@@ -1,0 +1,467 @@
+{
+  "id": "AI-014",
+  "toolName": "Captions AI",
+  "category": "AI Video Editing",
+  "classTitle": "Captions AI वापरून Professional AI Video Editing",
+  "lectureNumber": 7,
+  "lectureDate": "2026-10-18",
+  "officialUrl": "https://www.captions.ai/",
+  "description": "या लेक्चरमध्ये Captions AI वापरून स्वतः शूट केलेला व्हिडिओ AI च्या मदतीने Professional पद्धतीने एडिट करणे शिकणार आहोत. व्हिडिओ Upload करणे, Script तयार करणे, ChatGPT कडून AI Editing Prompt बनवून घेणे, Marathi Subtitles तयार करणे, Editing Style निवडणे, Background Music, Sound Effects, B-roll आणि Cinematic Visuals वापरणे, Preview करणे आणि Final Video Export करणे या सर्व गोष्टी Step-by-Step शिकणार आहोत.",
+  "usage": "Captions AI चा वापर Instagram Reels, YouTube Shorts, Historical Storytelling, Educational Videos, Talking Head Videos, Product Promotions आणि Social Media Content एडिट करण्यासाठी करता येतो.",
+  "language": "Marathi",
+  "format": "Question and Answer",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Captions AI म्हणजे काय?",
+      "answer": "Captions AI हे AI आधारित Video Editing Tool आहे. याच्या मदतीने स्वतः शूट केलेले व्हिडिओ AI च्या मदतीने Professional पद्धतीने एडिट करता येतात.",
+      "points": [
+        "स्वतःचा व्हिडिओ Upload करता येतो.",
+        "AI च्या मदतीने Subtitles तयार करता येतात.",
+        "व्हिडिओमधील आवाज सुधारता येतो.",
+        "Editing Prompt वापरून व्हिडिओमध्ये बदल करता येतात.",
+        "वेगवेगळे Editing Styles आणि Effects वापरता येतात.",
+        "Social Media साठी व्हिडिओ तयार करता येतात."
+      ],
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": 2,
+      "question": "Captions AI मोबाइलमध्ये कसे Download करायचे?",
+      "answer": "मोबाइलमध्ये Google Play Store किंवा Apple App Store उघडून Captions AI शोधायचे. अधिकृत App तपासून Download आणि Install करायचे. त्यानंतर Account तयार करायचे किंवा Login करायचे.",
+      "steps": [
+        "Play Store किंवा App Store उघडा.",
+        "Captions AI शोधा.",
+        "अधिकृत App तपासा.",
+        "Install करा.",
+        "Account तयार करा किंवा Login करा."
+      ],
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": 3,
+      "question": "Captions AI चे Premium Subscription कसे घ्यायचे?",
+      "answer": "App मधील Premium किंवा Subscription पर्याय निवडून उपलब्ध Plans तपासायचे. पेमेंट करण्यापूर्वी अंतिम किंमत, Renewal Price आणि Subscription च्या अटी तपासायच्या.",
+      "demo_price": "₹1100 प्रति महिना (डेमोमध्ये सांगितलेली किंमत; प्रत्यक्ष किंमत बदलू शकते.)",
+      "steps": [
+        "Premium किंवा Subscription पर्याय निवडा.",
+        "उपलब्ध Plans तपासा.",
+        "Monthly किंवा Yearly Plan निवडा.",
+        "पेमेंट स्क्रीनवरील अंतिम किंमत तपासा.",
+        "Renewal Price आणि अटी वाचा.",
+        "त्यानंतर पेमेंट पूर्ण करा."
+      ],
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": 4,
+      "question": "Captions AI मध्ये स्वतः शूट केलेला व्हिडिओ कसा Upload करायचा?",
+      "answer": "Captions AI उघडून New Project किंवा उपलब्ध Video Editing पर्याय निवडायचा. त्यानंतर मोबाइल Gallery मधून शूट केलेला व्हिडिओ निवडून Upload करायचा.",
+      "steps": [
+        "Captions AI App उघडा.",
+        "New Project किंवा Video Editing निवडा.",
+        "Gallery मधून व्हिडिओ निवडा.",
+        "व्हिडिओ Upload करा.",
+        "AI ला व्हिडिओ Process करू द्या.",
+        "Upload पूर्ण झाल्यानंतर Preview करा."
+      ],
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": 5,
+      "question": "व्हिडिओमध्ये बोललेली संपूर्ण Script Captions AI मध्ये कशी द्यायची?",
+      "answer": "व्हिडिओमध्ये आपण जे बोललो आहोत ती Script तयार ठेवायची. App मध्ये Script किंवा Text पर्याय उपलब्ध असल्यास ती Copy-Paste करायची. Script आणि व्हिडिओमधील आवाज जुळतो का ते तपासायचे.",
+      "steps": [
+        "संपूर्ण Script तयार ठेवा.",
+        "Script किंवा Text पर्याय शोधा.",
+        "Script Copy-Paste करा.",
+        "व्हिडिओमधील बोलण्याशी Script जुळवा.",
+        "आवश्यक असल्यास चुका दुरुस्त करा."
+      ],
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": 6,
+      "question": "व्हिडिओ एडिट करण्यासाठी AI Editing Prompt कसा तयार करायचा?",
+      "answer": "ChatGPT मध्ये व्हिडिओची Script आणि व्हिडिओचा उद्देश सांगायचा. त्यानंतर Professional Video Editing Prompt तयार करून घ्यायचा. Prompt मध्ये Editing Style, Subtitles, Music, Sound Effects, Visuals आणि Export Settings यांचा उल्लेख करायचा.",
+      "steps": [
+        "ChatGPT उघडा.",
+        "व्हिडिओची Script Paste करा.",
+        "व्हिडिओ कोणत्या Platform साठी आहे ते सांगा.",
+        "कसा Video Edit हवा आहे ते स्पष्ट करा.",
+        "Professional Editing Prompt तयार करून घ्या.",
+        "Prompt Copy करा.",
+        "Captions AI मधील संबंधित पर्यायात वापरा."
+      ],
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": 7,
+      "question": "लाल महालाच्या व्हिडिओसाठी Practical Demo Script कोणती वापरायची?",
+      "answer": "खालील Script वापरून Marathi Historical Storytelling Reel तयार करण्याचा सराव करायचा.",
+      "demo_topic": "लाल महालातील ती थरारक रात्र!",
+      "script": "पुण्यातील लाल महाल...\n\nरात्र गडद होती...\n\nमुघल सैन्याला वाटत होतं की पुण्यावर त्यांचं पूर्ण नियंत्रण आहे.\n\nपण त्याच रात्री काही मावळे अशा ठिकाणी पोहोचणार होते, जिथे जाण्याची कल्पनाही शत्रूने केली नव्हती!\n\nआणि त्या मोहिमेचं नेतृत्व करत होते...\n\nस्वराज्याचे संस्थापक... छत्रपती शिवाजी महाराज!\n\nशेवटी त्या रात्री लाल महालात नेमकं काय घडलं?\n\nचला जाणून घेऊया...\n\nइ.स. १६६३ चा काळ होता.\n\nमुघल बादशाह औरंगजेबाने शाहिस्तेखानाला मोठ्या सैन्यासह दख्खनमध्ये पाठवलं होतं.\n\nशाहिस्तेखानाने पुण्यात मुक्काम केला होता.\n\nविशेष म्हणजे, तो पुण्यातील लाल महालातच राहत होता.\n\nज्या लाल महालात शिवाजी महाराजांचं बालपण गेलं होतं, त्याच महालात आता त्यांचा शत्रू राहत होता.\n\nही गोष्ट महाराजांना सहन होणारी नव्हती.\n\nमहाराजांनी शत्रूला थेट आव्हान देण्याचा निर्णय घेतला.\n\nमहाराजांनी निवडक मावळ्यांसह एक धाडसी योजना आखली.\n\nकाही ऐतिहासिक वृत्तांतांनुसार, लग्नाच्या मिरवणुकीचा आधार घेऊन मावळ्यांना शहरात प्रवेश मिळवण्याची योजना आखण्यात आली होती.\n\nआणि मग सुरू झाली ती ऐतिहासिक मोहीम!\n\nरात्रीची वेळ होती.\n\nमावळे शांतपणे लाल महालाच्या दिशेने पुढे जात होते.\n\nप्रत्येकाच्या मनात एकच ध्येय होतं...\n\nस्वराज्याच्या शत्रूला धडा शिकवायचा!\n\nमहाराज आणि त्यांचे मावळे लाल महालात पोहोचले.\n\nआता शत्रूच्या छावणीत खळबळ उडणार होती.\n\nअचानक लाल महालात गोंधळ उडाला!\n\nमुघल सैनिकांना काही समजण्याआधीच मराठ्यांनी हल्ला चढवला.\n\nशाहिस्तेखानाची झोप उडाली.\n\nगोंधळलेल्या शाहिस्तेखानाने पळून जाण्याचा प्रयत्न केला.\n\nया झटापटीत त्याच्या हाताच्या बोटांना गंभीर दुखापत झाली आणि काही बोटे कापली गेल्याचा उल्लेख ऐतिहासिक वृत्तांतांत आढळतो.\n\nमुघल सैन्याला काही कळायच्या आत महाराजांनी आपली मोहीम पूर्ण केली.\n\nआणि मावळ्यांसह ते सुरक्षितपणे बाहेर पडले.\n\nविचार करा...\n\nज्या पुण्यात शाहिस्तेखान हजारो सैनिकांच्या संरक्षणात राहत होता...\n\nत्याच पुण्यातील लाल महालात जाऊन शिवाजी महाराजांनी त्याला धडा शिकवला!\n\nहा फक्त एक छापा नव्हता...\n\nही होती शत्रूच्या मनात स्वराज्याची ताकद निर्माण करणारी घटना!\n\nम्हणूनच इतिहासात ही मोहीम आजही धाडस, नियोजन आणि नेतृत्वाचं एक अद्भुत उदाहरण म्हणून ओळखली जाते.\n\nजय भवानी! जय शिवाजी!\n\nअशाच इतिहासातील थरारक कथा पाहण्यासाठी आपल्या पेजला Follow करा!",
+      "marks": 3,
+      "difficulty": "Medium"
+    },
+    {
+      "id": 8,
+      "question": "लाल महालाच्या व्हिडिओसाठी Professional AI Editing Prompt कोणता वापरायचा?",
+      "answer": "खालील इंग्लिश Prompt Captions AI मधील संबंधित AI Editing किंवा Prompt पर्यायात वापरायचा. सर्व Subtitles आणि On-screen Text मराठीमध्ये ठेवण्याची सूचना Prompt मध्ये दिलेली आहे.",
+      "ai_prompt_language": "English",
+      "video_output_language": "Marathi",
+      "prompt": "Act as a Senior Professional Video Editor, Cinematic Documentary Editor, Instagram Reels Growth Strategist, and Professional Sound Designer.\n\nI have uploaded my own recorded Marathi storytelling video about Chhatrapati Shivaji Maharaj's historic Lal Mahal raid against Shaista Khan in 1663.\n\nTransform my raw video into a premium, engaging, cinematic historical documentary-style Instagram Reel.\n\nIMPORTANT LANGUAGE INSTRUCTIONS:\n- Keep the entire video in Marathi.\n- All subtitles and captions must be in correct Marathi using Devanagari script.\n- All on-screen titles and call-to-action text must be in Marathi.\n- Do not translate my Marathi narration into Hindi or English.\n- Preserve the original meaning and wording of my narration.\n- Use a clean, readable Marathi font.\n\n1. VIDEO FORMAT:\n- Platform: Instagram Reels and YouTube Shorts.\n- Aspect Ratio: 9:16 vertical.\n- Resolution: 1080 x 1920, if supported.\n- Frame Rate: 30 FPS, where suitable.\n- Target Audience: Marathi-speaking audience.\n- Editing Style: Cinematic, Historical, Dramatic, Suspenseful and Emotional.\n\n2. POWERFUL OPENING:\n- Start with a dark cinematic atmosphere.\n- Show a historical visual of Lal Mahal at night.\n- Add a dramatic sound impact.\n- Use a slow cinematic zoom-in.\n- Display this Marathi headline: लाल महालात त्या रात्री नेमकं काय घडलं?\n\n3. PROFESSIONAL VIDEO EDITING:\n- Preserve my original recorded voice.\n- Remove unnecessary pauses and dead air.\n- Use clean jump cuts.\n- Add smooth cinematic transitions.\n- Use subtle zoom-in and zoom-out effects.\n- Add suitable slow-motion effects.\n- Use visual changes according to my narration.\n- Avoid excessive transitions.\n\n4. HISTORICAL VISUALS:\nUse relevant cinematic historical visuals matching my narration:\n- लाल महालाची रात्रीची दृश्ये.\n- मुघल सैन्य आणि शाहिस्तेखान.\n- छत्रपती शिवाजी महाराज आणि मावळे.\n- ऐतिहासिक वातावरण आणि लाल महालाचे दृश्य.\n- मोहिमेचे नाट्यमय पुनर्निर्माण.\n- शेवटी छत्रपती शिवाजी महाराजांचे भव्य दृश्य.\n\nMaintain consistent character appearances, historical clothing and architecture. Use AI-generated visuals only as cinematic historical recreations. Do not present fictional scenes as actual historical footage.\n\n5. MARATHI SUBTITLES:\n- Generate accurate Marathi subtitles.\n- Synchronize subtitles with my original voice.\n- Use Devanagari script.\n- Highlight important Marathi words.\n- Use a professional Marathi font.\n- Show a maximum of two lines at a time.\n- Position subtitles within Instagram's safe area.\n\nHighlight these words:\nछत्रपती शिवाजी महाराज, लाल महाल, शाहिस्तेखान, मावळे, स्वराज्य, ऐतिहासिक छापा.\n\n6. CINEMATIC SOUND DESIGN:\nUse suspenseful cinematic background music, historical war drums, deep bass impacts, dramatic risers and suitable sound effects.\nKeep my original voice clear and louder than the background music. Remove unwanted background noise and enhance audio where possible. Use copyright-safe music and sound effects.\n\n7. CINEMATIC COLOUR GRADING:\n- Dark blue tones for night scenes.\n- Warm golden tones for palace interiors.\n- Rich cinematic contrast.\n- Natural skin tones.\n- Deep shadows with visible details.\n- Consistent colour grading.\n\n8. AUDIENCE RETENTION:\n- Maintain an engaging storytelling pace.\n- Remove unnecessary pauses.\n- Use visual changes at suitable narration points.\n- Build suspense before the climax.\n- Make the climax dramatic and memorable.\n\n9. FINAL ENDING:\nShow a majestic cinematic visual of Chhatrapati Shivaji Maharaj.\nDisplay this Marathi text: जय भवानी! जय शिवाजी!\nThen display: अशाच ऐतिहासिक कथा पाहण्यासाठी आपल्या पेजला Follow करा!\nAdd a powerful cinematic sound impact and smooth fade-out.\n\n10. FINAL QUALITY CHECK:\n- Check Marathi spelling and subtitle accuracy.\n- Check voice clarity.\n- Check background music volume.\n- Check visual continuity.\n- Check transitions and pacing.\n- Ensure no unwanted black frames.\n- Ensure all text is visible on mobile screens.\n\nFINAL INSTRUCTION:\nCreate a professional Marathi historical storytelling Reel. Keep the original Marathi narration and its meaning unchanged. All subtitles, captions, headlines and on-screen text MUST be in Marathi. Export in vertical 9:16 format, optimized for Instagram Reels.",
+      "marks": 3,
+      "difficulty": "Medium"
+    },
+    {
+      "id": 9,
+      "question": "Captions AI मध्ये Editing Style कशी निवडायची?",
+      "answer": "AI Editing किंवा Style पर्याय उपलब्ध असल्यास तो उघडून आपल्या व्हिडिओच्या विषयानुसार योग्य Style निवडायची.",
+      "styles": [
+        "Cinematic",
+        "Historical Documentary",
+        "Dramatic",
+        "Suspense",
+        "Professional Captions"
+      ],
+      "steps": [
+        "AI Editing किंवा Style पर्याय उघडा.",
+        "उपलब्ध Editing Styles तपासा.",
+        "Cinematic किंवा Documentary Style निवडा.",
+        "Marathi Captions उपलब्ध असल्यास निवडा.",
+        "Preview पाहा.",
+        "आवश्यक बदल करा."
+      ],
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": 10,
+      "question": "AI च्या मदतीने व्हिडिओ Generate कसा करायचा?",
+      "answer": "व्हिडिओ Upload केल्यानंतर Script आणि उपलब्ध Editing Prompt द्यायचा. योग्य Style निवडून Generate किंवा Apply Edits पर्याय वापरायचा. त्यानंतर तयार झालेला व्हिडिओ तपासायचा.",
+      "steps": [
+        "स्वतःचा शूट केलेला व्हिडिओ Upload करा.",
+        "संपूर्ण Script द्या.",
+        "Editing Prompt वापरा.",
+        "योग्य Editing Style निवडा.",
+        "Generate किंवा Apply Edits पर्याय निवडा.",
+        "AI ला व्हिडिओ Process करू द्या.",
+        "तयार झालेला व्हिडिओ Preview करा."
+      ],
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": 11,
+      "question": "तयार झालेला व्हिडिओ Export कसा करायचा?",
+      "answer": "संपूर्ण व्हिडिओ तपासून Subtitles, Audio आणि Visuals मधील चुका दुरुस्त करायच्या. त्यानंतर उपलब्ध Export Settings वापरून योग्य Format आणि Resolution मध्ये व्हिडिओ Save करायचा.",
+      "steps": [
+        "संपूर्ण व्हिडिओ पाहा.",
+        "मराठी Subtitles तपासा.",
+        "Voice आणि Background Music तपासा.",
+        "आवश्यक बदल करा.",
+        "9:16 Vertical Format निवडा.",
+        "उपलब्ध Resolution निवडा.",
+        "Export करून व्हिडिओ Save करा."
+      ],
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": 12,
+      "question": "Video Hook म्हणजे काय आणि तो का महत्त्वाचा आहे?",
+      "answer": "व्हिडिओच्या सुरुवातीला प्रेक्षकांचे लक्ष वेधून घेणारा प्रश्न, संवाद किंवा दृश्य म्हणजे Hook. पहिल्या काही सेकंदांत प्रेक्षकांना पुढे काय पाहायला मिळणार आहे याची उत्सुकता निर्माण करणे हा Hook चा उद्देश आहे.",
+      "examples": [
+        "लाल महालात त्या रात्री नेमकं काय घडलं?",
+        "इतिहासातील ही घटना तुम्हाला माहीत आहे का?",
+        "एका धाडसी मोहिमेने मुघल सैन्याला हादरवून सोडले!"
+      ],
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": 13,
+      "question": "B-roll म्हणजे काय?",
+      "answer": "मुख्य व्हिडिओसोबत दाखवले जाणारे अतिरिक्त दृश्य म्हणजे B-roll. यामुळे बोलण्यात सांगितलेली गोष्ट प्रेक्षकांना दृश्यांच्या माध्यमातून समजते.",
+      "examples": [
+        "लाल महालाचे दृश्य.",
+        "ऐतिहासिक किल्ले आणि वास्तू.",
+        "मावळ्यांचे Cinematic दृश्य.",
+        "ऐतिहासिक शस्त्रे आणि वातावरणाची दृश्ये."
+      ],
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": 14,
+      "question": "Marathi Subtitles म्हणजे काय?",
+      "answer": "व्हिडिओमध्ये बोललेले शब्द मराठी देवनागरी लिपीमध्ये स्क्रीनवर दाखवणे म्हणजे Marathi Subtitles. यामुळे आवाज कमी असतानाही प्रेक्षकांना व्हिडिओ समजतो.",
+      "points": [
+        "शब्दांचे Spelling तपासावे.",
+        "आवाजाशी Subtitles जुळवावेत.",
+        "मोबाइलवर वाचता येईल असा Font वापरावा.",
+        "एकावेळी जास्त Text दाखवू नये.",
+        "महत्त्वाचे शब्द Highlight करावेत."
+      ],
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": 15,
+      "question": "AI ने तयार केलेल्या Marathi Subtitles मध्ये चुका असल्यास काय करावे?",
+      "answer": "AI ने तयार केलेले Subtitles पूर्णपणे तपासावेत. चुकीचे शब्द, नावे, ऐतिहासिक ठिकाणे आणि विरामचिन्हे दुरुस्त करावीत. आवश्यक असल्यास मूळ Script सोबत तुलना करावी.",
+      "steps": [
+        "व्हिडिओ आवाजासह ऐका.",
+        "Subtitles वाचा.",
+        "चुकीचे शब्द शोधा.",
+        "मराठी देवनागरीतील योग्य शब्द लिहा.",
+        "Subtitle Timing तपासा.",
+        "Final Preview करा."
+      ],
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": 16,
+      "question": "Jump Cut म्हणजे काय?",
+      "answer": "व्हिडिओमधील अनावश्यक थांबे, रिकामे भाग किंवा काही भाग काढून दोन दृश्ये थेट जोडणे म्हणजे Jump Cut. यामुळे व्हिडिओचा वेग आणि उत्सुकता टिकवता येते.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": 17,
+      "question": "Background Noise Removal म्हणजे काय?",
+      "answer": "मूळ आवाजामागे असलेला पंख्याचा आवाज, वाहतुकीचा आवाज किंवा इतर अनावश्यक आवाज कमी करणे म्हणजे Background Noise Removal.",
+      "points": [
+        "मूळ आवाज स्पष्ट होतो.",
+        "प्रेक्षकांना बोलणे समजते.",
+        "Voiceover अधिक Professional वाटतो."
+      ],
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": 18,
+      "question": "Voice Enhancement म्हणजे काय?",
+      "answer": "व्हिडिओमधील बोलण्याचा आवाज अधिक स्पष्ट आणि ऐकण्यास चांगला करण्याची प्रक्रिया म्हणजे Voice Enhancement. उपलब्ध AI Audio Tools वापरून आवाज सुधारता येतो.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": 19,
+      "question": "Background Music आणि Original Voice यांचे Volume कसे ठेवावे?",
+      "answer": "व्हिडिओमध्ये बोलण्याचा मूळ आवाज स्पष्ट ऐकू आला पाहिजे. Background Music कमी आवाजात ठेवावे. महत्त्वाच्या संवादांवर Music मुळे आवाज झाकला जाणार नाही याची काळजी घ्यावी.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": 20,
+      "question": "Sound Effects म्हणजे काय?",
+      "answer": "व्हिडिओमधील प्रसंग अधिक प्रभावी करण्यासाठी वापरले जाणारे अतिरिक्त आवाज म्हणजे Sound Effects. उदाहरणार्थ दरवाजा उघडण्याचा आवाज, पावलांचा आवाज, वाऱ्याचा आवाज आणि Cinematic Impact.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": 21,
+      "question": "Cinematic Colour Grading म्हणजे काय?",
+      "answer": "व्हिडिओतील रंग, Contrast, Brightness आणि Shadows यामध्ये बदल करून एकसारखा सिनेमॅटिक Look तयार करणे म्हणजे Colour Grading.",
+      "points": [
+        "रात्रीच्या दृश्यांसाठी Dark Blue Tones वापरता येतात.",
+        "महलाच्या दृश्यांसाठी Warm Golden Tones वापरता येतात.",
+        "सर्व Clips मध्ये एकसारखे रंग ठेवावेत.",
+        "चेहऱ्यांचे नैसर्गिक रंग राखावेत."
+      ],
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": 22,
+      "question": "Aspect Ratio म्हणजे काय?",
+      "answer": "व्हिडिओची रुंदी आणि उंची यांचे प्रमाण म्हणजे Aspect Ratio. Instagram Reels आणि YouTube Shorts साठी 9:16 Vertical Format वापरता येतो. YouTube Landscape Videos साठी 16:9 वापरतात.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": 23,
+      "question": "1080 x 1920 Resolution म्हणजे काय?",
+      "answer": "1080 x 1920 म्हणजे Vertical Full HD Video Dimensions. याचा वापर Instagram Reels आणि YouTube Shorts सारख्या Mobile Platforms साठी करता येतो, जर Export मध्ये हा पर्याय उपलब्ध असेल.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": 24,
+      "question": "Instagram Safe Area म्हणजे काय?",
+      "answer": "Instagram मध्ये वरच्या आणि खालच्या बाजूला User Interface Elements दिसतात. त्यामुळे महत्त्वाचे Text, Subtitles आणि Logo स्क्रीनच्या कडेला ठेवू नयेत. ज्या भागात ते स्पष्ट दिसतील त्या भागाला Safe Area म्हणतात.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": 25,
+      "question": "Historical Documentary Style म्हणजे काय?",
+      "answer": "इतिहासातील घटना माहितीपूर्ण, गंभीर आणि सिनेमॅटिक पद्धतीने सादर करण्याची Video Style म्हणजे Historical Documentary Style. यामध्ये ऐतिहासिक दृश्ये, Narration, Background Music आणि संबंधित Visuals वापरले जातात.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": 26,
+      "question": "AI-generated Historical Visuals वापरताना कोणती काळजी घ्यावी?",
+      "answer": "AI ने तयार केलेली दृश्ये ही ऐतिहासिक घटनेची काल्पनिक पुनर्निर्मिती असू शकतात. ती प्रत्यक्ष ऐतिहासिक चित्रफीत असल्याप्रमाणे दाखवू नयेत. ऐतिहासिक तथ्ये विश्वसनीय स्रोतांमधून तपासावीत.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": 27,
+      "question": "Captions AI मध्ये प्रत्येक प्रकारचा Editing Prompt थेट वापरता येतो का?",
+      "answer": "नाही. App मधील प्रत्येक Feature मध्ये स्वतंत्र Prompt स्वीकारण्याची सुविधा असेलच असे नाही. संबंधित AI Editing किंवा Prompt Feature उपलब्ध आहे का ते तपासावे. काही वेळा Editing स्वतंत्र पर्यायांमधून करावी लागते.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": 28,
+      "question": "व्हिडिओ एडिट करताना Script आणि Original Voice यांचा संबंध का महत्त्वाचा आहे?",
+      "answer": "Script आणि Original Voice यांचा अर्थ एकसारखा असणे आवश्यक आहे. चुकीचे Subtitles किंवा चुकीचे Visuals आल्यास प्रेक्षकांचा गोंधळ होऊ शकतो. त्यामुळे Editing करताना मूळ Narration चा अर्थ बदलू नये.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": 29,
+      "question": "AI Video Editing केल्यानंतर Final Quality Check का करावा?",
+      "answer": "AI कडून तयार झालेल्या व्हिडिओमध्ये चुकीचे Subtitles, Audio समस्या, अनावश्यक Visuals किंवा चुकीचे Transitions असू शकतात. त्यामुळे Export करण्यापूर्वी संपूर्ण व्हिडिओ तपासणे आवश्यक आहे.",
+      "checklist": [
+        "Marathi Spelling तपासा.",
+        "Original Voice स्पष्ट आहे का तपासा.",
+        "Background Music योग्य आहे का तपासा.",
+        "Visuals आणि Script जुळतात का तपासा.",
+        "Logo आणि Text योग्य दिसतात का तपासा.",
+        "Black Frames किंवा अनावश्यक Cuts आहेत का तपासा.",
+        "Final Export तपासा."
+      ],
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": 30,
+      "question": "Captions AI वापरून Professional Marathi Reel तयार करण्याची संपूर्ण प्रक्रिया कोणती?",
+      "answer": "सर्वप्रथम स्वतःचा व्हिडिओ शूट करायचा. त्यानंतर Captions AI मध्ये Upload करायचा. ChatGPT च्या मदतीने Editing Prompt तयार करून उपलब्ध AI Editing Features वापरायचे. Marathi Subtitles, B-roll, Background Music आणि Sound Effects तपासायचे. शेवटी Preview करून आवश्यक बदल करायचे आणि Final Video Export करायचा.",
+      "steps": [
+        "व्हिडिओची योजना तयार करा.",
+        "स्वतःचा व्हिडिओ शूट करा.",
+        "Captions AI मध्ये व्हिडिओ Upload करा.",
+        "संपूर्ण Script तयार ठेवा.",
+        "ChatGPT मधून Professional Editing Prompt तयार करा.",
+        "उपलब्ध AI Editing Features वापरा.",
+        "Marathi Subtitles तपासा.",
+        "B-roll आणि Visuals जोडा.",
+        "Background Music आणि Sound Effects तपासा.",
+        "Final Preview करा.",
+        "व्हिडिओ Export करा.",
+        "Instagram Reels किंवा YouTube Shorts वर Publish करा."
+      ],
+      "marks": 3,
+      "difficulty": "Medium"
+    }
+  ],
+  "masterPrompt": {
+    "title": "ChatGPT Prompt – Professional Video Editing",
+    "purpose": "स्वतः शूट केलेल्या व्हिडिओसाठी Captions AI मध्ये वापरता येईल असा Professional Editing Plan आणि Prompt तयार करणे.",
+    "prompt": "Act as a Senior Professional Video Editor, Cinematic Documentary Editor, Social Media Content Strategist and Sound Designer. I will provide my Marathi video script and video topic. Analyze the script and create a detailed AI video editing plan. Keep the original Marathi narration unchanged. Suggest a powerful opening hook, suitable B-roll visuals, scene-by-scene editing instructions, Marathi subtitles, background music, sound effects, transitions, colour grading and a strong ending. All subtitles and on-screen text must be in correct Marathi using Devanagari script. Do not translate the narration into another language. Provide a ready-to-use English AI editing prompt, but keep the actual video captions and text in Marathi. Also provide a final quality-check checklist for Instagram Reels and YouTube Shorts."
+  },
+  "practicalExample": {
+    "title": "लाल महालातील ती थरारक रात्र!",
+    "topic": "Chhatrapati Shivaji Maharaj's Lal Mahal Raid",
+    "videoType": "Marathi Historical Storytelling Reel",
+    "platform": [
+      "Instagram Reels",
+      "YouTube Shorts"
+    ],
+    "aspectRatio": "9:16",
+    "suggestedResolution": "1080 x 1920",
+    "editingStyle": [
+      "Cinematic",
+      "Historical Documentary",
+      "Dramatic",
+      "Suspenseful"
+    ],
+    "editingInstructions": [
+      "पहिल्या काही सेकंदांत प्रभावी Hook दाखवावा.",
+      "मूळ Marathi Voice कायम ठेवावा.",
+      "अनावश्यक Pauses काढावेत.",
+      "प्रत्येक महत्त्वाच्या प्रसंगाला संबंधित B-roll वापरावा.",
+      "Marathi Subtitles अचूक ठेवावेत.",
+      "Historical Visuals हे पुनर्निर्मिती असल्यास तसे समजावे.",
+      "Background Music आणि Sound Effects योग्य प्रमाणात वापरावेत.",
+      "शेवटी जय भवानी! जय शिवाजी! आणि Follow Call To Action दाखवावा."
+    ]
+  },
+  "workflowSummary": [
+    "Captions AI App Download आणि Install करा.",
+    "Account तयार करा किंवा Login करा.",
+    "उपलब्ध Subscription Plans तपासा.",
+    "स्वतः शूट केलेला व्हिडिओ तयार ठेवा.",
+    "Captions AI मध्ये नवीन Project सुरू करा.",
+    "Gallery मधून व्हिडिओ Upload करा.",
+    "व्हिडिओची संपूर्ण Script तयार ठेवा.",
+    "ChatGPT मध्ये Script Paste करा.",
+    "Professional Editing Prompt तयार करून घ्या.",
+    "Captions AI मध्ये उपलब्ध Editing Features वापरा.",
+    "Marathi Subtitles तयार करा आणि तपासा.",
+    "B-roll आणि Cinematic Visuals जोडा.",
+    "Background Music आणि Sound Effects तपासा.",
+    "Preview करून चुका दुरुस्त करा.",
+    "Final Video Export करा.",
+    "Instagram Reels किंवा YouTube Shorts वर Publish करा."
+  ],
+  "importantNotes": [
+    "Captions AI मधील Features App Version, Subscription Plan आणि Region नुसार बदलू शकतात.",
+    "₹1100 ही डेमोमध्ये सांगितलेली किंमत आहे. ती वर्तमान अधिकृत किंमत समजू नये.",
+    "Subscription घेण्यापूर्वी अंतिम किंमत आणि Auto Renewal तपासा.",
+    "प्रत्येक Feature मध्ये Custom Prompt स्वीकारला जाईलच असे नाही.",
+    "AI Subtitles मध्ये मराठी शब्दांच्या चुका असू शकतात. त्या स्वतः तपासा.",
+    "AI Editing मुळे व्हिडिओ व्हायरल होण्याची हमी मिळत नाही.",
+    "ऐतिहासिक माहिती आणि AI Visuals यांची पडताळणी करा.",
+    "Copyright असलेले Music, Images आणि Videos परवानगीशिवाय वापरू नका.",
+    "वैयक्तिक किंवा गोपनीय व्हिडिओ Upload करण्यापूर्वी Privacy Settings आणि Terms तपासा.",
+    "Final Video Publish करण्यापूर्वी संपूर्ण Preview करणे आवश्यक आहे."
+  ],
+  "learningOutcomes": [
+    "Captions AI ची ओळख आणि उपयोग समजणे.",
+    "स्वतः शूट केलेला व्हिडिओ Upload करणे.",
+    "ChatGPT वापरून Editing Prompt तयार करणे.",
+    "Marathi Script आणि Subtitles वापरणे.",
+    "Hook आणि B-roll चे महत्त्व समजणे.",
+    "Jump Cuts आणि Transitions वापरणे.",
+    "Background Noise आणि Voice सुधारण्याच्या पद्धती समजणे.",
+    "Cinematic Sound Design आणि Colour Grading समजणे.",
+    "Instagram Reels साठी Video Export करणे.",
+    "Professional Quality Check करणे."
+  ],
+  "practicalTask": {
+    "title": "Create a Professional Marathi Historical Reel Using Captions AI",
+    "topic": "लाल महालातील ती थरारक रात्र!",
+    "task": "स्वतःचा Marathi Storytelling Video शूट करा. Captions AI मध्ये Upload करा. ChatGPT च्या मदतीने Editing Prompt तयार करा. Marathi Subtitles, Cinematic Visuals, Background Music आणि Sound Effects वापरून व्हिडिओ एडिट करा. शेवटी Final Preview करून Instagram Reels साठी Export करा.",
+    "expectedOutput": "Professional Marathi Historical Storytelling Video",
+    "platform": "Instagram Reels and YouTube Shorts"
+  },
+  "certificateUrl": "",
+  "status": "active",
+  "mark": "C",
+  "color": "teal",
+  "schemaVersion": "1.0.0",
+  "contentVersion": "1.0.0",
+  "createdAt": "2026-10-18",
+  "updatedAt": "2026-12-04",
+  "updateHistory": [
+    {
+      "date": "2026-12-04",
+      "version": "1.0.0",
+      "changes": "Added Captions AI lesson with 30 Marathi Q&A, Lal Mahal demo script, cinematic editing prompt, workflow, important notes, practical example and learning outcomes. Original supplied ID AI-007 was already assigned; registered as AI-014."
+    }
+  ]
+}
