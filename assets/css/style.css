@@ -185,3 +185,7 @@ body{background:#f5f7fc}
 .dark .qa-meta span{background:#312e81;color:#e0e7ff}
 .qa-pagination{max-height:180px;overflow:auto;padding:3px}
 @media(max-width:540px){.prompt-panel{padding:14px}.prompt-panel-head{align-items:flex-start;flex-direction:column}.timeline-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.task-meta{flex-direction:column;align-items:flex-start}.qa-pagination{max-height:140px}}
+
+
+/* Captions AI lesson: structured question details */
+.qa-extra{margin-top:14px;padding:12px 14px;border:1px solid var(--border);border-radius:12px;background:var(--surface-soft,rgba(127,127,127,.06))}.qa-extra ul{margin:8px 0 0;padding-left:22px}.qa-extra li{margin:5px 0;line-height:1.55}.qa-prompt pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:520px;overflow:auto}
