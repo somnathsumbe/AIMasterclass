@@ -170,6 +170,21 @@
       "status": "active",
       "mark": "P",
       "color": "teal"
+    },
+    {
+      "id": "AI-013",
+      "name": "Google AI Studio",
+      "slug": "google-ai-studio",
+      "category": "AI App Development & Vibe Coding",
+      "classTitle": "Google AI Studio – Application, Website आणि Games तयार करणे",
+      "lectureNumber": 12,
+      "lectureDate": "2026-12-04",
+      "questionCount": 20,
+      "officialUrl": "https://aistudio.google.com/",
+      "file": "data/tools/google-ai-studio.json",
+      "status": "active",
+      "mark": "A",
+      "color": "indigo"
     }
   ]
 }
