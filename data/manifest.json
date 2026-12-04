@@ -185,6 +185,21 @@
       "status": "active",
       "mark": "A",
       "color": "indigo"
+    },
+    {
+      "id": "AI-014",
+      "name": "Captions AI",
+      "slug": "captions-ai",
+      "category": "AI Video Editing",
+      "classTitle": "Captions AI वापरून Professional AI Video Editing",
+      "lectureNumber": 7,
+      "lectureDate": "2026-10-18",
+      "questionCount": 30,
+      "officialUrl": "https://www.captions.ai/",
+      "file": "data/tools/captions-ai.json",
+      "status": "active",
+      "mark": "C",
+      "color": "teal"
     }
   ]
 }
