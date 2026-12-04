@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-10-18",
+  "updatedAt": "2026-12-04",
   "description": "AI Masterclass tool manifest. Each tool is stored in an independent JSON file.",
   "tools": [
     {
@@ -155,6 +155,21 @@
       "status": "active",
       "mark": "S",
       "color": "pink"
+    },
+    {
+      "id": "AI-012",
+      "name": "Google Flow",
+      "slug": "google-flow",
+      "category": "AI Video Generation & Advertisement",
+      "classTitle": "Google Flow – AI Video Advertisement Creation Using ChatGPT",
+      "lectureNumber": 6,
+      "lectureDate": "2026-10-18",
+      "questionCount": 30,
+      "officialUrl": "https://flow.google/",
+      "file": "data/tools/google-flow.json",
+      "status": "active",
+      "mark": "P",
+      "color": "teal"
     }
   ]
 }
