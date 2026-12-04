@@ -1,0 +1,349 @@
+{
+  "id": "AI-013",
+  "toolName": "Google AI Studio",
+  "category": "AI App Development & Vibe Coding",
+  "classTitle": "Google AI Studio – Application, Website आणि Games तयार करणे",
+  "lectureNumber": 12,
+  "lectureDate": "2026-12-04",
+  "officialUrl": "https://aistudio.google.com/",
+  "description": "या Chapter मध्ये ChatGPT च्या मदतीने Detailed Master Prompt तयार करून Google AI Studio च्या Build Mode मध्ये Gemini वापरून Web Applications, Websites, Dashboards आणि Browser-based Games कसे तयार करायचे हे शिकणार आहोत. त्यासोबत Preview, Code Review, Testing, Debugging, API Security, Backend Integration आणि Deployment यांची मूलभूत प्रक्रिया समजून घेणार आहोत.",
+  "usage": [
+    {
+      "title": "1. Google AI Studio म्हणजे काय?",
+      "content": "Google AI Studio हे Gemini models वापरून प्रयोग, Prompt Testing आणि AI-powered Applications तयार करण्यासाठी Google चे Developer Platform आहे. Build Mode मध्ये आपण आपल्या कल्पनेचे वर्णन Prompt मध्ये देऊ शकतो आणि Gemini त्यानुसार Application चा Code व Preview तयार करण्यात मदत करतो."
+    },
+    {
+      "title": "2. Google AI Studio कसे Open करायचे?",
+      "content": "Browser मध्ये https://aistudio.google.com/ उघडा. Google Account ने Sign in करा. उपलब्ध Home Screen मधून Build किंवा Build your idea with Gemini असा पर्याय निवडा. UI मधील पर्यायांची नावे वेळेनुसार बदलू शकतात."
+    },
+    {
+      "title": "3. Build Mode म्हणजे काय?",
+      "content": "Build Mode हा Prompt-driven app development workspace आहे. येथे आपण Natural Language मध्ये Application ची गरज सांगतो. Gemini Code तयार करतो, Project Files तयार किंवा बदलतो आणि समर्थित Web App साठी Preview दाखवतो."
+    },
+    {
+      "title": "4. Application बनवण्यापूर्वी Planning",
+      "content": "Application चे उद्दिष्ट, Target Users, मुख्य Features, Pages, User Flow, Design Style, Mobile/Desktop Layout, Data कुठे साठवायचा आणि Login आवश्यक आहे का हे आधी ठरवा. छोट्या MVP पासून सुरुवात करा आणि नंतर Features वाढवा."
+    },
+    {
+      "title": "5. ChatGPT कडून Master Prompt तयार करून घेणे",
+      "content": "ChatGPT ला तुमची कल्पना, कोण वापरणार, कोणत्या समस्या सोडवायच्या, आवश्यक Features, Design Reference, Tech Constraints आणि अपेक्षित Output सांगा. ChatGPT कडून Developer-ready Master Prompt, Page Structure, Component List, Data Model आणि Acceptance Criteria तयार करून घ्या."
+    },
+    {
+      "title": "6. Master Prompt मध्ये काय असावे?",
+      "content": "Project Overview, User Roles, Pages, Features, UI/UX Requirements, Responsive Breakpoints, Data Model, Validation Rules, Error States, Loading States, Accessibility, Security Requirements, Testing Checklist आणि Deliverables यांचा समावेश असावा."
+    },
+    {
+      "title": "7. Google AI Studio मध्ये Application Generate करणे",
+      "content": "Build Mode मध्ये नवीन Project सुरू करा. ChatGPT कडून मिळालेला Master Prompt Paste करा आणि Generate/Send करा. Gemini कडून तयार होणारा Code आणि Preview तपासा. मोठा Project असल्यास एकाच वेळी सर्व Features न मागता टप्प्याटप्प्याने तयार करा."
+    },
+    {
+      "title": "8. कोणत्या प्रकारची Applications तयार करता येतात?",
+      "content": "Browser-based Business Tools, Educational Apps, Quiz Games, Calculators, Admin Dashboards, Product Catalogues, E-commerce Prototypes, Food Ordering Interfaces, Personal Trackers आणि Interactive Games यांसारखे Projects तयार करण्यास मदत मिळू शकते. प्रत्यक्ष वापरासाठी आवश्यक Backend आणि Integrations स्वतंत्रपणे जोडावे लागू शकतात."
+    },
+    {
+      "title": "9. Website आणि Web Application मधील फरक",
+      "content": "Website प्रामुख्याने माहिती दाखवते; Web Application मध्ये User Input, Login, Data Processing, Dashboard किंवा Interactive Features असतात. Google AI Studio मध्ये दोन्ही प्रकारचे Web Projects तयार करता येऊ शकतात."
+    },
+    {
+      "title": "10. Games कसे तयार करायचे?",
+      "content": "Game ची कल्पना, Rules, Player Controls, Score System, Levels, Timer, Sound, Start/Pause/Restart आणि Win/Lose Conditions स्पष्ट लिहा. सुरुवातीला Duck Shooting, Quiz, Memory Match किंवा Simple Arcade सारखा Browser-based Game तयार करा. नंतर Collision Detection, Difficulty आणि Touch Controls तपासा."
+    },
+    {
+      "title": "11. Prompt नंतर सुधारणा कशी करायची?",
+      "content": "पहिल्या Output नंतर एकावेळी एक बदल मागा. उदाहरणार्थ: 'Mobile navigation fix करा', 'Score reset bug दुरुस्त करा', 'Form validation जोडा'. बदल केल्यानंतर संबंधित Feature पुन्हा तपासा. मोठे बदल करण्यापूर्वी Code Backup किंवा Git Commit ठेवा."
+    },
+    {
+      "title": "12. Code आणि Project Files तपासणे",
+      "content": "Generated Project मधील महत्त्वाच्या Files, Components, Dependencies आणि API Calls तपासा. फक्त Preview योग्य दिसतो म्हणून Code सुरक्षित किंवा Production-ready आहे असे समजू नका. अनावश्यक Packages, Duplicate Logic, Hard-coded Values आणि Console Errors तपासा."
+    },
+    {
+      "title": "13. Preview आणि Functional Testing",
+      "content": "प्रत्येक Button, Link, Form, Search, Filter, Navigation, Game Controls आणि Data Flow प्रत्यक्ष वापरून पाहा. Empty State, Invalid Input, Loading State, Network Failure आणि API Error यांचीही चाचणी करा."
+    },
+    {
+      "title": "14. Responsive Design Testing",
+      "content": "मोबाइल, Tablet आणि Desktop या वेगवेगळ्या Screen Sizes वर Layout तपासा. Horizontal Scroll, कट होणारा Text, लहान Tap Targets, Modal Overflow आणि Keyboard उघडल्यावर होणारे Layout Issues दुरुस्त करा."
+    },
+    {
+      "title": "15. API Key आणि Security",
+      "content": "Gemini API Key किंवा इतर Secret कधीही Public Frontend Code, GitHub Repository किंवा Client-side JavaScript मध्ये Hard-code करू नका. Production मध्ये Server-side Environment Variables किंवा Secret Manager वापरा. Authentication, Authorization, Input Validation आणि Rate Limits यांचाही विचार करा."
+    },
+    {
+      "title": "16. Database आणि Backend कधी आवश्यक?",
+      "content": "फक्त Browser मध्ये तात्पुरता Data ठेवायचा असल्यास LocalStorage किंवा IndexedDB पुरेसे असू शकतात. अनेक Users, Login, Cloud Sync, Orders, Payments किंवा Shared Records आवश्यक असल्यास Firebase, Firestore किंवा स्वतंत्र Backend/API आवश्यक असू शकतो. योग्य Architecture गरजेनुसार निवडा."
+    },
+    {
+      "title": "17. GitHub Backup आणि Version Control",
+      "content": "Project Code नियमितपणे GitHub मध्ये Save करा. Meaningful Commit Messages वापरा. मोठे AI-generated Changes करण्यापूर्वी Working Version जतन करा, जेणेकरून चुकीचा बदल झाल्यास मागील Version कडे परत जाता येईल."
+    },
+    {
+      "title": "18. Deployment आणि Maintenance",
+      "content": "Testing पूर्ण झाल्यावर उपलब्ध Publish/Deploy पर्याय तपासा. Google Cloud Run किंवा योग्य Hosting Platform वापरून Web App Live करता येऊ शकतो. Deploy झाल्यानंतर Live URL, API Configuration, Permissions, Logs, Performance आणि Mobile Experience पुन्हा तपासा. Deployment नंतरही Bug Fixes आणि Updates करावे लागतात."
+    }
+  ],
+  "examples": [
+    {
+      "title": "Shooting Duck Game",
+      "content": "Duck स्क्रीनवर वेगवेगळ्या ठिकाणी दिसेल. Player क्लिक किंवा Touch करून Duck ला Hit करेल. Score, Timer, Lives, Start आणि Restart पर्याय असतील."
+    },
+    {
+      "title": "Educational Learning Website",
+      "content": "विषयानुसार Chapters, Lessons, Q&A, Progress Tracking आणि Quiz असलेली Responsive Learning Website."
+    },
+    {
+      "title": "Food Ordering Application",
+      "content": "Menu, Product Details, Cart, Quantity Controls, Customer Form आणि Order Summary असलेला Prototype. वास्तविक Orders साठी सुरक्षित Backend आवश्यक आहे."
+    },
+    {
+      "title": "Business Management Dashboard",
+      "content": "Sales Summary, Charts, Recent Orders, Search, Filters आणि Responsive Sidebar असलेला Dashboard."
+    },
+    {
+      "title": "Quiz Game",
+      "content": "Multiple Choice Questions, Timer, Score Calculation, Correct Answer Feedback आणि Final Result Screen."
+    },
+    {
+      "title": "Personal Management App",
+      "content": "Tasks, Daily Goals, Notes आणि Progress यांचे व्यवस्थापन करणारे साधे App. वैयक्तिक Browser Data साठी LocalStorage वापरता येईल."
+    },
+    {
+      "title": "E-commerce Website Prototype",
+      "content": "Product Listing, Category Filter, Product Detail आणि Cart UI. वास्तविक Payment किंवा Customer Data साठी Secure Server Integration आणि Payment Provider आवश्यक आहे."
+    }
+  ],
+  "promptFramework": {
+    "name": "Application Master Prompt Structure",
+    "description": "ChatGPT ला खालील माहिती दिल्यास Google AI Studio साठी अधिक स्पष्ट आणि तपासता येण्याजोगा Master Prompt तयार करता येतो.",
+    "steps": [
+      {
+        "name": "Role",
+        "meaning": "AI ने कोणत्या भूमिकेत काम करायचे ते सांगा.",
+        "example": "Act as a senior full-stack developer and UI/UX designer."
+      },
+      {
+        "name": "Project Goal",
+        "meaning": "काय तयार करायचे आणि कोणती समस्या सोडवायची ते स्पष्ट करा.",
+        "example": "Build a responsive educational quiz application for students."
+      },
+      {
+        "name": "Target Users",
+        "meaning": "Application कोण वापरणार ते नमूद करा.",
+        "example": "Students, teachers and parents."
+      },
+      {
+        "name": "Features",
+        "meaning": "सर्व आवश्यक Features स्पष्ट यादीत द्या.",
+        "example": "Quiz, timer, score, progress tracking and review answers."
+      },
+      {
+        "name": "Pages and User Flow",
+        "meaning": "Pages आणि एका Screen वरून दुसऱ्यावर जाण्याचा Flow सांगा.",
+        "example": "Home → Select Quiz → Play Quiz → Result → Review."
+      },
+      {
+        "name": "UI/UX",
+        "meaning": "Visual Style, Layout आणि Accessibility सांगा.",
+        "example": "Clean modern UI, readable typography, clear focus states and touch-friendly controls."
+      },
+      {
+        "name": "Data and Backend",
+        "meaning": "Data कुठे आणि कसा साठवायचा ते ठरवा.",
+        "example": "Use local mock data for the prototype; keep database integration separate."
+      },
+      {
+        "name": "Validation and Errors",
+        "meaning": "Invalid Input, Empty State आणि Error Handling सांगा.",
+        "example": "Show field-level validation and friendly API error messages."
+      },
+      {
+        "name": "Testing",
+        "meaning": "स्वीकारण्यापूर्वी कोणत्या गोष्टी तपासायच्या ते लिहा.",
+        "example": "Test all controls, keyboard navigation, mobile layout and score calculation."
+      },
+      {
+        "name": "Deliverables",
+        "meaning": "शेवटी कोणते Output अपेक्षित आहेत ते सांगा.",
+        "example": "Working preview, readable source files and deployment instructions."
+      }
+    ]
+  },
+  "masterPromptTemplate": {
+    "title": "Master Prompt – Website / Application / Game",
+    "prompt": "Act as a senior full-stack developer, UI/UX designer and QA engineer. Build a complete, responsive [WEBSITE / WEB APPLICATION / BROWSER GAME] named [PROJECT NAME].\n\nPROJECT GOAL:\n[Explain the problem this project solves and its target users.]\n\nREQUIRED PAGES:\n[List pages and navigation flow.]\n\nCORE FEATURES:\n[List features with expected behaviour.]\n\nDESIGN REQUIREMENTS:\n- Modern, clean and consistent visual design.\n- Mobile-first responsive layout for mobile, tablet and desktop.\n- Accessible labels, keyboard support, visible focus states and readable contrast.\n- Include loading, empty, success and error states.\n\nTECHNICAL REQUIREMENTS:\n- Use a maintainable component structure and reusable UI components.\n- Keep data, UI and business logic separated.\n- Validate all user inputs.\n- Do not hard-code secrets or API keys in client-side code.\n- Use mock data until real backend/API integration is explicitly configured.\n- Explain any required environment variables and external services without exposing secret values.\n\nQUALITY CHECKLIST:\n- Every button, link, form and interaction must work.\n- No placeholder controls that appear functional but do nothing.\n- Test main user flows, edge cases and responsive layouts.\n- Fix console errors and obvious accessibility issues.\n- Do not claim a feature is complete unless it is implemented and tested.\n\nDELIVERABLES:\n1. Working application preview.\n2. Organized source files.\n3. Brief explanation of architecture and important files.\n4. Setup and deployment instructions.\n5. Known limitations and a manual testing checklist.\n\nBefore implementation, identify any critical missing requirements. If assumptions are needed, state them clearly and proceed with a small working MVP."
+  },
+  "individualPromptTemplate": {
+    "title": "Individual Feature / Bug Fix Prompt",
+    "prompt": "In the existing project [PROJECT NAME], implement or fix only this requirement:\n\nTASK:\n[Describe one feature or bug precisely.]\n\nEXPECTED BEHAVIOUR:\n[Explain what the user should see or what should happen.]\n\nCONSTRAINTS:\n- Preserve existing working features and visual style.\n- Reuse existing components and project conventions.\n- Do not rewrite unrelated files or remove existing functionality.\n- Handle loading, empty, invalid and error states where relevant.\n- Do not expose API keys or secrets.\n\nACCEPTANCE TESTS:\n1. [Test case 1]\n2. [Test case 2]\n3. [Test case 3]\n\nAfter the change, summarize the files modified and the tests performed. If a test cannot be run, clearly say so."
+  },
+  "learningOutcomes": [
+    "Google AI Studio आणि Build Mode ची ओळख समजणे.",
+    "ChatGPT कडून Developer-ready Master Prompt तयार करणे.",
+    "Gemini वापरून Web Application, Website आणि Browser Game तयार करणे.",
+    "Prompt द्वारे Features टप्प्याटप्प्याने सुधारणा करणे.",
+    "Preview, Functional Testing आणि Responsive Testing करणे.",
+    "API Key, Backend आणि Data Security चे महत्त्व समजणे.",
+    "GitHub Backup आणि Version Control वापरणे.",
+    "Application योग्य Hosting Platform वर Deploy करून Live तपासणे."
+  ],
+  "practicalTask": {
+    "title": "Build a Responsive Quiz Game with Google AI Studio",
+    "task": "ChatGPT कडून Quiz Game साठी Master Prompt तयार करा. त्यात Home Screen, Category Selection, 10 Questions, Timer, Score, Result Screen, Restart आणि Mobile Responsive UI समाविष्ट करा. Prompt Google AI Studio च्या Build Mode मध्ये वापरा. तयार झालेल्या Game मधील प्रत्येक Button, Score Calculation, Timer आणि Mobile Layout तपासा. नंतर एक Bug Fix Prompt देऊन किमान एक सुधारणा करा.",
+    "expectedOutput": "Playable responsive browser-based Quiz Game with tested controls and a short testing checklist."
+  },
+  "questions": [
+    {
+      "id": "Q-001",
+      "question": "Google AI Studio म्हणजे काय?",
+      "answer": "Google AI Studio हे Gemini AI वापरून AI प्रयोग, Prompt Testing आणि Applications तयार करण्यासाठी Google चे Developer Platform आहे.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-002",
+      "question": "Google AI Studio ची अधिकृत Website कोणती आहे?",
+      "answer": "https://aistudio.google.com/ ही Google AI Studio ची अधिकृत Website आहे.",
+      "marks": 1,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-003",
+      "question": "Build Mode म्हणजे काय?",
+      "answer": "Build Mode मध्ये आपण Prompt देऊन Application चा Code आणि समर्थित Web App चे Preview तयार करू शकतो.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-004",
+      "question": "Google AI Studio मध्ये Application तयार करण्यापूर्वी काय करावे?",
+      "answer": "Application चे Goal, Target Users, Pages, Features, Design आणि Data Requirements यांचे Planning करावे.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-005",
+      "question": "ChatGPT चा Google AI Studio सोबत काय उपयोग आहे?",
+      "answer": "ChatGPT च्या मदतीने Detailed Master Prompt, Feature Requirements आणि Bug Fix Prompts तयार करता येतात.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-006",
+      "question": "Master Prompt म्हणजे काय?",
+      "answer": "Application कसे दिसावे, कोणती Features असावीत आणि कसे काम करावे याबद्दलच्या सविस्तर मुख्य सूचनांना Master Prompt म्हणतात.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-007",
+      "question": "Individual Prompt कशासाठी वापरतात?",
+      "answer": "एका विशिष्ट Feature मध्ये बदल करणे किंवा एखादा Bug Fix करणे यासाठी Individual Prompt वापरतात.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-008",
+      "question": "Google AI Studio मध्ये कोणत्या प्रकारचे Projects तयार करता येतात?",
+      "answer": "Websites, Dashboards, Educational Apps, Business Tools, Quiz Games आणि Browser-based Games यांसारखे Projects तयार करता येतात.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-009",
+      "question": "Website आणि Web Application मध्ये काय फरक आहे?",
+      "answer": "Website मुख्यतः माहिती दाखवते; Web Application मध्ये User Input, Data Processing आणि Interactive Features असतात.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "Q-010",
+      "question": "Game तयार करताना Prompt मध्ये कोणत्या गोष्टी लिहाव्यात?",
+      "answer": "Game Rules, Controls, Score, Timer, Levels, Start, Pause, Restart आणि Win/Lose Conditions स्पष्ट लिहाव्यात.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-011",
+      "question": "Preview म्हणजे काय?",
+      "answer": "Preview म्हणजे तयार होत असलेल्या Application चे प्रत्यक्ष चालणारे किंवा उपलब्ध स्वरूपातील दृश्य तपासणे.",
+      "marks": 1,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-012",
+      "question": "Functional Testing का आवश्यक आहे?",
+      "answer": "Buttons, Forms, Links आणि इतर Features अपेक्षेप्रमाणे काम करतात का हे तपासण्यासाठी Functional Testing आवश्यक आहे.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-013",
+      "question": "Responsive Design म्हणजे काय?",
+      "answer": "वेगवेगळ्या Screen Sizes वर Application योग्य प्रकारे दिसणे आणि वापरता येणे म्हणजे Responsive Design.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-014",
+      "question": "API Key Frontend Code मध्ये ठेवणे धोकादायक का आहे?",
+      "answer": "Frontend Code वापरकर्त्यांना दिसू शकतो. त्यामुळे API Key चोरी किंवा गैरवापर होऊ शकतो. Production Secrets Server-side सुरक्षित ठेवावेत.",
+      "marks": 3,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "Q-015",
+      "question": "Backend आणि Database कधी आवश्यक असतात?",
+      "answer": "Login, अनेक Users, Cloud Sync, Orders किंवा कायमस्वरूपी Shared Data आवश्यक असल्यास Backend आणि Database वापरतात.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "Q-016",
+      "question": "GitHub चा उपयोग काय?",
+      "answer": "GitHub वर Code Backup, Version History आणि Team Collaboration करता येते. चुकीचा बदल झाल्यास मागील Version कडे परत जाता येते.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-017",
+      "question": "Deployment म्हणजे काय?",
+      "answer": "Application Hosting Platform वर प्रकाशित करून इंटरनेटवर वापरता येईल असा Live URL उपलब्ध करून देण्याच्या प्रक्रियेला Deployment म्हणतात.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-018",
+      "question": "AI Studio मधून तयार झालेले Application थेट Production-ready असते का?",
+      "answer": "नाही. Code Review, Security, Backend Configuration, Functional Testing, Performance आणि Deployment नंतरची तपासणी आवश्यक असते.",
+      "marks": 3,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "Q-019",
+      "question": "Google AI Studio वापरून तयार केलेले प्रत्येक Mobile App थेट मोबाईलवर Install करता येते का?",
+      "answer": "नाही. Build Mode मधील Web App Preview आणि Native Android/iOS App वेगळे असतात. Native App साठी संबंधित Mobile Development Toolchain आणि Build प्रक्रिया लागू शकते.",
+      "marks": 3,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "Q-020",
+      "question": "ChatGPT आणि Google AI Studio एकत्र वापरण्याची प्रक्रिया सांगा.",
+      "answer": "प्रथम ChatGPT कडून Master Prompt तयार करावा. तो Google AI Studio Build Mode मध्ये द्यावा. Gemini कडून Application तयार करून घ्यावे. Preview व Testing करावी, Bugs Fix करावेत आणि नंतर योग्य Hosting Platform वर Deploy करावे.",
+      "marks": 3,
+      "difficulty": "Medium"
+    }
+  ],
+  "status": "active",
+  "mark": "A",
+  "color": "indigo",
+  "schemaVersion": "1.0.0",
+  "contentVersion": "1.0.0",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "updateHistory": [
+    {
+      "date": "2026-12-04",
+      "version": "1.0.0",
+      "changes": "Added Google AI Studio chapter with 18 usage notes, 7 project examples, application prompt framework, copy-paste Master and Individual prompts, learning outcomes, practical task and 20 Q&A."
+    }
+  ]
+}
