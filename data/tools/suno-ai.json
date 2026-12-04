@@ -1,0 +1,268 @@
+{
+  "id": "AI-011",
+  "toolName": "Suno AI",
+  "category": "AI Audio & Music Generation",
+  "classTitle": "AI Music Generation Using ChatGPT and Suno AI",
+  "lectureNumber": 5,
+  "lectureDate": "2026-10-18",
+  "officialUrl": "https://suno.com/",
+  "description": "या क्लासमध्ये ChatGPT च्या मदतीने Music Generation Prompts तयार करणे आणि Suno AI चा वापर करून स्वतःची गाणी, संगीत, Instrumental Music आणि Background Music तयार करणे शिकणार आहोत. योग्य Prompt Engineering वापरून आपल्या कल्पनेनुसार AI Music तयार करता येते.",
+  "usage": [
+    {
+      "title": "1. AI Audio Generation म्हणजे काय?",
+      "content": "AI Audio Generation म्हणजे Artificial Intelligence च्या मदतीने आवाज, गाणी, संगीत, Background Music आणि Instrumental Tracks तयार करणे. आपण फक्त आपली कल्पना आणि Prompt दिला की AI त्यानुसार Audio तयार करू शकते."
+    },
+    {
+      "title": "2. Suno AI म्हणजे काय?",
+      "content": "Suno AI हे AI Music Generation Tool आहे. यामध्ये आपण Text Prompt किंवा Lyrics देऊन गाणी तयार करू शकतो. गाण्याचा प्रकार, संगीत, आवाज, Mood आणि Style यानुसार Music Generate करता येते."
+    },
+    {
+      "title": "3. ChatGPT चा वापर कसा करायचा?",
+      "content": "सर्वप्रथम ChatGPT मध्ये आपल्याला कोणत्या प्रकारचे गाणे बनवायचे आहे ते सांगायचे. ChatGPT आपल्यासाठी व्यवस्थित Music Prompt, Lyrics, Music Style, Genre, Mood आणि Vocal Instructions तयार करेल. त्यानंतर हा Prompt Suno AI मध्ये वापरायचा."
+    },
+    {
+      "title": "4. Suno AI मध्ये गाणे कसे तयार करायचे?",
+      "content": "Step 1: https://suno.com/ वेबसाइट ओपन करा. Step 2: Account मध्ये Sign In करा. Step 3: Create पर्याय निवडा. Step 4: Custom Mode वापरून स्वतःचे Lyrics आणि Style Instructions द्या किंवा Simple Mode मध्ये वर्णन लिहा. Step 5: Create वर क्लिक करा. Step 6: तयार झालेले Music ऐका आणि योग्य Version निवडा."
+    },
+    {
+      "title": "5. Music Prompt म्हणजे काय?",
+      "content": "Music Prompt म्हणजे AI ला कोणत्या प्रकारचे गाणे तयार करायचे आहे हे समजावून सांगणाऱ्या सूचना. उदाहरणार्थ: Romantic Hindi Song, Emotional Male Voice, Soft Piano, Acoustic Guitar, Slow Tempo आणि Cinematic Music."
+    },
+    {
+      "title": "6. Music Genres म्हणजे गाण्यांचे प्रकार",
+      "content": "गाण्यांचे अनेक प्रकार असतात. उदाहरणार्थ: Classical, Bollywood, Pop, Rock, Hip-Hop, Rap, Jazz, EDM, Folk, Devotional, Romantic, Sad Song, Lo-fi, Country, Acoustic, Instrumental आणि Electronic Music."
+    },
+    {
+      "title": "7. Song Mood म्हणजे काय?",
+      "content": "Song Mood म्हणजे गाण्याचा भाव किंवा भावना. उदाहरणार्थ: Happy, Sad, Romantic, Emotional, Energetic, Motivational, Peaceful, Inspirational, Relaxing आणि Spiritual."
+    },
+    {
+      "title": "8. Vocal Types म्हणजे काय?",
+      "content": "गाण्यामध्ये कोणत्या प्रकारचा आवाज वापरायचा हे ठरवणे म्हणजे Vocal Selection. उदाहरणार्थ: Male Vocal, Female Vocal, Duet, Child-like Vocal, Deep Voice, Soft Voice, Powerful Voice आणि Choir."
+    },
+    {
+      "title": "9. Instrumental Music",
+      "content": "Instrumental Music म्हणजे शब्द किंवा Lyrics नसलेले संगीत. यामध्ये Piano, Guitar, Flute, Violin, Drums आणि इतर वाद्यांचा वापर केला जातो. Meditation, YouTube Videos, Reels आणि Background Music साठी याचा उपयोग होतो."
+    },
+    {
+      "title": "10. Lyrics आणि Music Style",
+      "content": "Lyrics म्हणजे गाण्याचे शब्द. Music Style म्हणजे त्या शब्दांना कोणत्या पद्धतीचे संगीत आणि आवाज द्यायचा हे सांगणाऱ्या सूचना. Suno AI मध्ये Custom Mode वापरून Lyrics आणि Style वेगवेगळे देता येतात."
+    },
+    {
+      "title": "11. YouTube साठी AI Music",
+      "content": "AI Music वापरून YouTube Videos, Cartoon Videos, Storytelling, Motivational Videos, Short Films आणि Background Music तयार करता येते. वापरण्यापूर्वी Suno च्या संबंधित Commercial Usage आणि Subscription Terms तपासणे आवश्यक आहे."
+    },
+    {
+      "title": "12. Prompt Engineering चे महत्त्व",
+      "content": "जितका स्पष्ट आणि तपशीलवार Prompt असेल तितके AI ला आपली अपेक्षा समजणे सोपे जाते. Genre, Mood, Vocal Type, Instruments, Tempo, Language आणि Song Structure यांचा उल्लेख करावा."
+    }
+  ],
+  "promptFramework": {
+    "name": "RCTRO Prompt Framework",
+    "steps": [
+      {
+        "name": "Role",
+        "meaning": "AI ने कोणत्या भूमिकेत काम करावे?",
+        "example": "Act as an expert music composer and songwriter."
+      },
+      {
+        "name": "Context",
+        "meaning": "गाण्याची पार्श्वभूमी काय आहे?",
+        "example": "I want to create an emotional Marathi song about mother and family."
+      },
+      {
+        "name": "Task",
+        "meaning": "AI कडून नेमके काय करून घ्यायचे आहे?",
+        "example": "Write original song lyrics and create a detailed Suno AI music prompt."
+      },
+      {
+        "name": "Rules",
+        "meaning": "कोणत्या सूचना आणि अटी पाळायच्या आहेत?",
+        "example": "Use simple Marathi, meaningful lyrics, emotional expressions and original content."
+      },
+      {
+        "name": "Output",
+        "meaning": "उत्तर कोणत्या स्वरूपात पाहिजे?",
+        "example": "Provide Song Title, Lyrics, Genre, Mood, Vocal Style, Instruments and Suno Style Prompt separately."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "title": "Example 1: ChatGPT मध्ये सुरुवातीचा Prompt",
+      "content": "Act as a professional AI music composer. I want to create an original Marathi song using Suno AI. First understand my idea, then suggest the best music genre, mood, vocal style and instruments. Write meaningful original Marathi lyrics with Intro, Verse, Chorus, Bridge and Outro. Finally, provide a detailed Suno AI Style Prompt separately. Keep the lyrics simple, emotional and memorable."
+    },
+    {
+      "title": "Example 2: Marathi Romantic Song",
+      "content": "Create an original Marathi romantic song about two people falling in love. Genre: Romantic Bollywood Pop. Mood: Beautiful, emotional and dreamy. Vocal: Soft Male Voice. Instruments: Acoustic Guitar, Piano, Light Strings and Soft Drums. Tempo: Slow to Medium. Language: Marathi. Generate meaningful lyrics with a catchy chorus."
+    },
+    {
+      "title": "Example 3: Motivational Song",
+      "content": "Create an energetic motivational Hindi song about hard work, success and never giving up. Genre: Inspirational Pop Rock. Mood: Powerful, Uplifting and Energetic. Vocal: Powerful Male Voice. Instruments: Electric Guitar, Drums, Piano and Orchestral Strings. Tempo: Fast. Include a powerful and memorable chorus."
+    },
+    {
+      "title": "Example 4: Devotional Song",
+      "content": "Create an original Marathi devotional song dedicated to Lord Vitthal. Genre: Marathi Abhang and Devotional Folk. Mood: Peaceful, Spiritual and Emotional. Vocal: Traditional Male Voice with Group Chorus. Instruments: Harmonium, Tabla, Taal and Flute. Include devotional lyrics and a memorable chorus."
+    },
+    {
+      "title": "Example 5: YouTube Background Music",
+      "content": "Create peaceful cinematic instrumental background music for a Marathi historical storytelling YouTube video. Mood: Mysterious, Emotional and Dramatic. Instruments: Cinematic Strings, Deep Drums, Flute and Orchestral Percussion. No Vocals and No Lyrics. Build suspense gradually."
+    },
+    {
+      "title": "Example 6: Female Voice Song",
+      "content": "Create an original Hindi romantic song with a beautiful soft female vocal. Genre: Acoustic Bollywood. Mood: Romantic, Dreamy and Emotional. Instruments: Piano, Acoustic Guitar, Soft Strings and Light Percussion. Tempo: Medium Slow. Use expressive vocals and a catchy chorus."
+    }
+  ],
+  "songTypes": [
+    {
+      "name": "Bollywood",
+      "description": "भारतीय चित्रपटांमधील लोकप्रिय गाण्यांची शैली."
+    },
+    {
+      "name": "Pop",
+      "description": "आधुनिक, आकर्षक आणि सहज लक्षात राहणारी गाणी."
+    },
+    {
+      "name": "Rock",
+      "description": "Electric Guitar आणि Drums असलेले दमदार संगीत."
+    },
+    {
+      "name": "Hip-Hop",
+      "description": "Rhythm, Beat आणि Rap आधारित संगीत."
+    },
+    {
+      "name": "Rap",
+      "description": "तालबद्ध पद्धतीने वेगाने शब्द सादर करणे."
+    },
+    {
+      "name": "Classical",
+      "description": "शास्त्रीय संगीतावर आधारित गायन आणि वादन."
+    },
+    {
+      "name": "Devotional",
+      "description": "भक्तिगीते, भजन आणि अभंग."
+    },
+    {
+      "name": "Romantic",
+      "description": "प्रेम आणि भावनांवर आधारित गाणी."
+    },
+    {
+      "name": "Sad / Emotional",
+      "description": "दुःख, विरह आणि भावनिक प्रसंगांसाठी गाणी."
+    },
+    {
+      "name": "EDM",
+      "description": "Electronic Dance Music आणि वेगवान Beats."
+    },
+    {
+      "name": "Lo-fi",
+      "description": "Relaxing आणि शांत वातावरण निर्माण करणारे संगीत."
+    },
+    {
+      "name": "Folk",
+      "description": "लोकसंगीत, पारंपरिक वाद्ये आणि प्रादेशिक शैली."
+    },
+    {
+      "name": "Jazz",
+      "description": "विशिष्ट Rhythm, Improvisation आणि Instrumental शैली."
+    },
+    {
+      "name": "Country",
+      "description": "Acoustic Guitar आणि कथात्मक गायनावर आधारित शैली."
+    },
+    {
+      "name": "Instrumental",
+      "description": "Lyrics आणि गायनाशिवाय फक्त वाद्यांमधून तयार केलेले संगीत."
+    }
+  ],
+  "questions": [
+    {
+      "id": "AI-005-Q01",
+      "question": "AI Audio Generation म्हणजे काय?",
+      "answer": "AI च्या मदतीने गाणी, संगीत, आवाज आणि Background Music तयार करणे म्हणजे AI Audio Generation."
+    },
+    {
+      "id": "AI-005-Q02",
+      "question": "Suno AI म्हणजे काय?",
+      "answer": "Suno AI हे Text Prompt किंवा Lyrics वापरून गाणी आणि संगीत तयार करणारे AI Tool आहे."
+    },
+    {
+      "id": "AI-005-Q03",
+      "question": "Suno AI मध्ये गाणे तयार करण्यासाठी ChatGPT चा उपयोग काय?",
+      "answer": "ChatGPT च्या मदतीने Lyrics, Music Genre, Mood, Vocal Style आणि Music Prompt तयार करता येतो."
+    },
+    {
+      "id": "AI-005-Q04",
+      "question": "Music Prompt म्हणजे काय?",
+      "answer": "AI ला कोणत्या प्रकारचे संगीत तयार करायचे आहे हे सांगणाऱ्या सूचनांना Music Prompt म्हणतात."
+    },
+    {
+      "id": "AI-005-Q05",
+      "question": "Music Genre म्हणजे काय?",
+      "answer": "गाण्याची संगीतशैली म्हणजे Music Genre. उदाहरणार्थ Pop, Rock, Classical, Rap आणि Bollywood."
+    },
+    {
+      "id": "AI-005-Q06",
+      "question": "Song Mood म्हणजे काय?",
+      "answer": "गाण्याची भावना किंवा वातावरण म्हणजे Song Mood. उदाहरणार्थ Happy, Sad, Romantic आणि Motivational."
+    },
+    {
+      "id": "AI-005-Q07",
+      "question": "Instrumental Music म्हणजे काय?",
+      "answer": "Lyrics आणि गायनाशिवाय फक्त वाद्यांच्या मदतीने तयार केलेले संगीत म्हणजे Instrumental Music."
+    },
+    {
+      "id": "AI-005-Q08",
+      "question": "Suno AI मध्ये Custom Mode चा उपयोग काय?",
+      "answer": "Custom Mode मध्ये स्वतःचे Lyrics आणि Music Style Instructions देऊन गाणे तयार करता येते."
+    },
+    {
+      "id": "AI-005-Q09",
+      "question": "Vocal Types म्हणजे काय?",
+      "answer": "गाण्यात वापरल्या जाणाऱ्या आवाजाचे प्रकार म्हणजे Vocal Types. उदाहरणार्थ Male, Female आणि Duet."
+    },
+    {
+      "id": "AI-005-Q10",
+      "question": "YouTube साठी AI Music कसे वापरता येते?",
+      "answer": "Storytelling, Cartoon Videos, Motivational Videos आणि Background Music तयार करण्यासाठी AI Music वापरता येते."
+    },
+    {
+      "id": "AI-005-Q11",
+      "question": "RCTRO Prompt Framework म्हणजे काय?",
+      "answer": "Role, Context, Task, Rules आणि Output या पाच भागांमध्ये Prompt तयार करण्याची पद्धत म्हणजे RCTRO."
+    },
+    {
+      "id": "AI-005-Q12",
+      "question": "चांगला Music Prompt तयार करण्यासाठी कोणत्या गोष्टी आवश्यक आहेत?",
+      "answer": "Genre, Mood, Vocal Type, Instruments, Tempo, Language आणि Song Structure यांचा स्पष्ट उल्लेख आवश्यक आहे."
+    },
+    {
+      "id": "AI-005-Q13",
+      "question": "Lyrics म्हणजे काय?",
+      "answer": "गाण्यामध्ये गायले जाणारे शब्द म्हणजे Lyrics."
+    },
+    {
+      "id": "AI-005-Q14",
+      "question": "Suno AI मध्ये Background Music तयार करता येते का?",
+      "answer": "होय. Instrumental आणि No Vocals अशा सूचना देऊन Background Music तयार करता येते."
+    },
+    {
+      "id": "AI-005-Q15",
+      "question": "AI Music तयार केल्यानंतर काय तपासावे?",
+      "answer": "गाण्याची गुणवत्ता, Lyrics, उच्चार, संगीत आणि Suno AI च्या संबंधित वापराच्या अटी तपासाव्यात."
+    }
+  ],
+  "certificateUrl": "",
+  "status": "active",
+  "schemaVersion": "1.0.0",
+  "contentVersion": "1.0.0",
+  "createdAt": "2026-10-18",
+  "updatedAt": "2026-10-18",
+  "updateHistory": [
+    {
+      "date": "2026-10-18",
+      "version": "1.0.0",
+      "changes": "Created Suno AI Audio and Music Generation lesson with RCTRO framework, Music Genres, practical prompts and Marathi Q&A."
+    }
+  ]
+}
