@@ -1,0 +1,517 @@
+{
+  "id": "AI-012",
+  "toolName": "Google Flow",
+  "category": "AI Video Generation & Advertisement",
+  "classTitle": "Google Flow – AI Video Advertisement Creation Using ChatGPT",
+  "lectureNumber": 6,
+  "lectureDate": "2026-10-18",
+  "officialUrl": "https://flow.google/",
+  "description": "या लेक्चरमध्ये ChatGPT आणि Google Flow वापरून Professional AI Video Advertisement कशी तयार करायची हे शिकणार आहोत. सर्वप्रथम ChatGPT च्या मदतीने Advertisement ची Story, Master Prompt आणि Individual Video Prompts तयार करायचे. त्यानंतर Google Flow मध्ये प्रत्येक Scene ची Video Clip Generate करून त्या योग्य क्रमाने जोडायच्या. अशा प्रकारे 10-10 सेकंदांच्या सहा Clips वापरून 60 सेकंदांची Product Advertisement तयार करता येते.",
+  "usage": [
+    {
+      "title": "1. Google Flow म्हणजे काय?",
+      "content": "Google Flow हे Google चे AI-powered Video Creation Tool आहे. Text Prompts, Images, Frames आणि References वापरून Cinematic Video Clips तयार करता येतात. Product Advertisements, Food Brand Videos, Short Films, Promotional Videos आणि Social Media Reels तयार करण्यासाठी याचा उपयोग होतो."
+    },
+    {
+      "title": "2. Google Flow ची अधिकृत Website",
+      "content": "Google Flow वापरण्यासाठी https://flow.google/ या अधिकृत Website वर जा. आपल्या Google Account ने Login करा. उपलब्ध Features, Models आणि Credits हे Account, Plan आणि Region नुसार बदलू शकतात."
+    },
+    {
+      "title": "3. New Project कसा तयार करायचा?",
+      "content": "Step 1: https://flow.google/ उघडा. Step 2: Google Account ने Login करा. Step 3: New Project किंवा नवीन Project तयार करण्याचा पर्याय निवडा. Step 4: Project ला योग्य नाव द्या. Step 5: Prompt Box आणि उपलब्ध Generation Settings तपासा. Step 6: आता Video तयार करण्याची प्रक्रिया सुरू करा."
+    },
+    {
+      "title": "4. Video Advertisement तयार करण्यापूर्वी Planning",
+      "content": "Video Generate करण्यापूर्वी Advertisement चे Planning करणे आवश्यक आहे. Brand Name, Product Name, Target Audience, Advertisement Duration, Video Format, Story, मुख्य Message, Tagline आणि Call To Action निश्चित करावे. यामुळे संपूर्ण जाहिरात योग्य दिशेने तयार करता येते."
+    },
+    {
+      "title": "5. ChatGPT ची मदत कशी घ्यायची?",
+      "content": "ChatGPT ला आपल्या Product आणि Brand बद्दल माहिती द्यावी. त्यानंतर त्याला Professional Advertisement Director आणि Script Writer म्हणून काम करण्यास सांगावे. ChatGPT कडून Advertisement Concept, Story, Master Prompt, Scene-by-Scene Script, Individual Video Prompts, Voiceover आणि Final Tagline तयार करून घ्यावी."
+    },
+    {
+      "title": "6. Advertisement Script म्हणजे काय?",
+      "content": "Advertisement Script म्हणजे संपूर्ण जाहिरातीत काय दाखवायचे, कोणते पात्र काय करेल, कोणता संवाद किंवा Voiceover असेल आणि प्रत्येक Scene किती वेळ चालेल याचे नियोजन. Script तयार करताना सुरुवात आकर्षक असावी, मध्ये Product चे फायदे दाखवावेत आणि शेवटी ग्राहकांना Action घेण्यास सांगावे."
+    },
+    {
+      "title": "7. Master Prompt म्हणजे काय?",
+      "content": "Master Prompt म्हणजे संपूर्ण Advertisement साठी तयार केलेल्या मुख्य सूचना. यामध्ये Brand Name, Product Details, Character Appearance, Location, Story, Camera Style, Lighting, Colour Palette, Background Music, Visual Style आणि Brand Consistency यांचा समावेश असतो. प्रत्येक नवीन Clip तयार करताना Master Prompt मधील महत्त्वाच्या सूचना पुन्हा वापराव्यात."
+    },
+    {
+      "title": "8. Individual Video Prompt म्हणजे काय?",
+      "content": "Individual Video Prompt म्हणजे एका विशिष्ट Scene किंवा Clip साठी तयार केलेली स्वतंत्र सूचना. त्यामध्ये त्या Scene मधील Character, Action, Location, Camera Movement, Lighting आणि अपेक्षित दृश्य स्पष्टपणे सांगावे. प्रत्येक Clip साठी वेगळा Prompt तयार करावा."
+    },
+    {
+      "title": "9. Master Prompt आणि Individual Prompt मधील फरक",
+      "content": "Master Prompt संपूर्ण Advertisement चा Look, Feel, Characters आणि Brand Identity निश्चित करतो. Individual Prompt एका विशिष्ट Scene मध्ये काय घडले पाहिजे हे सांगतो. Master Prompt म्हणजे संपूर्ण जाहिरातीचे नियम आणि Individual Prompt म्हणजे त्या नियमांनुसार तयार होणारा प्रत्येक Scene."
+    },
+    {
+      "title": "10. 60 सेकंदांची Advertisement कशी Plan करायची?",
+      "content": "60 सेकंदांची जाहिरात तयार करण्यासाठी सहा 10 सेकंदांच्या Clips चे Planning करता येते. Clip 1: Opening Hook. Clip 2: Customer Problem. Clip 3: Product Introduction. Clip 4: Product Close-up आणि Benefits. Clip 5: Customer Experience. Clip 6: Brand Logo, Tagline आणि Call To Action. प्रत्येक Clip चा कालावधी आणि उपलब्ध Model Settings तपासाव्यात."
+    },
+    {
+      "title": "11. Master Prompt नंतर Individual Prompts कसे तयार करायचे?",
+      "content": "Step 1: ChatGPT मध्ये Master Prompt तयार करून घ्यावा. Step 2: त्याच Advertisement साठी सहा Scenes ची Script मागावी. Step 3: प्रत्येक Scene साठी स्वतंत्र Individual Prompt तयार करावा. Step 4: प्रत्येक Prompt मध्ये Character, Product आणि Visual Style चा संदर्भ द्यावा. Step 5: सर्व Prompts वेगवेगळे Copy करून Google Flow मध्ये वापरावेत. प्रत्येक Clip तयार करताना Master Prompt मधील आवश्यक सूचना आणि संबंधित Individual Prompt एकत्र वापरावा."
+    },
+    {
+      "title": "12. Google Flow मध्ये Video Generate कसा करायचा?",
+      "content": "Step 1: Google Flow मध्ये Project उघडा. Step 2: Prompt Box मध्ये Scene चे वर्णन लिहा. Step 3: आवश्यक असल्यास Image किंवा Reference जोडावे. Step 4: Generation Settings उघडाव्यात. Step 5: Video Mode आणि उपलब्ध Model निवडावा. Step 6: Aspect Ratio, Output Count आणि Generation Length निवडावी. Step 7: Generate पर्यायावर क्लिक करावा. Step 8: तयार झालेली Clip Preview करून तपासावी."
+    },
+    {
+      "title": "13. Video Model कसा निवडायचा?",
+      "content": "Google Flow मध्ये उपलब्ध Video Models आणि त्यांची Supported Features तपासावीत. Model निवडताना Video Quality, Generation Duration, Reference Support, Editing Features आणि Credits यांचा विचार करावा. सर्व Models मध्ये समान Duration किंवा Features उपलब्ध असतीलच असे नाही."
+    },
+    {
+      "title": "14. Video Resolution म्हणजे काय?",
+      "content": "Video Resolution म्हणजे व्हिडिओची Pixel Dimensions आणि दृश्याची स्पष्टता. उदाहरणार्थ 720p म्हणजे HD, 1080p म्हणजे Full HD आणि 4K म्हणजे Ultra HD. Google Flow मध्ये कोणते Resolution उपलब्ध आहे हे निवडलेल्या Model आणि Subscription Plan वर अवलंबून असते."
+    },
+    {
+      "title": "15. Aspect Ratio म्हणजे काय?",
+      "content": "Aspect Ratio म्हणजे Video ची रुंदी आणि उंची यांचे प्रमाण. 16:9 हे YouTube आणि Landscape Videos साठी वापरले जाते. 9:16 हे Instagram Reels, YouTube Shorts आणि Mobile Videos साठी उपयुक्त आहे. 1:1 हे Square Social Media Posts साठी वापरता येते. जाहिरातीच्या Platform नुसार योग्य Ratio निवडावा."
+    },
+    {
+      "title": "16. Character Consistency कशी राखायची?",
+      "content": "सर्व Clips मध्ये एकच Character दिसण्यासाठी त्याचे वय, चेहरा, केस, कपडे, शरीरयष्टी आणि इतर वैशिष्ट्ये Master Prompt मध्ये स्पष्ट लिहावीत. उपलब्ध असल्यास Character Reference किंवा Image Ingredients वापरावेत. प्रत्येक नवीन Clip मध्ये त्याच Reference चा आणि Character Description चा वापर करावा."
+    },
+    {
+      "title": "17. Product Consistency कशी राखायची?",
+      "content": "Product चे नाव, आकार, रंग, Packaging, Logo आणि Label यांची माहिती Master Prompt मध्ये द्यावी. शक्य असल्यास Product चे स्पष्ट Reference Images वापरावेत. प्रत्येक Scene मध्ये Product चे स्वरूप सारखे राहील याची तपासणी करावी."
+    },
+    {
+      "title": "18. Camera Angles आणि Camera Movements",
+      "content": "Advertisement अधिक Cinematic दिसण्यासाठी Close-up, Wide Shot, Medium Shot, Low Angle, High Angle आणि Top View वापरता येतात. Camera Movements मध्ये Dolly In, Dolly Out, Pan, Tilt आणि Tracking Shot वापरता येतात. प्रत्येक Scene साठी आवश्यक Camera Angle Prompt मध्ये स्पष्ट लिहावा."
+    },
+    {
+      "title": "19. Lighting आणि Colour Grading",
+      "content": "Lighting मुळे Video चा Mood आणि Product चे Appearance ठरते. Soft Lighting, Natural Daylight, Warm Lighting आणि Cinematic Lighting वापरता येते. Colour Grading मुळे सर्व Clips मध्ये एकसारखे रंग आणि Visual Style राखण्यास मदत होते."
+    },
+    {
+      "title": "20. Background Music आणि Voiceover",
+      "content": "Advertisement साठी योग्य Background Music निवडावे. Product आणि Story नुसार Happy, Emotional, Cinematic किंवा Energetic Music वापरता येते. Voiceover मध्ये Product चे फायदे, Brand Message आणि Tagline सांगावी. आवश्यक असल्यास स्वतंत्र Audio Editing Tool वापरून Music, Voiceover आणि Sound Effects जोडावेत."
+    },
+    {
+      "title": "21. पुढील Clip तयार करण्याची प्रक्रिया",
+      "content": "पहिली Clip तयार झाल्यानंतर ती Preview करून तपासावी. त्यानंतर पुढील Scene चा Individual Prompt वापरून नवीन Clip तयार करावी. प्रत्येक नवीन Generation मध्ये Master Prompt मधील आवश्यक सूचना पुन्हा द्याव्यात. Character, Product, Location आणि Visual Style एकसारखे ठेवण्याचा प्रयत्न करावा."
+    },
+    {
+      "title": "22. Scenebuilder वापरून Clips जोडणे",
+      "content": "सर्व Clips तयार झाल्यानंतर Google Flow मधील Scenebuilder वापरून त्या Sequence मध्ये जोडता येतात. Project उघडा, आवश्यक Clip वर More पर्याय निवडा आणि Add to Scene वापरा. Scenebuilder मध्ये Clips योग्य क्रमाने Arrange करा. आवश्यक असल्यास Clip च्या सुरुवातीचा आणि शेवटचा भाग Trim करा. संपूर्ण Sequence Preview करा."
+    },
+    {
+      "title": "23. सहा Clips एकत्र करून 60 सेकंदांची जाहिरात",
+      "content": "Clip 1 ते Clip 6 या सहा Scenes योग्य क्रमाने जोडाव्यात. प्रत्येक Clip चा प्रत्यक्ष कालावधी तपासावा. सहा Clips प्रत्येकी 10 सेकंदांच्या असतील तर एकूण कालावधी 60 सेकंद होतो. Generation मध्ये वेगवेगळे Durations मिळाल्यास Editing करून आवश्यक एकूण कालावधी साधावा."
+    },
+    {
+      "title": "24. Plus (+) आणि Extend Feature",
+      "content": "Project मध्ये नवीन Clip जोडण्यासाठी उपलब्ध Add किंवा संबंधित Generation पर्याय वापरावा. काही Models आणि Plans मध्ये Extend Feature उपलब्ध असू शकते. Extend वापरून आधीच्या Clip च्या शेवटी नवीन दृश्य तयार करता येते. Extend आणि Scenebuilder हे वेगवेगळे उपयोग असलेले Features आहेत. त्यांची उपलब्धता Model आणि Subscription नुसार बदलते."
+    },
+    {
+      "title": "25. तयार झालेली Advertisement Download कशी करायची?",
+      "content": "Scenebuilder मध्ये संपूर्ण Scene तयार झाल्यानंतर Preview करून तपासावा. सर्व Clips योग्य क्रमाने आहेत का, Audio आणि Video व्यवस्थित आहेत का हे पाहावे. त्यानंतर उपलब्ध Download Scene किंवा Download Media पर्याय वापरून व्हिडिओ Computer मध्ये Save करावा."
+    },
+    {
+      "title": "26. Professional Editing कशी करायची?",
+      "content": "Download केलेल्या Video मध्ये आवश्यकतेनुसार Voiceover, Background Music, Sound Effects, Brand Logo, Product Name, Tagline, Subtitles आणि Transitions जोडावेत. DaVinci Resolve, Adobe Premiere Pro किंवा इतर Video Editing Tools वापरता येतात. शेवटी योग्य Resolution आणि Format मध्ये Export करावा."
+    },
+    {
+      "title": "27. Food Advertisement तयार करताना काय महत्त्वाचे?",
+      "content": "Food Product आकर्षक दिसण्यासाठी Close-up Shots, Texture, Colour, Crunchy Food Sounds आणि योग्य Lighting वापरावे. Product ची खरी गुणवत्ता दाखवावी. Story मध्ये घरगुतीपणा आणि भावनिक संबंध दाखवता येतो. शेवटी Brand Name, Price किंवा Order Information आणि Call To Action स्पष्ट दाखवावा."
+    },
+    {
+      "title": "28. आईचा फराळ – Practical Advertisement",
+      "content": "आईचा फराळ या Homemade Chakli Brand साठी 60 सेकंदांची जाहिरात तयार करता येते. Clip 1 मध्ये मुलगा बाहेरचे Snacks खाताना दाखवायचा. Clip 2 मध्ये त्याला आईच्या हातच्या चकलीची आठवण येते. Clip 3 मध्ये आई पारंपरिक पद्धतीने चकली बनवते. Clip 4 मध्ये कुरकुरीत चकलीचे आकर्षक Close-up Shots दाखवायचे. Clip 5 मध्ये कुटुंब चकलीचा आनंद घेताना दाखवायचे. Clip 6 मध्ये Product Packaging, Brand Name आणि Tagline दाखवायची."
+    },
+    {
+      "title": "29. Advertisement मधील Call To Action",
+      "content": "Call To Action म्हणजे जाहिरात पाहिल्यानंतर ग्राहकाने कोणती कृती करावी हे सांगणारा संदेश. उदाहरणार्थ Order Now, WhatsApp वर संपर्क करा, आजच ऑर्डर करा किंवा Visit Our Store. Advertisement च्या शेवटी ग्राहकाला स्पष्ट Action सांगावा."
+    },
+    {
+      "title": "30. AI Video Advertisement तयार करताना महत्त्वाच्या काळजी",
+      "content": "Generate झालेला प्रत्येक Video तपासावा. Character आणि Product बदलले आहेत का हे पाहावे. Brand Logo आणि Packaging मधील Text AI चुकीचा दाखवू शकते, त्यामुळे आवश्यक असल्यास Editing Software मध्ये खरा Logo आणि Text जोडावा. Music, Images आणि Voiceover वापरताना Copyright आणि Commercial Usage Terms तपासाव्यात. Google Flow चे Credits आणि Subscription Limits लक्षात घ्यावेत."
+    }
+  ],
+  "promptFramework": {
+    "name": "MASTER PROMPT + INDIVIDUAL VIDEO PROMPT FRAMEWORK",
+    "description": "संपूर्ण Advertisement साठी आधी एक Master Prompt तयार करायचा. त्यानंतर प्रत्येक Scene साठी स्वतंत्र Individual Video Prompt तयार करायचा. प्रत्येक Clip Generate करताना Master Prompt मधील आवश्यक सूचना आणि संबंधित Scene Prompt एकत्र वापरायचा.",
+    "steps": [
+      {
+        "name": "Step 1 - Role",
+        "meaning": "AI ने कोणत्या भूमिकेत काम करावे?",
+        "example": "Act as a professional advertising film director, cinematographer and AI video prompt engineer."
+      },
+      {
+        "name": "Step 2 - Brand Context",
+        "meaning": "Brand आणि Product बद्दल माहिती द्यायची.",
+        "example": "Brand Name: Aai Cha Faraal. Product: Homemade Traditional Chakli. Tagline: Ekda Khal, Punha Magal."
+      },
+      {
+        "name": "Step 3 - Advertisement Goal",
+        "meaning": "जाहिरातीचा उद्देश स्पष्ट करायचा.",
+        "example": "Create a premium emotional food advertisement that builds trust and encourages customers to order homemade chakli."
+      },
+      {
+        "name": "Step 4 - Story",
+        "meaning": "जाहिरातीची सुरुवात, मध्य आणि शेवट निश्चित करायचा.",
+        "example": "A young man remembers his mother's homemade chakli, discovers the traditional product and shares it with his family."
+      },
+      {
+        "name": "Step 5 - Character Consistency",
+        "meaning": "सर्व Scenes मध्ये पात्रांचे स्वरूप एकसारखे ठेवायचे.",
+        "example": "Keep the same young Indian man, same mother, same clothing style and same family appearance across all scenes."
+      },
+      {
+        "name": "Step 6 - Visual Style",
+        "meaning": "Video चा Look आणि Feel ठरवायचा.",
+        "example": "Premium cinematic Indian food advertisement, realistic visuals, warm natural lighting, rich food textures and smooth camera movements."
+      },
+      {
+        "name": "Step 7 - Technical Details",
+        "meaning": "Camera, Lighting, Resolution आणि Aspect Ratio निश्चित करायचा.",
+        "example": "Cinematic close-ups, shallow depth of field, warm lighting, 9:16 vertical format for Instagram Reels."
+      },
+      {
+        "name": "Step 8 - Individual Scenes",
+        "meaning": "प्रत्येक 10 सेकंदांच्या Clip साठी स्वतंत्र Prompt तयार करायचा.",
+        "example": "Scene 1: A young man eating ordinary snacks. Scene 2: He remembers his mother's homemade chakli."
+      },
+      {
+        "name": "Step 9 - Audio",
+        "meaning": "Background Music, Sound Effects आणि Voiceover निश्चित करायचा.",
+        "example": "Warm emotional Indian background music, natural kitchen sounds, crunchy chakli sound and Marathi voiceover."
+      },
+      {
+        "name": "Step 10 - Final Output",
+        "meaning": "प्रत्येक Clip चा Prompt वेगळा आणि Copy-Paste करण्यायोग्य स्वरूपात मागायचा.",
+        "example": "Provide one Master Prompt, a 60-second timeline, six separate 10-second scene prompts, voiceover, tagline and final call to action."
+      }
+    ]
+  },
+  "masterPromptTemplate": {
+    "title": "ChatGPT Master Prompt – Create a Complete Advertisement Plan",
+    "prompt": "Act as a professional advertising film director, cinematographer, scriptwriter and AI video prompt engineer. I want to create a 60-second professional AI video advertisement using Google Flow. Brand Name: [ENTER BRAND NAME]. Product: [ENTER PRODUCT NAME]. Product Details: [ENTER PRODUCT DETAILS]. Target Audience: [ENTER AUDIENCE]. Language: Marathi. Advertisement Style: Premium Cinematic Commercial. Video Format: 9:16 Vertical for Social Media. First create a powerful advertisement concept and a complete 60-second story. Divide the story into six scenes of approximately 10 seconds each. For every scene provide: Scene Number, Time Duration, Visual Description, Character Action, Camera Angle, Camera Movement, Lighting, Background Environment, Product Visibility, Sound Effects and Voiceover. Maintain the same character appearance, product design, colours, environment and cinematic style throughout all scenes. First provide one detailed MASTER PROMPT containing all common visual instructions. Then provide six separate INDIVIDUAL VIDEO PROMPTS that can be copied and pasted into Google Flow one by one. Each Individual Prompt must repeat the important character, product and visual consistency instructions. Finish with a strong Brand Tagline and Call To Action. Make all prompts detailed, practical and ready to use in Google Flow."
+  },
+  "individualPromptTemplate": {
+    "title": "Google Flow Individual Clip Prompt Template",
+    "prompt": "Use the following advertisement Master Prompt as the visual reference: [PASTE MASTER PROMPT]. Now create Scene [SCENE NUMBER] for this advertisement. Duration: [SELECT AVAILABLE DURATION]. Scene Description: [DESCRIBE THE SCENE]. Character Action: [DESCRIBE ACTION]. Product Details: [DESCRIBE PRODUCT]. Camera Angle: [CAMERA ANGLE]. Camera Movement: [CAMERA MOVEMENT]. Lighting: [LIGHTING STYLE]. Background: [BACKGROUND DETAILS]. Visual Style: Maintain the same cinematic style, colour palette, character appearance and product design as the other scenes. Audio: [SOUND EFFECTS OR AUDIO DIRECTION]. Create a realistic, premium advertisement video. Do not introduce unrelated characters, products or visual styles."
+  },
+  "examples": [
+    {
+      "title": "Practical Example – आईचा फराळ Master Prompt",
+      "content": "Act as a professional Indian food advertisement director and cinematographer. Create a 60-second premium cinematic advertisement for Brand Name: आईचा फराळ. Product: Homemade Traditional Chakli. Tagline: एकदा खाल, पुन्हा मागाल! The advertisement should show the emotional connection between a mother, homemade food and family. Show realistic Indian home environments, traditional food preparation, crispy chakli close-up shots, appetising food textures and premium product packaging. Maintain consistent characters, product appearance, warm lighting, colours and cinematic style across all six scenes. Format: 9:16 Vertical. Language: Marathi. Provide one Master Prompt and six separate Individual Video Prompts, each planned for approximately 10 seconds. Include voiceover suggestions, sound effects and a final order call to action."
+    },
+    {
+      "title": "Clip 1 – Opening Hook (0–10 Seconds)",
+      "content": "Use the Aai Cha Faraal Master Prompt. Show a young Indian man sitting in a modern home and eating ordinary packaged snacks. He looks slightly unsatisfied. Start with a cinematic medium shot and slowly move the camera towards his face. Realistic Indian home environment, natural lighting, premium commercial look. Keep the character appearance consistent for all following clips. Approximately 10 seconds. Opening Hook: A craving for something homemade."
+    },
+    {
+      "title": "Clip 2 – Emotional Memory (10–20 Seconds)",
+      "content": "Use the same Master Prompt and character reference. Show the same young man remembering his childhood and his mother's homemade chakli. Create a warm emotional memory transition with soft golden lighting. Show a brief visual memory of his mother preparing traditional snacks in a home kitchen. Maintain the same character identity and cinematic colour palette."
+    },
+    {
+      "title": "Clip 3 – Product Preparation (20–30 Seconds)",
+      "content": "Use the same Master Prompt. Show an Indian mother preparing traditional homemade chakli in a clean home kitchen. Show dough preparation, traditional chakli shaping and careful frying. Use close-up and top-view shots. Highlight authentic homemade preparation, warm kitchen lighting and realistic food textures. Keep the mother and kitchen style consistent."
+    },
+    {
+      "title": "Clip 4 – Product Close-up (30–40 Seconds)",
+      "content": "Use the same Master Prompt and product reference. Show freshly prepared golden, crispy traditional chakli arranged beautifully on a serving plate. Use macro close-up shots, slow cinematic camera movement and warm appetising lighting. Highlight the spiral texture and crispy appearance. Keep the product design and visual style consistent."
+    },
+    {
+      "title": "Clip 5 – Family Experience (40–50 Seconds)",
+      "content": "Use the same Master Prompt. Show the same Indian family sitting together at home and enjoying homemade chakli with smiles. Show a close-up of a family member picking up a chakli and enjoying it. Create a warm, emotional and happy family atmosphere. Use smooth camera movements and consistent character appearances."
+    },
+    {
+      "title": "Clip 6 – Brand Reveal and Call To Action (50–60 Seconds)",
+      "content": "Use the same Master Prompt. Show premium product packaging of Aai Cha Faraal Homemade Chakli on a clean attractive background. Reserve a clear area for adding the real brand logo and product label during editing. End with the tagline: एकदा खाल, पुन्हा मागाल! Add the closing message: आईचा फराळ – माँ के हाथों का अपनापन, हर बाइट में! Finish with an invitation to order through WhatsApp. Use the actual brand logo, contact number and verified order details in post-production."
+    },
+    {
+      "title": "Voiceover Suggestion",
+      "content": "कधी कधी मनाला आठवण येते ती आईच्या हातच्या चवीची... पारंपरिक पद्धतीने बनवलेली, खमंग आणि कुरकुरीत चकली... प्रत्येक घासात घराची आठवण... आईचा फराळ – एकदा खाल, पुन्हा मागाल! आजच ऑर्डर करा."
+    },
+    {
+      "title": "Final Brand Message",
+      "content": "आईचा फराळ – माँ के हाथों का अपनापन, हर बाइट में! एकदा खाल, पुन्हा मागाल!"
+    }
+  ],
+  "videoTimeline": [
+    {
+      "clip": 1,
+      "time": "00-10 Seconds",
+      "scene": "Opening Hook",
+      "purpose": "ग्राहकांचे लक्ष वेधून घेणे."
+    },
+    {
+      "clip": 2,
+      "time": "10-20 Seconds",
+      "scene": "Emotional Memory",
+      "purpose": "आईच्या हातच्या चवीची आठवण निर्माण करणे."
+    },
+    {
+      "clip": 3,
+      "time": "20-30 Seconds",
+      "scene": "Product Preparation",
+      "purpose": "घरगुती आणि पारंपरिक पद्धत दाखवणे."
+    },
+    {
+      "clip": 4,
+      "time": "30-40 Seconds",
+      "scene": "Product Close-up",
+      "purpose": "चकलीचा रंग, Texture आणि कुरकुरीतपणा दाखवणे."
+    },
+    {
+      "clip": 5,
+      "time": "40-50 Seconds",
+      "scene": "Family Experience",
+      "purpose": "कुटुंब आणि भावनिक अनुभव दाखवणे."
+    },
+    {
+      "clip": 6,
+      "time": "50-60 Seconds",
+      "scene": "Brand Reveal and CTA",
+      "purpose": "Brand ओळख आणि ऑर्डर करण्याचे आवाहन."
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q-001",
+      "question": "Google Flow म्हणजे काय?",
+      "answer": "Google Flow हे AI Video Creation Tool आहे. याच्या मदतीने Text Prompts आणि References वापरून Video Clips तयार करता येतात.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-002",
+      "question": "Google Flow ची अधिकृत Website कोणती आहे?",
+      "answer": "Google Flow ची अधिकृत Website https://flow.google/ आहे.",
+      "marks": 1,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-003",
+      "question": "Google Flow मध्ये Login करण्यासाठी काय आवश्यक आहे?",
+      "answer": "Google Flow वापरण्यासाठी Google Account ने Login करावे लागते.",
+      "marks": 1,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-004",
+      "question": "New Project म्हणजे काय?",
+      "answer": "New Project म्हणजे नवीन Video Advertisement किंवा Creative Project सुरू करण्यासाठी तयार केलेली जागा.",
+      "marks": 1,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-005",
+      "question": "Google Flow वापरण्यापूर्वी Planning का आवश्यक आहे?",
+      "answer": "योग्य Planning मुळे Story, Product, Characters, Scenes आणि Advertisement चा उद्देश स्पष्ट होतो. त्यामुळे वेळ आणि Generation Credits वाचण्यास मदत होते.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-006",
+      "question": "ChatGPT चा Google Flow मध्ये काय उपयोग आहे?",
+      "answer": "ChatGPT च्या मदतीने Advertisement Script, Master Prompt, Individual Prompts, Voiceover आणि Tagline तयार करता येतात.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-007",
+      "question": "Master Prompt म्हणजे काय?",
+      "answer": "संपूर्ण जाहिरातीसाठी Brand, Product, Characters, Lighting, Camera Style आणि Visual Consistency सांगणाऱ्या मुख्य सूचनांना Master Prompt म्हणतात.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-008",
+      "question": "Individual Video Prompt म्हणजे काय?",
+      "answer": "विशिष्ट Scene किंवा Video Clip मध्ये काय दाखवायचे आहे हे सांगणाऱ्या स्वतंत्र सूचनांना Individual Video Prompt म्हणतात.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-009",
+      "question": "Master Prompt आणि Individual Prompt यामध्ये काय फरक आहे?",
+      "answer": "Master Prompt संपूर्ण जाहिरातीचा Look आणि Rules ठरवतो. Individual Prompt एका विशिष्ट Scene चे वर्णन करतो.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "Q-010",
+      "question": "Advertisement Script म्हणजे काय?",
+      "answer": "जाहिरातीमध्ये कोणता Scene, Character Action, Dialogue, Voiceover आणि Message दाखवायचा याचे नियोजन म्हणजे Advertisement Script.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-011",
+      "question": "60 सेकंदांची जाहिरात सहा Clips मध्ये कशी विभागता येते?",
+      "answer": "जाहिरात सहा 10 सेकंदांच्या Clips मध्ये विभागता येते. प्रत्येक Clip मध्ये एक स्वतंत्र Scene दाखवला जातो.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-012",
+      "question": "Master Prompt तयार झाल्यानंतर काय करावे?",
+      "answer": "Master Prompt नंतर संपूर्ण जाहिरातीची Scene-by-Scene Script आणि प्रत्येक Scene साठी स्वतंत्र Individual Video Prompt तयार करावा.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-013",
+      "question": "Google Flow मध्ये Video कसे Generate करतात?",
+      "answer": "Project उघडून Prompt Box मध्ये Scene चे वर्णन द्यावे. Video Model, Aspect Ratio आणि Duration निवडून Generate करावे.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-014",
+      "question": "Video Model निवडताना काय तपासावे?",
+      "answer": "Video Quality, Supported Features, Generation Duration, Resolution आणि Credits तपासावेत.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "Q-015",
+      "question": "Video Resolution म्हणजे काय?",
+      "answer": "Video Resolution म्हणजे व्हिडिओची Pixel Dimensions आणि स्पष्टता. उदाहरणार्थ 720p, 1080p आणि 4K.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-016",
+      "question": "Aspect Ratio म्हणजे काय?",
+      "answer": "Video ची रुंदी आणि उंची यांचे प्रमाण म्हणजे Aspect Ratio. 16:9 YouTube साठी आणि 9:16 Reels व Shorts साठी वापरता येते.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-017",
+      "question": "Character Consistency म्हणजे काय?",
+      "answer": "सर्व Video Clips मध्ये पात्राचा चेहरा, कपडे, वय आणि इतर वैशिष्ट्ये एकसारखी ठेवणे म्हणजे Character Consistency.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "Q-018",
+      "question": "Product Consistency कशी राखता येते?",
+      "answer": "Product चे Reference Images, रंग, आकार, Packaging आणि Logo ची माहिती प्रत्येक आवश्यक Prompt मध्ये वापरून Product Consistency राखता येते.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "Q-019",
+      "question": "Camera Angles म्हणजे काय?",
+      "answer": "Video मध्ये दृश्य कोणत्या कोनातून दाखवायचे याला Camera Angles म्हणतात. उदाहरणार्थ Close-up, Wide Shot, High Angle आणि Low Angle.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-020",
+      "question": "Lighting चा Video वर काय परिणाम होतो?",
+      "answer": "Lighting मुळे Video चा Mood, Product चे रंग आणि दृश्याचे आकर्षण ठरते.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-021",
+      "question": "Background Music आणि Voiceover का वापरतात?",
+      "answer": "Background Music मुळे जाहिरातीचे वातावरण तयार होते आणि Voiceover मुळे Product आणि Brand चा संदेश ग्राहकांपर्यंत पोहोचतो.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-022",
+      "question": "Google Flow मधील Scenebuilder म्हणजे काय?",
+      "answer": "Scenebuilder हे अनेक Video Clips योग्य क्रमाने जोडणे, Rearrange करणे, Trim करणे आणि संपूर्ण Sequence Preview करण्यासाठी वापरले जाणारे Feature आहे.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "Q-023",
+      "question": "Add to Scene पर्यायाचा उपयोग काय?",
+      "answer": "Add to Scene वापरून तयार केलेली Video Clip Scenebuilder मधील Sequence मध्ये जोडता येते.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-024",
+      "question": "Extend Feature म्हणजे काय?",
+      "answer": "Extend Feature वापरून आधीच्या Video Clip च्या शेवटी पुढील दृश्य तयार करता येते. याची उपलब्धता Model आणि Subscription वर अवलंबून असते.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "Q-025",
+      "question": "सहा Video Clips एकत्र कशा करायच्या?",
+      "answer": "सर्व Clips Scenebuilder मध्ये Add to Scene करून योग्य क्रमाने Arrange कराव्यात. आवश्यक असल्यास Trim करून संपूर्ण Sequence Preview करावी.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-026",
+      "question": "Google Flow मधून तयार झालेला Video कसा Download करायचा?",
+      "answer": "संपूर्ण Scene Preview केल्यानंतर उपलब्ध Download Scene किंवा Download Media पर्याय वापरून Video Save करावा.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-027",
+      "question": "Professional Video Editing साठी कोणती Tools वापरता येतात?",
+      "answer": "DaVinci Resolve आणि Adobe Premiere Pro यांसारखी Tools वापरून Music, Voiceover, Logo, Text आणि Transitions जोडता येतात.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-028",
+      "question": "Food Advertisement तयार करताना कोणत्या गोष्टी महत्त्वाच्या आहेत?",
+      "answer": "Food चे Close-up Shots, आकर्षक रंग, Texture, योग्य Lighting, Emotional Story आणि Product Packaging स्पष्ट दाखवणे महत्त्वाचे आहे.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-029",
+      "question": "Call To Action म्हणजे काय?",
+      "answer": "ग्राहकाने पुढे कोणती कृती करावी हे सांगणाऱ्या संदेशाला Call To Action म्हणतात. उदाहरणार्थ Order Now किंवा WhatsApp वर संपर्क करा.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "Q-030",
+      "question": "आईचा फराळसाठी 60 सेकंदांची जाहिरात कशी तयार कराल?",
+      "answer": "प्रथम ChatGPT कडून Master Prompt आणि सहा Individual Prompts तयार करावेत. त्यानंतर Google Flow मध्ये सहा Clips Generate करून Scenebuilder मध्ये जोडाव्यात. शेवटी Brand Logo, Tagline, Voiceover आणि Order Information जोडून जाहिरात Download करावी.",
+      "marks": 3,
+      "difficulty": "Medium"
+    }
+  ],
+  "learningOutcomes": [
+    "Google Flow ची ओळख आणि उपयोग समजणे.",
+    "ChatGPT वापरून Advertisement Script तयार करणे.",
+    "Master Prompt आणि Individual Video Prompts तयार करणे.",
+    "60 सेकंदांची Advertisement सहा Scenes मध्ये विभागणे.",
+    "Google Flow मध्ये Video Clips Generate करणे.",
+    "Character आणि Product Consistency राखणे.",
+    "Scenebuilder वापरून Clips जोडणे.",
+    "Professional Editing आणि Final Video Export करणे."
+  ],
+  "practicalTask": {
+    "title": "Create a 60-Second AI Video Advertisement",
+    "brandName": "आईचा फराळ",
+    "product": "Homemade Traditional Chakli",
+    "tagline": "एकदा खाल, पुन्हा मागाल!",
+    "task": "ChatGPT च्या मदतीने एक Master Prompt आणि सहा Individual Video Prompts तयार करा. Google Flow मध्ये प्रत्येक Scene ची Clip Generate करा. Scenebuilder वापरून सर्व Clips एकत्र जोडा. आवश्यक Voiceover, Brand Logo आणि Call To Action जोडून अंतिम जाहिरात तयार करा.",
+    "expectedOutput": "60-Second Product Advertisement Video"
+  },
+  "certificateUrl": "",
+  "status": "active",
+  "mark": "P",
+  "color": "teal",
+  "schemaVersion": "1.0.0",
+  "contentVersion": "1.0.0",
+  "createdAt": "2026-10-18",
+  "updatedAt": "2026-10-18",
+  "updateHistory": [
+    {
+      "date": "2026-10-18",
+      "version": "1.0.0",
+      "changes": "Added Google Flow AI Video Advertisement chapter with 30 usage notes, Master and Individual Prompt templates, video timeline, practical example, learning outcomes and 30 Q&A."
+    }
+  ]
+}
