@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-10-18",
   "description": "AI Masterclass tool manifest. Each tool is stored in an independent JSON file.",
   "tools": [
     {
@@ -140,6 +140,21 @@
       "status": "active",
       "mark": "N",
       "color": "teal"
+    },
+    {
+      "id": "AI-011",
+      "name": "Suno AI",
+      "slug": "suno-ai",
+      "category": "AI Audio & Music Generation",
+      "classTitle": "AI Music Generation Using ChatGPT and Suno AI",
+      "lectureNumber": 5,
+      "lectureDate": "2026-10-18",
+      "questionCount": 15,
+      "officialUrl": "https://suno.com/",
+      "file": "data/tools/suno-ai.json",
+      "status": "active",
+      "mark": "S",
+      "color": "pink"
     }
   ]
 }
