@@ -1,0 +1,335 @@
+{
+  "id": "AI-016",
+  "toolName": "ChatGPT + Lovable AI",
+  "category": "AI Website Development",
+  "classTitle": "ChatGPT आणि Lovable AI वापरून स्वतःची Professional Business Website कशी बनवायची?",
+  "lectureNumber": 9,
+  "lectureDate": "2026-12-05",
+  "officialUrl": "https://lovable.dev/",
+  "language": "Marathi",
+  "format": "Question and Answer",
+  "description": "या लेक्चरमध्ये ChatGPT च्या मदतीने Business Website ची Planning, Master Prompt, Logo, Branding आणि Requirements तयार करून Lovable AI वापरून Professional Business Website बनवण्याची प्रक्रिया शिकवली जाते. उदाहरण म्हणून आईचा फराळ या Homemade Chakli Business ची Website तयार करण्याची संकल्पना वापरली आहे.",
+  "usage": [
+    {
+      "title": "Business Planning",
+      "description": "व्यवसायाची माहिती, उत्पादने, ग्राहक आणि उद्दिष्टे निश्चित करणे."
+    },
+    {
+      "title": "Master Prompt Creation",
+      "description": "ChatGPT वापरून संपूर्ण Website साठी Master Prompt तयार करणे."
+    },
+    {
+      "title": "Logo Creation",
+      "description": "व्यवसायासाठी Professional Logo तयार करणे."
+    },
+    {
+      "title": "Branding",
+      "description": "Brand Colors, Fonts आणि Visual Identity निश्चित करणे."
+    },
+    {
+      "title": "Website Requirements",
+      "description": "Website मधील आवश्यक Pages आणि Features निश्चित करणे."
+    },
+    {
+      "title": "Lovable AI",
+      "description": "Lovable AI मध्ये Prompt देऊन Website Generate करणे."
+    },
+    {
+      "title": "Website Customization",
+      "description": "Website Design, Layout, Content आणि Images सुधारणे."
+    },
+    {
+      "title": "Responsive Design",
+      "description": "Mobile, Tablet आणि Desktop साठी Website Optimize करणे."
+    },
+    {
+      "title": "Website Testing",
+      "description": "Website मधील Links, Buttons, Forms आणि Responsive Layout तपासणे."
+    },
+    {
+      "title": "Website Publishing",
+      "description": "तयार Website Publish करून तिची Live Link मिळवणे."
+    }
+  ],
+  "promptFramework": {
+    "name": "AI Website Creation Framework",
+    "steps": [
+      "Business Information",
+      "Target Audience",
+      "Website Goal",
+      "Pages and Features",
+      "Design and Branding",
+      "Technology and Functionality",
+      "Testing and Improvement"
+    ]
+  },
+  "examples": [
+    {
+      "title": "Business Master Prompt",
+      "prompt": "Act as an expert business consultant and website strategist. Create a complete business website plan for my homemade chakli business named आईचा फराळ. Include business details, target audience, products, pricing, brand identity, website pages, features and customer journey. Explain everything in a structured format."
+    },
+    {
+      "title": "Logo and Branding Prompt",
+      "prompt": "Act as a professional brand identity designer. Create a premium and attractive logo concept for my homemade Maharashtrian snacks business named आईचा फराळ. Suggest brand colors, typography, visual style and packaging design."
+    },
+    {
+      "title": "Lovable Website Creation Prompt",
+      "prompt": "Act as a senior UI/UX designer and full-stack developer. Build a professional, responsive e-commerce business website for आईचा फराळ, a homemade Maharashtrian chakli brand. Include Home, About Us, Products, Pricing, Gallery, Contact and WhatsApp Order sections. Use a premium Indian homemade food brand design with mobile-first responsive layout."
+    },
+    {
+      "title": "Website Improvement Prompt",
+      "prompt": "Act as a senior UI/UX developer. Review my existing website and improve its visual hierarchy, responsive design, typography, spacing, accessibility, loading performance and conversion rate. Keep the existing business information and functionality intact."
+    }
+  ],
+  "questions": [
+    {
+      "id": "AI-016-Q01",
+      "question": "1. Lovable AI म्हणजे काय?",
+      "answer": "Lovable AI हे AI-powered Website आणि Web Application Development Tool आहे. आपण साध्या भाषेत Prompt लिहून Website किंवा Application तयार करू शकतो。",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-016-Q02",
+      "question": "2. ChatGPT आणि Lovable AI एकत्र का वापरतात?",
+      "answer": "ChatGPT च्या मदतीने Website Planning, Content आणि Detailed Prompts तयार करता येतात. Lovable AI त्या Prompts च्या मदतीने Website Generate करते.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-016-Q03",
+      "question": "3. Website तयार करण्यापूर्वी Business Planning का आवश्यक आहे?",
+      "answer": "Business Planning मुळे Website चे उद्दिष्ट, Target Audience, Products, Pricing आणि आवश्यक Features स्पष्ट होतात. त्यामुळे योग्य Website तयार करता येते.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-016-Q04",
+      "question": "4. Master Prompt म्हणजे काय?",
+      "answer": "Master Prompt म्हणजे Website तयार करण्यासाठी आवश्यक असलेली संपूर्ण माहिती, Design, Pages, Features आणि Functionality एका व्यवस्थित Prompt मध्ये देणे.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-016-Q05",
+      "question": "5. Target Audience म्हणजे काय?",
+      "answer": "आपली Products किंवा Services कोणत्या प्रकारच्या ग्राहकांसाठी आहेत, त्या ग्राहकांच्या गटाला Target Audience म्हणतात.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-016-Q06",
+      "question": "6. Website तयार करण्यापूर्वी कोणती माहिती तयार ठेवावी?",
+      "answer": "Business Name, Logo, Products, Pricing, Description, Contact Details, Images, Target Audience आणि Website चे उद्दिष्ट तयार ठेवावे.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-016-Q07",
+      "question": "7. Branding म्हणजे काय?",
+      "answer": "व्यवसायाची वेगळी ओळख निर्माण करण्यासाठी Logo, Colors, Fonts, Design आणि Brand Message यांचा एकत्रित वापर करणे म्हणजे Branding.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-016-Q08",
+      "question": "8. Website मध्ये कोणती महत्त्वाची Pages असावीत?",
+      "answer": "Home, About Us, Products किंवा Services, Gallery, Contact Us आणि आवश्यकतेनुसार Pricing, FAQ आणि Testimonials Pages असावीत.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-016-Q09",
+      "question": "9. Lovable AI मध्ये Prompt कसा द्यावा?",
+      "answer": "Business ची माहिती, Website चा उद्देश, आवश्यक Pages, Design Style, Colors, Features आणि Responsive Requirements स्पष्टपणे लिहून Prompt द्यावा.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-016-Q10",
+      "question": "10. Responsive Website म्हणजे काय?",
+      "answer": "Mobile, Tablet आणि Desktop अशा वेगवेगळ्या Screen Sizes वर योग्य प्रकारे दिसणाऱ्या Website ला Responsive Website म्हणतात.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-016-Q11",
+      "question": "11. Website मध्ये WhatsApp Order Button का आवश्यक आहे?",
+      "answer": "ग्राहकांना थेट WhatsApp वरून व्यवसायाशी संपर्क साधता येतो आणि Product Order करता येते. त्यामुळे ग्राहकांसाठी Order Process सोपी होते.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-016-Q12",
+      "question": "12. Website मध्ये Product Gallery का वापरतात?",
+      "answer": "Product Gallery मध्ये उत्पादनांचे फोटो दाखवता येतात. त्यामुळे ग्राहकांना उत्पादनाची गुणवत्ता, स्वरूप आणि प्रकार समजण्यास मदत होते.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-016-Q13",
+      "question": "13. Website मध्ये CTA म्हणजे काय?",
+      "answer": "CTA म्हणजे Call To Action. उदाहरणार्थ Order Now, Contact Us आणि Buy Now अशी Buttons ग्राहकांना पुढील Action घेण्यासाठी मदत करतात.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-016-Q14",
+      "question": "14. Lovable AI मध्ये Website Generate झाल्यानंतर काय करावे?",
+      "answer": "Website चे Design, Content, Images, Links, Buttons, Forms आणि Mobile Responsive Layout तपासावे. आवश्यक सुधारणा करून Website पुन्हा Test करावी.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-016-Q15",
+      "question": "15. Website मध्ये SEO म्हणजे काय?",
+      "answer": "SEO म्हणजे Search Engine Optimization. Google सारख्या Search Engines मध्ये Website अधिक चांगल्या प्रकारे दिसण्यासाठी Content, Titles, Meta Descriptions आणि Keywords Optimize करणे.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-016-Q16",
+      "question": "16. Domain Name म्हणजे काय?",
+      "answer": "Domain Name म्हणजे Website चा Internet वरील पत्ता. उदाहरणार्थ example.com.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-016-Q17",
+      "question": "17. Website Hosting म्हणजे काय?",
+      "answer": "Website चे Files आणि Data Internet वर उपलब्ध करून देणाऱ्या Server Service ला Website Hosting म्हणतात.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-016-Q18",
+      "question": "18. Website Publish करण्यापूर्वी कोणत्या गोष्टी तपासाव्यात?",
+      "answer": "Mobile Responsiveness, Spelling, Images, Navigation, Links, WhatsApp Button, Forms, Loading Speed आणि सर्व महत्त्वाची माहिती तपासावी.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-016-Q19",
+      "question": "19. Website मध्ये Contact Form का वापरतात?",
+      "answer": "ग्राहकांना त्यांचे नाव, Mobile Number, Email आणि Message पाठवता यावा यासाठी Contact Form वापरतात.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-016-Q20",
+      "question": "20. Website मध्ये Testimonials म्हणजे काय?",
+      "answer": "ग्राहकांनी दिलेले Reviews आणि Feedback म्हणजे Testimonials. यामुळे नवीन ग्राहकांचा व्यवसायावरील विश्वास वाढण्यास मदत होते.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-016-Q21",
+      "question": "21. Website साठी Professional Images का आवश्यक आहेत?",
+      "answer": "चांगल्या दर्जाचे Images Website आकर्षक बनवतात आणि ग्राहकांना Products किंवा Services समजण्यास मदत करतात.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-016-Q22",
+      "question": "22. Lovable AI मध्ये Website मध्ये बदल कसे करता येतात?",
+      "answer": "आवश्यक बदल स्पष्टपणे Prompt मध्ये लिहून Lovable AI ला देता येतात. उदाहरणार्थ Header चा Color बदला, Product Cards सुधारा किंवा WhatsApp Button जोडा.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-016-Q23",
+      "question": "23. Website मध्ये Mobile-First Design म्हणजे काय?",
+      "answer": "Website Design करताना सुरुवातीला Mobile Screen लक्षात घेऊन Layout तयार करणे आणि नंतर मोठ्या Screens साठी तो विस्तार करणे म्हणजे Mobile-First Design.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-016-Q24",
+      "question": "24. Website मध्ये Pricing स्पष्ट दाखवणे का आवश्यक आहे?",
+      "answer": "ग्राहकांना Products किंवा Services ची किंमत लगेच समजते. त्यामुळे निर्णय घेणे आणि Order करणे सोपे होते.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-016-Q25",
+      "question": "25. AI Website तयार करताना Prompt मध्ये कोणत्या चुका टाळाव्यात?",
+      "answer": "अस्पष्ट सूचना, अपूर्ण Business Details, विरोधाभासी Design Requirements आणि आवश्यक Features न सांगणे या चुका टाळाव्यात.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-016-Q26",
+      "question": "26. Website तयार करताना Security का महत्त्वाची आहे?",
+      "answer": "ग्राहकांची माहिती सुरक्षित ठेवण्यासाठी, Forms सुरक्षितपणे हाताळण्यासाठी आणि अनधिकृत प्रवेश टाळण्यासाठी Website Security महत्त्वाची आहे.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-016-Q27",
+      "question": "27. Website मध्ये Google Maps का जोडतात?",
+      "answer": "ग्राहकांना व्यवसायाचे Location सहज शोधता यावे आणि दुकान किंवा व्यवसायापर्यंत पोहोचता यावे यासाठी Google Maps जोडतात.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-016-Q28",
+      "question": "28. Website तयार केल्यानंतर तिची Performance कशी सुधारता येते?",
+      "answer": "Images Optimize करणे, अनावश्यक Scripts कमी करणे, योग्य Caching वापरणे आणि Page Loading Speed तपासणे यामुळे Performance सुधारता येते.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-016-Q29",
+      "question": "29. आईचा फराळ या व्यवसायासाठी Website कशी उपयुक्त ठरू शकते?",
+      "answer": "Website वर Chakli Products, वजनानुसार Pricing, Product Photos, Business Information आणि WhatsApp Order Button दाखवता येतात. त्यामुळे ग्राहकांना Products पाहून थेट Order करता येते.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-016-Q30",
+      "question": "30. ChatGPT आणि Lovable AI वापरून Website तयार करण्याची संपूर्ण प्रक्रिया काय आहे?",
+      "answer": "प्रथम ChatGPT मध्ये Business Planning करावी. त्यानंतर Master Prompt, Website Content, Logo आणि Branding तयार करावे. Lovable AI मध्ये Prompt देऊन Website Generate करावी. आवश्यक सुधारणा, Responsive Testing आणि Functionality Testing करून Website Publish करावी.",
+      "marks": 5,
+      "difficulty": "Hard"
+    }
+  ],
+  "learningOutcomes": [
+    "ChatGPT वापरून Business Website ची Planning करता येईल.",
+    "Professional Master Prompt तयार करता येईल.",
+    "Business Logo आणि Branding ची संकल्पना समजेल.",
+    "Lovable AI वापरून Website Generate करता येईल.",
+    "Website मधील Pages आणि Features Customize करता येतील.",
+    "Responsive Design आणि Website Testing करता येईल.",
+    "स्वतःच्या व्यवसायासाठी Website Publish करण्याची प्रक्रिया समजेल."
+  ],
+  "practicalTask": {
+    "title": "आईचा फराळ या व्यवसायासाठी Professional Website तयार करा",
+    "description": "ChatGPT आणि Lovable AI वापरून स्वतःच्या किंवा काल्पनिक व्यवसायासाठी Professional, Mobile Responsive Website तयार करा.",
+    "steps": [
+      "ChatGPT मध्ये Business Information तयार करा.",
+      "Target Audience आणि Website Goal निश्चित करा.",
+      "Business Master Prompt तयार करा.",
+      "Logo आणि Branding तयार करा.",
+      "Website Pages आणि Features निश्चित करा.",
+      "Lovable AI मध्ये Website Creation Prompt द्या.",
+      "Website Design आणि Content Customize करा.",
+      "Mobile आणि Desktop वर Testing करा.",
+      "Website Publish करून Live Link मिळवा."
+    ]
+  },
+  "certificateUrl": "",
+  "status": "published",
+  "mark": "🌐",
+  "color": "#6366F1",
+  "schemaVersion": "1.0.0",
+  "contentVersion": "1.0.0",
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "updateHistory": [
+    {
+      "date": "2026-12-05",
+      "version": "1.0.0",
+      "changes": "Added 30 Marathi Q&A, business planning and website creation framework, four copy-paste prompts, learning outcomes and practical task. Original supplied ID AI-009 was already assigned; registered as AI-016."
+    }
+  ]
+}
