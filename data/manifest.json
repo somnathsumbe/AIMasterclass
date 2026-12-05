@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "description": "AI Masterclass tool manifest. Each tool is stored in an independent JSON file.",
   "tools": [
     {
@@ -200,6 +200,21 @@
       "status": "active",
       "mark": "C",
       "color": "teal"
+    },
+    {
+      "id": "AI-015",
+      "name": "HeyGen AI",
+      "slug": "heygen-ai",
+      "category": "AI Video Creation",
+      "classTitle": "HeyGen AI वापरून पहिला AI Avatar Video कसा बनवायचा?",
+      "lectureNumber": 8,
+      "lectureDate": "2026-12-05",
+      "questionCount": 15,
+      "officialUrl": "https://www.heygen.com/",
+      "file": "data/tools/heygen-ai.json",
+      "status": "active",
+      "mark": "H",
+      "color": "purple"
     }
   ]
 }
