@@ -1,0 +1,345 @@
+{
+  "id": "AI-017",
+  "toolName": "Grok AI",
+  "category": "LLM Platforms",
+  "classTitle": "Grok AI Mastery – Elon Musk यांचे AI Platform वापरून Live Research, Trending Content, Image, Video आणि Website Creation",
+  "lectureNumber": 10,
+  "lectureDate": "2026-12-05",
+  "officialUrl": "https://grok.com/",
+  "language": "Marathi",
+  "format": "Question and Answer",
+  "description": "या क्लासमध्ये Grok AI म्हणजे काय, त्याचा उपयोग कसा करायचा, ChatGPT आणि Gemini सोबत तुलना, Live Web Search, X (Twitter) Research, Trending Topics, Business Research, Instagram Reel Scripts, Image Generation, Video Generation आणि Website Creation याबद्दल शिकवले आहे. तसेच AI Output Verification आणि योग्य कामासाठी योग्य AI निवडण्याचे महत्त्व समजावले आहे.",
+  "usage": [
+    "Grok AI वापरून सामान्य प्रश्नांची उत्तरे मिळवणे.",
+    "Live Web Search आणि X (Twitter) वरील Trending Topics शोधणे.",
+    "AI Industry मधील नवीन घडामोडी शोधणे.",
+    "Content Research आणि Instagram Reel Ideas तयार करणे.",
+    "Business Opportunities आणि Market Discussions शोधणे.",
+    "Image Generation आणि Video Generation करणे.",
+    "Coding आणि Website Creation करणे.",
+    "Documents, PDF आणि Images चे Analysis करणे.",
+    "Voice Conversation द्वारे AI सोबत संवाद साधणे.",
+    "महत्त्वाच्या माहितीची वेगवेगळ्या Sources मधून पडताळणी करणे."
+  ],
+  "promptFramework": {
+    "name": "Effective Research Prompt Framework",
+    "steps": [
+      {
+        "step": 1,
+        "name": "Role",
+        "description": "AI ला कोणत्या तज्ज्ञाची भूमिका द्यायची ते सांगा."
+      },
+      {
+        "step": 2,
+        "name": "Context",
+        "description": "आपल्याला कोणत्या विषयावर माहिती हवी आहे ते सांगा."
+      },
+      {
+        "step": 3,
+        "name": "Task",
+        "description": "AI कडून नेमके कोणते काम करून घ्यायचे ते सांगा."
+      },
+      {
+        "step": 4,
+        "name": "Research",
+        "description": "आवश्यक असल्यास Web आणि X वर Research करायला सांगा."
+      },
+      {
+        "step": 5,
+        "name": "Verification",
+        "description": "Sources, Evidence आणि तथ्यांची पडताळणी करायला सांगा."
+      },
+      {
+        "step": 6,
+        "name": "Output",
+        "description": "माहिती कोणत्या Format मध्ये पाहिजे ते स्पष्ट सांगा."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "title": "Example 1 – Grok AI Live Research",
+      "content": "Search X and the web for the 10 biggest AI developments from the last 24 hours. Explain what happened, why it matters, provide original sources, and clearly separate confirmed facts from speculation."
+    },
+    {
+      "title": "Example 2 – AI Content Research",
+      "content": "Find current discussions about AI jobs and productivity in India. Identify 20 high-interest topics and convert the best 5 into Marathi Instagram Reel ideas. Include a hook, 45-second script and CTA. Provide sources and verify important claims."
+    },
+    {
+      "title": "Example 3 – Business Opportunity Research",
+      "content": "Act as a business research expert. Find what Indian small business owners are currently discussing about AI adoption. Identify their major problems, business opportunities, customer needs and practical AI solutions. Include sources and evidence."
+    },
+    {
+      "title": "Example 4 – Image Generation",
+      "content": "Create a cinematic image of an Indian entrepreneur inside a futuristic AI office in Mumbai. Premium commercial photography, realistic details, dramatic lighting, professional environment and high-quality composition."
+    },
+    {
+      "title": "Example 5 – Video Generation",
+      "content": "Create a short cinematic video using the generated image. Show an Indian entrepreneur walking inside a futuristic AI office, with smooth camera movement, realistic lighting and premium commercial style."
+    },
+    {
+      "title": "Example 6 – Website Creation",
+      "content": "Create a modern premium one-page website for my Fat Loss Studio business. We offer workout programs and one-on-one coaching for mothers, busy professionals and men over 40. Include Home, About, Services, Pricing, Testimonials and Book a Free Call sections. Use a motivational and high-energy design."
+    },
+    {
+      "title": "Example 7 – AI Comparison",
+      "content": "Research the latest developments in AI for the selected topic. Give the same task to Grok, ChatGPT and Gemini. Compare freshness, source quality, research depth, clarity and usefulness. Explain which tool is best for this task."
+    }
+  ],
+  "questions": [
+    {
+      "id": "AI-017-Q01",
+      "question": "Grok AI म्हणजे काय?",
+      "answer": "Grok AI हे xAI कंपनीने विकसित केलेले Artificial Intelligence Assistant आहे. याचा उपयोग प्रश्नांची उत्तरे मिळवणे, Research, Web Search, Coding, Image Generation, Video Generation आणि Content Creation यासाठी करता येतो.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-017-Q02",
+      "question": "Grok AI कोणत्या कंपनीने तयार केले आहे?",
+      "answer": "Grok AI हे xAI कंपनीने तयार केले आहे. Elon Musk यांनी 2023 मध्ये xAI ची स्थापना केली. Grok हा xAI चा AI Assistant आहे.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-017-Q03",
+      "question": "xAI आणि Grok यांचा काय संबंध आहे?",
+      "answer": "xAI ही Artificial Intelligence कंपनी आहे आणि Grok हे त्या कंपनीचे AI Product आहे. Grok च्या माध्यमातून वापरकर्ते AI सोबत संवाद साधू शकतात आणि विविध कामे करू शकतात.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-017-Q04",
+      "question": "Grok AI ची सर्वात मोठी खासियत कोणती आहे?",
+      "answer": "Grok ची महत्त्वाची खासियत म्हणजे Live Web Search आणि X (Twitter) वरील सार्वजनिक Posts आणि Discussions शोधण्याची क्षमता. त्यामुळे Current Events, Trending Topics आणि नवीन घडामोडी शोधण्यासाठी त्याचा उपयोग होतो.",
+      "marks": 3,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-017-Q05",
+      "question": "Grok AI कोणकोणती कामे करू शकतो?",
+      "answer": "Grok AI खालील कामे करू शकतो:\\n1. सामान्य प्रश्नांची उत्तरे.\\n2. Web Search आणि Live Research.\\n3. X Trending Topics शोधणे.\\n4. Content Writing.\\n5. Coding आणि Debugging.\\n6. Image Generation.\\n7. Video Generation.\\n8. Documents आणि PDF Analysis.\\n9. Voice Conversation.\\n10. Website आणि App Development मध्ये मदत.",
+      "marks": 3,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-017-Q06",
+      "question": "ChatGPT, Gemini आणि Grok यांच्यामध्ये काय फरक आहे?",
+      "answer": "प्रत्येक AI ची स्वतःची ताकद आहे.\\n\\nChatGPT: Writing, Analysis, Coding, Problem Solving आणि विविध कामांसाठी उपयोगी.\\n\\nGemini: Google Ecosystem, Google Workspace आणि Multimodal कामांसाठी उपयोगी.\\n\\nGrok: Live Web Search, X Discussions, Current Trends आणि Real-time Research साठी उपयोगी.\\n\\nकोणता AI सर्वोत्तम आहे हे आपल्या कामाच्या प्रकारावर अवलंबून असते.",
+      "marks": 4,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-017-Q07",
+      "question": "Grok AI मध्ये X (Twitter) चा काय उपयोग आहे?",
+      "answer": "Grok सार्वजनिक X Posts आणि Discussions शोधण्यास मदत करतो. कोणता विषय Trending आहे, लोक कोणत्या विषयावर चर्चा करत आहेत आणि नवीन घडामोडी काय आहेत हे समजण्यासाठी त्याचा उपयोग होतो.",
+      "marks": 3,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-017-Q08",
+      "question": "Live Web Search म्हणजे काय?",
+      "answer": "Live Web Search म्हणजे इंटरनेटवरील उपलब्ध नवीन माहिती शोधणे. यामुळे जुन्या Training Data वर अवलंबून न राहता नवीन बातम्या, अपडेट्स आणि माहिती शोधता येते. मात्र प्रत्येक माहितीची तारीख आणि Source तपासणे आवश्यक आहे.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-017-Q09",
+      "question": "Grok AI चा उपयोग AI Industry मधील नवीन घडामोडी शोधण्यासाठी कसा करायचा?",
+      "answer": "Grok मध्ये Search आणि Web Research वापरून मागील 24 तासांमधील किंवा 7 दिवसांमधील AI News शोधता येतात. त्यात नवीन AI Models, Product Launches, Funding आणि Technology Updates शोधता येतात.",
+      "marks": 3,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-017-Q10",
+      "question": "Grok AI चा उपयोग Instagram Reels साठी कसा करता येतो?",
+      "answer": "सर्वप्रथम Grok च्या मदतीने Trending Topics शोधायचे. त्यानंतर त्यातील लोकप्रिय विषय निवडून Reel Ideas, आकर्षक Hook, 45 सेकंदांची Script आणि शेवटी CTA तयार करून घ्यायचा.",
+      "marks": 3,
+      "difficulty": "Medium",
+      "steps": [
+        "Current Discussions शोधा.",
+        "20 लोकप्रिय Topics मिळवा.",
+        "त्यातील 5 Topics निवडा.",
+        "प्रत्येकासाठी Hook तयार करा.",
+        "45 सेकंदांची Script लिहा.",
+        "CTA तयार करा.",
+        "माहितीचे Sources तपासा."
+      ]
+    },
+    {
+      "id": "AI-017-Q11",
+      "question": "Business Opportunity Research म्हणजे काय?",
+      "answer": "Business Opportunity Research म्हणजे बाजारात ग्राहकांना कोणत्या समस्या आहेत, व्यवसाय मालकांना कोणत्या अडचणी येतात आणि कोणत्या नवीन व्यवसायाच्या संधी उपलब्ध आहेत याचा अभ्यास करणे. Grok च्या मदतीने सार्वजनिक Discussions आणि Web Sources तपासता येतात.",
+      "marks": 3,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-017-Q12",
+      "question": "Grok AI मध्ये Search आणि Deep Research यांच्यामध्ये काय फरक आहे?",
+      "answer": "Search चा उपयोग एखाद्या प्रश्नाचे पटकन उत्तर किंवा नवीन माहिती शोधण्यासाठी होतो. Deep Research चा उपयोग अनेक Sources तपासून, तुलना करून आणि पुराव्यांसह सविस्तर Report तयार करण्यासाठी होतो. उपलब्ध Features आणि Limits प्लॅननुसार बदलू शकतात.",
+      "marks": 3,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-017-Q13",
+      "question": "Grok AI मध्ये Image Generation कसे करता येते?",
+      "answer": "Grok मधील Imagine Feature वापरून Text Prompt किंवा Reference Image च्या मदतीने नवीन Images तयार करता येतात. उदाहरणार्थ, एखाद्या Business साठी Premium Advertisement Image तयार करता येते.",
+      "marks": 3,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-017-Q14",
+      "question": "Grok AI मध्ये Video Generation कसे करता येते?",
+      "answer": "Grok Imagine च्या Video Generation Feature मध्ये Text Prompt किंवा उपलब्ध Reference Image वापरून Short Video तयार करता येतो. योग्य Scene, Camera Movement, Lighting आणि Video Style Prompt मध्ये स्पष्ट लिहावे.",
+      "marks": 3,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-017-Q15",
+      "question": "Grok AI वापरून Website तयार करता येते का?",
+      "answer": "होय. Grok च्या उपलब्ध Coding आणि Agentic Capabilities च्या मदतीने Website तयार करण्यासाठी Code, Layout आणि Design तयार करता येतात. काही उपलब्ध Workflows मध्ये Project तयार करणे आणि Website Preview करणे शक्य असते. मात्र प्रत्येक Account मध्ये एकसारखी सुविधा असेलच असे नाही.",
+      "marks": 3,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-017-Q16",
+      "question": "Website तयार करण्यासाठी Grok ला कोणती माहिती द्यावी लागते?",
+      "answer": "Website तयार करण्यासाठी Business Name, Business Services, Target Audience, Design Style, आवश्यक Pages, Branding आणि Call To Action यांची माहिती द्यावी लागते.",
+      "marks": 3,
+      "difficulty": "Medium",
+      "steps": [
+        "Business Name सांगा.",
+        "तुम्ही कोणत्या Services देता ते सांगा.",
+        "Target Audience निश्चित करा.",
+        "Website चा Design आणि Tone सांगा.",
+        "कोणते Pages पाहिजेत ते सांगा.",
+        "CTA म्हणजे ग्राहकाने काय Action घ्यावे ते सांगा."
+      ]
+    },
+    {
+      "id": "AI-017-Q17",
+      "question": "Grok AI मोफत वापरता येतो का?",
+      "answer": "होय. Grok वापरण्यासाठी Free Access उपलब्ध आहे. Paid Plans मध्ये अधिक Usage Limits किंवा अतिरिक्त Features मिळू शकतात. Free आणि Paid सुविधांमध्ये तसेच किंमतींमध्ये वेळोवेळी बदल होऊ शकतो. त्यामुळे Subscription घेण्यापूर्वी अधिकृत Website तपासावी.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-017-Q18",
+      "question": "AI चे Paid Subscription कधी घ्यावे?",
+      "answer": "जेव्हा आपले काम नियमित आणि मोठ्या प्रमाणात AI वर अवलंबून असते, Free Usage Limits अपुरे पडतात किंवा Paid Features मुळे वेळ आणि मेहनत वाचते, तेव्हा Subscription घेण्याचा विचार करावा. आधी Free Version वापरून पाहणे योग्य आहे.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-017-Q19",
+      "question": "AI Output Verification म्हणजे काय?",
+      "answer": "AI ने दिलेली माहिती खरी आणि योग्य आहे की नाही हे तपासण्याच्या प्रक्रियेला AI Output Verification म्हणतात. यासाठी Original Sources, अधिकृत Websites, तारीख, पुरावे आणि इतर AI Tools मधील उत्तरे तपासावीत.",
+      "marks": 3,
+      "difficulty": "Medium",
+      "steps": [
+        "AI ने दिलेली माहिती वाचा.",
+        "त्यातील महत्त्वाचे दावे वेगळे करा.",
+        "Original Sources तपासा.",
+        "वेगवेगळ्या Sources मधून माहिती पडताळा.",
+        "जुन्या आणि नवीन माहितीतील फरक तपासा.",
+        "त्यानंतरच अंतिम निर्णय घ्या."
+      ]
+    },
+    {
+      "id": "AI-017-Q20",
+      "question": "महत्त्वाच्या निर्णयासाठी एका AI वर अवलंबून का राहू नये?",
+      "answer": "प्रत्येक AI वेगवेगळ्या प्रकारची माहिती आणि उत्तरे देऊ शकतो. त्यामुळे Business, Career, Finance किंवा इतर महत्त्वाचे निर्णय घेताना ChatGPT, Gemini, Grok आणि विश्वासार्ह Primary Sources यांच्या मदतीने माहिती पडताळावी.",
+      "marks": 3,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-017-Q21",
+      "question": "Grok AI चा उपयोग Coding साठी कसा होतो?",
+      "answer": "Grok च्या मदतीने HTML, CSS, JavaScript आणि इतर Programming Languages मध्ये Code तयार करणे, Code समजावून घेणे, Errors शोधणे आणि Debugging करणे शक्य आहे. तयार केलेला Code स्वतः Test करणे आवश्यक आहे.",
+      "marks": 3,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-017-Q22",
+      "question": "Grok AI मध्ये Voice Conversation म्हणजे काय?",
+      "answer": "Voice Conversation म्हणजे AI सोबत बोलून संवाद साधणे. वापरकर्ता आवाजाने प्रश्न विचारू शकतो आणि उपलब्ध Voice Mode नुसार Grok आवाजात उत्तर देऊ शकतो.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-017-Q23",
+      "question": "Grok AI वापरताना कोणत्या गोष्टींची काळजी घ्यावी?",
+      "answer": "Grok ने दिलेली प्रत्येक माहिती खरी असेलच असे नाही. त्यामुळे News, Statistics, Business आणि इतर महत्त्वाच्या माहितीची पडताळणी करावी. Personal Passwords, Bank Details आणि गोपनीय माहिती Prompt मध्ये देऊ नये. Image आणि Video तयार करताना Copyright, Privacy आणि व्यक्तींच्या संमतीचा आदर करावा.",
+      "marks": 3,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-017-Q24",
+      "question": "AI Mastery चा सर्वात महत्त्वाचा नियम कोणता आहे?",
+      "answer": "एका AI Tool वर अवलंबून राहू नका. आपले काम समजून घ्या, योग्य AI Tool निवडा, Prompt योग्य प्रकारे लिहा आणि मिळालेल्या माहितीची पडताळणी करा. फक्त Tool शिकण्यापेक्षा संपूर्ण Workflow शिकणे महत्त्वाचे आहे.",
+      "marks": 3,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-017-Q25",
+      "question": "या क्लासमध्ये दिलेला Practical Homework कोणता आहे?",
+      "answer": "एक Current Research Topic निवडा आणि त्याच Prompt चा वापर ChatGPT, Gemini आणि Grok या तिन्ही AI मध्ये करा. त्यांची उत्तरे वाचा आणि तुलना करा.",
+      "marks": 4,
+      "difficulty": "Medium",
+      "steps": [
+        "एक Current Topic निवडा.",
+        "एकच Prompt तयार करा.",
+        "तो ChatGPT मध्ये टाका.",
+        "तोच Prompt Gemini मध्ये टाका.",
+        "तोच Prompt Grok मध्ये टाका.",
+        "तिन्ही AI चे Screenshots सेव्ह करा.",
+        "Freshness, Citations, Depth, Clarity आणि Usefulness यांची तुलना करा.",
+        "आपल्या कामासाठी कोणता AI चांगला आहे हे 5 ओळींमध्ये लिहा."
+      ]
+    }
+  ],
+  "learningOutcomes": [
+    "Grok AI आणि xAI यांची ओळख होईल.",
+    "ChatGPT, Gemini आणि Grok यांच्यातील फरक समजेल.",
+    "Live Web Search आणि X Research करता येईल.",
+    "AI Trending Topics शोधता येतील.",
+    "Instagram Reels साठी Research आणि Scripts तयार करता येतील.",
+    "Business Opportunities शोधता येतील.",
+    "AI Image आणि Video Generation करता येईल.",
+    "AI च्या मदतीने Website तयार करण्याची प्रक्रिया समजेल.",
+    "AI Output Verification करता येईल.",
+    "कामानुसार योग्य AI Tool निवडता येईल."
+  ],
+  "practicalTask": {
+    "title": "ChatGPT vs Gemini vs Grok – Practical Comparison",
+    "description": "एकाच विषयावर तिन्ही AI Tools कडून उत्तर मिळवून त्यांची तुलना करा.",
+    "tasks": [
+      "AI मधील नवीन घडामोडी हा Research Topic निवडा.",
+      "एक समान Prompt तयार करा.",
+      "ChatGPT, Gemini आणि Grok मध्ये तोच Prompt वापरा.",
+      "प्रत्येक AI च्या उत्तराचा Screenshot घ्या.",
+      "Freshness तपासा.",
+      "Citations आणि Sources तपासा.",
+      "Research Depth तपासा.",
+      "Answer Clarity तपासा.",
+      "Usefulness तपासा.",
+      "तुमच्यासाठी सर्वोत्तम AI कोणता ते 5 ओळींमध्ये लिहा."
+    ],
+    "submission": "तीन Screenshots आणि पाच ओळींचे Comparison Notes."
+  },
+  "certificateUrl": "",
+  "status": "active",
+  "mark": "NEW",
+  "color": "#8B5CF6",
+  "schemaVersion": "1.0.0",
+  "contentVersion": "1.0.0",
+  "createdAt": "2026-12-05T00:00:00.000Z",
+  "updatedAt": "2026-12-05T00:00:00.000Z",
+  "updateHistory": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-05",
+      "changes": "Initial Grok AI Masterclass notes created with 25 Q&A, practical prompts, comparisons, learning outcomes and homework. ID assigned as AI-017 because AI-010 was already used by NotebookLM."
+    }
+  ]
+}
