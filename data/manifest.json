@@ -230,6 +230,21 @@
       "status": "published",
       "mark": "🌐",
       "color": "#6366F1"
+    },
+    {
+      "id": "AI-017",
+      "name": "Grok AI",
+      "slug": "grok-ai",
+      "category": "LLM Platforms",
+      "classTitle": "Grok AI Mastery – Elon Musk यांचे AI Platform वापरून Live Research, Trending Content, Image, Video आणि Website Creation",
+      "lectureNumber": 10,
+      "lectureDate": "2026-12-05",
+      "questionCount": 25,
+      "officialUrl": "https://grok.com/",
+      "file": "data/tools/grok-ai.json",
+      "status": "active",
+      "mark": "NEW",
+      "color": "#8B5CF6"
     }
   ]
 }
