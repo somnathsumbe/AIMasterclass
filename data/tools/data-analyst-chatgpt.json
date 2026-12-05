@@ -4,7 +4,7 @@
   "category": "Data Analytics",
   "classTitle": "Data Analyst using ChatGPT",
   "lectureNumber": 11,
-  "lectureDate": "2026-12-02",
+  "lectureDate": "2026-10-18",
   "officialUrl": "https://chatgpt.com/",
   "description": "या क्लासमध्ये ChatGPT चा वापर करून Data Analyst म्हणून काम कसे करायचे हे शिकणार आहोत. Mock Data तयार करणे, CSV आणि Excel Data समजून घेणे, Data Cleaning, Sorting, Filtering, Data Analysis, Charts, KPI आणि Power BI Style Dashboard तयार करणे यांचा अभ्यास करणार आहोत.",
   "usage": "Data Analyst म्हणजे उपलब्ध डेटाचा अभ्यास करून त्यामधून महत्त्वाची माहिती आणि निष्कर्ष शोधणारी व्यक्ती. ChatGPT च्या मदतीने आपण सरावासाठी काल्पनिक Mock Data तयार करू शकतो, CSV किंवा Excel फाइल समजून घेऊ शकतो, Data Cleaning, Sorting, Filtering, गणना, Charts आणि Dashboard तयार करू शकतो. Data Cleaning मध्ये Duplicate Records, Missing Values, चुकीचे Date Format, चुकीची Spelling आणि Inconsistent Categories दुरुस्त करतात. Sorting म्हणजे डेटाची क्रमाने मांडणी; Filtering म्हणजे आवश्यक नोंदी निवडणे. Business Insights म्हणजे डेटावरून व्यवसायासाठी उपयोगी निष्कर्ष शोधणे.\n\nप्रात्यक्षिक उदाहरणे:\n1. 500 Synthetic E-commerce Records तयार करून त्यांचे CSV/Excel मध्ये Analysis करणे.\n2. Revenue Descending Order मध्ये Sort करून Top 10 Products शोधणे.\n3. Facebook Ads, Google Ads आणि इतर Lead Sources ची Leads, Orders, Spend आणि Revenue नुसार तुलना करणे.\n4. Total Revenue, Orders, Conversion Rate, AOV, Monthly Sales आणि Top Products यांचा Power BI Style Dashboard तयार करणे.",
