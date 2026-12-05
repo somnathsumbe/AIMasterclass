@@ -1,0 +1,164 @@
+{
+  "id": "AI-015",
+  "toolName": "HeyGen AI",
+  "category": "AI Video Creation",
+  "classTitle": "HeyGen AI वापरून पहिला AI Avatar Video कसा बनवायचा?",
+  "lectureNumber": 8,
+  "lectureDate": "2026-12-05",
+  "officialUrl": "https://www.heygen.com/",
+  "language": "Marathi",
+  "format": "Question and Answer",
+  "description": "या लेक्चरमध्ये ChatGPT च्या मदतीने व्हिडिओसाठी स्क्रिप्ट तयार करणे, HeyGen साठी योग्य Prompt बनवणे, HeyGen मध्ये Avatar निवडणे, स्क्रिप्ट टाकणे, Voice आणि भाषा सेट करणे, व्हिडिओ तयार करणे आणि Export करणे या सर्व गोष्टी प्रात्यक्षिक पद्धतीने शिकणार आहोत.",
+  "usage": "ChatGPT आणि HeyGen च्या मदतीने कॅमेऱ्यासमोर न येता AI Avatar Video तयार करणे. Educational, Business, Marketing, YouTube, Instagram Reels आणि Social Media साठी व्यावसायिक व्हिडिओ बनवणे.",
+  "questions": [
+    {
+      "id": "AI-015-Q01",
+      "question": "1. HeyGen AI म्हणजे काय आणि त्याचा उपयोग कशासाठी केला जातो?",
+      "answer": "HeyGen हे AI Video Creation Tool आहे. याच्या मदतीने आपण स्वतः कॅमेऱ्यासमोर न येता AI Avatar वापरून व्हिडिओ तयार करू शकतो.\n\nHeyGen मध्ये आपण:\n1. AI Avatar निवडू शकतो.\n2. स्वतःचा फोटो किंवा उपलब्ध Avatar वापरू शकतो.\n3. आपली स्क्रिप्ट टाकू शकतो.\n4. AI Voice वापरून बोलणारा व्हिडिओ तयार करू शकतो.\n5. वेगवेगळ्या भाषांमध्ये व्हिडिओ तयार करू शकतो.\n6. Educational, Business, Marketing आणि YouTube व्हिडिओ बनवू शकतो.\n\nउदाहरण: आपल्याला छत्रपती संभाजी महाराजांवर माहितीपूर्ण व्हिडिओ बनवायचा असेल, तर आपण स्क्रिप्ट तयार करून HeyGen मध्ये Avatar च्या माध्यमातून ती सादर करू शकतो.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-015-Q02",
+      "question": "2. HeyGen मध्ये व्हिडिओ बनवण्यापूर्वी कोणती तयारी करावी?",
+      "answer": "HeyGen मध्ये जाण्यापूर्वी ChatGPT च्या मदतीने व्हिडिओची स्क्रिप्ट तयार करणे महत्त्वाचे आहे.\n\nसर्वप्रथम खालील गोष्टी निश्चित करा:\n1. व्हिडिओचा विषय काय आहे?\n2. व्हिडिओ किती मिनिटांचा असावा?\n3. व्हिडिओ कोणत्या प्रेक्षकांसाठी आहे?\n4. व्हिडिओची भाषा कोणती असावी?\n5. व्हिडिओचा उद्देश काय आहे?\n6. व्हिडिओसाठी कोणता Avatar आणि Voice वापरायचा आहे?\n\nउदाहरण: AI म्हणजे काय? या विषयावर 1 मिनिटाचा मराठी माहितीपूर्ण व्हिडिओ बनवायचा आहे.\n\nत्यानंतर ChatGPT मध्ये स्क्रिप्ट तयार करून घ्यायची.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-015-Q03",
+      "question": "3. ChatGPT च्या मदतीने व्हिडिओची स्क्रिप्ट कशी तयार करायची?",
+      "answer": "ChatGPT मध्ये आपल्याला व्हिडिओचा विषय सांगायचा आणि त्यानुसार स्क्रिप्ट तयार करून घ्यायची.\n\nस्क्रिप्ट तयार करताना खालील गोष्टी लक्षात ठेवा:\n1. सुरुवातीला आकर्षक Hook असावा.\n2. विषयाची सोप्या भाषेत माहिती असावी.\n3. वाक्ये छोटी आणि स्पष्ट असावीत.\n4. बोलताना नैसर्गिक वाटेल अशी भाषा असावी.\n5. शेवटी योग्य Conclusion असावा.\n\nउदाहरणार्थ ChatGPT Prompt:\n\n'Act as a professional Marathi video script writer. मला AI म्हणजे काय या विषयावर 1 मिनिटाची स्क्रिप्ट तयार करून द्या. सुरुवातीला आकर्षक Hook असावा. भाषा सोपी, नैसर्गिक आणि माहितीपूर्ण असावी. स्क्रिप्ट अशी लिहा की AI Avatar ती सहज बोलू शकेल.'\n\nChatGPT आपल्याला तयार स्क्रिप्ट देईल. ती तपासून आवश्यक बदल करावेत.",
+      "marks": 3,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-015-Q04",
+      "question": "4. HeyGen साठी ChatGPT कडून योग्य Prompt कसा तयार करून घ्यायचा?",
+      "answer": "फक्त स्क्रिप्ट तयार करणे पुरेसे नाही. ती HeyGen मध्ये व्हिडिओ बनवण्यासाठी योग्य स्वरूपात तयार करून घेणेही महत्त्वाचे आहे.\n\nChatGPT ला स्पष्ट सूचना द्यायच्या की ही स्क्रिप्ट HeyGen AI Avatar Video साठी तयार कर.\n\nCopy-Paste Prompt:\n\n'Act as a professional HeyGen AI video creation expert. Convert my Marathi script into a HeyGen-ready video script. Divide the script into short, natural speaking paragraphs. Add suitable scene suggestions, facial expressions, speaking tone and background suggestions. Keep the original meaning unchanged. Make it suitable for a professional AI Avatar video.'\n\nयामुळे आपल्याला स्क्रिप्टसोबत Scene Suggestions, Voice Tone आणि Presentation Suggestions मिळतील.\n\nमहत्त्वाचे: HeyGen मध्ये वापरायची स्क्रिप्ट आणि ChatGPT कडून मिळालेल्या Scene Suggestions वेगळे ठेवावेत. आवश्यक बोलण्याचा मजकूरच Avatar च्या Script Box मध्ये टाकावा.",
+      "marks": 3,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-015-Q05",
+      "question": "5. HeyGen वेबसाइट कशी Open करायची आणि Account कसे तयार करायचे?",
+      "answer": "HeyGen वापरण्यासाठी खालील प्रक्रिया करा:\n\n1. Browser Open करा.\n2. https://www.heygen.com/ या वेबसाइटला भेट द्या.\n3. Sign Up किंवा Get Started वर क्लिक करा.\n4. Google Account किंवा Email च्या मदतीने Register करा.\n5. आवश्यक माहिती भरून Account तयार करा.\n6. Login केल्यानंतर HeyGen चे Dashboard दिसेल.\n\nDashboard मध्ये आपल्याला व्हिडिओ तयार करण्यासाठी विविध पर्याय दिसतील.\n\nटीप: HeyGen चे Dashboard आणि उपलब्ध Features वेळेनुसार बदलू शकतात. काही Features साठी Paid Plan आवश्यक असू शकतो.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-015-Q06",
+      "question": "6. HeyGen मध्ये नवीन व्हिडिओ कसा Create करायचा?",
+      "answer": "HeyGen मध्ये Login केल्यानंतर नवीन व्हिडिओ तयार करण्यासाठी:\n\n1. Dashboard Open करा.\n2. Create Video या पर्यायावर क्लिक करा.\n3. उपलब्ध असल्यास AI Studio किंवा Video Creation पर्याय निवडा.\n4. Landscape किंवा Portrait Format निवडा.\n5. आवश्यकतेनुसार Video Template निवडा किंवा Blank Video पासून सुरुवात करा.\n6. पुढे Avatar आणि Scene सेट करण्यासाठी Editor Open होईल.\n\nVideo Format:\n- Landscape (16:9): YouTube आणि Presentation साठी.\n- Portrait (9:16): Instagram Reels, YouTube Shorts आणि WhatsApp Status साठी.\n- Square (1:1): Square Social Media Posts साठी.\n\nआपल्या व्हिडिओच्या उद्देशानुसार योग्य Format निवडावा.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-015-Q07",
+      "question": "7. HeyGen मध्ये AI Avatar कसा निवडायचा?",
+      "answer": "HeyGen च्या Video Editor मध्ये Avatar निवडण्याचा पर्याय उपलब्ध असतो.\n\nप्रक्रिया:\n1. Avatar पर्याय Open करा.\n2. उपलब्ध AI Avatars पाहा.\n3. आपल्या व्हिडिओच्या विषयाला योग्य Avatar निवडा.\n4. Avatar चे कपडे, दिसणे आणि Presentation Style तपासा.\n5. निवडलेला Avatar Scene मध्ये Add करा.\n6. Preview करून Avatar योग्य दिसतोय का ते तपासा.\n\nउदाहरण:\n- Educational Video साठी Professional Teacher Avatar.\n- Business Video साठी Corporate Avatar.\n- News Video साठी Presenter Avatar.\n- General Information साठी Friendly Avatar.\n\nयोग्य Avatar निवडल्यामुळे व्हिडिओ अधिक Professional दिसतो.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-015-Q08",
+      "question": "8. HeyGen मध्ये ChatGPT ने तयार केलेली Script कुठे Paste करायची?",
+      "answer": "हा व्हिडिओ तयार करण्यामधील सर्वात महत्त्वाचा भाग आहे.\n\nप्रक्रिया:\n1. HeyGen Video Editor Open करा.\n2. Scene मध्ये आपला Avatar निवडा.\n3. Script किंवा Text Input Box शोधा.\n4. ChatGPT मध्ये तयार केलेली स्क्रिप्ट Copy करा.\n5. HeyGen मधील Script Box मध्ये Paste करा.\n6. स्क्रिप्टमधील शब्द आणि विरामचिन्हे तपासा.\n7. आवश्यक असल्यास वाक्यांमध्ये योग्य Break द्या.\n\nमहत्त्वाचे: स्क्रिप्टमध्ये फक्त Avatar ने बोलायचा मजकूर ठेवा. Hook, Scene Direction किंवा Camera Direction या सूचना बोलल्या जाऊ नयेत, जोपर्यंत त्या बोलण्याच्या स्क्रिप्टचा भाग नाहीत.\n\nस्क्रिप्ट खूप मोठी असल्यास ती योग्य Scene किंवा Paragraph मध्ये विभागा.",
+      "marks": 3,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-015-Q09",
+      "question": "9. HeyGen मध्ये Voice आणि Language कशी निवडायची?",
+      "answer": "स्क्रिप्ट Paste केल्यानंतर Avatar साठी योग्य Voice निवडायचा असतो.\n\nप्रक्रिया:\n1. Voice किंवा Audio Settings Open करा.\n2. उपलब्ध Languages तपासा.\n3. Marathi भाषा उपलब्ध असल्यास ती निवडा.\n4. उपलब्ध Voice मधून योग्य आवाज निवडा.\n5. Male किंवा Female Voice आवश्यकतेनुसार निवडा.\n6. Voice Speed आणि अन्य उपलब्ध Settings तपासा.\n7. Preview करून आवाज ऐका.\n\nVoice निवडताना लक्षात ठेवा:\n- उच्चार स्पष्ट असावेत.\n- आवाज नैसर्गिक वाटावा.\n- बोलण्याचा वेग योग्य असावा.\n- व्हिडिओच्या विषयाला अनुरूप Tone असावा.\n\nटीप: प्रत्येक Voice मध्ये प्रत्येक भाषा उपलब्ध असेलच असे नाही. Marathi Voice उपलब्ध नसेल तर दुसरा योग्य पर्याय तपासा.",
+      "marks": 3,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-015-Q10",
+      "question": "10. HeyGen मध्ये Avatar चे Facial Expressions आणि Presentation कशी सुधारायची?",
+      "answer": "व्हिडिओमध्ये Avatar फक्त बोलणारा नसून तो नैसर्गिक पद्धतीने सादरीकरण करणारा दिसला पाहिजे.\n\nयासाठी उपलब्ध Settings नुसार:\n1. Avatar Motion निवडा.\n2. Speaking Style तपासा.\n3. उपलब्ध असल्यास Gestures आणि Expressions सेट करा.\n4. स्क्रिप्टनुसार योग्य बोलण्याचा Tone ठेवा.\n5. Avatar चे Lip Sync व्यवस्थित आहे का ते तपासा.\n\nउदाहरण:\n- शैक्षणिक विषयासाठी शांत आणि स्पष्ट आवाज.\n- प्रेरणादायी विषयासाठी उत्साही आवाज.\n- ऐतिहासिक विषयासाठी गंभीर आणि प्रभावी आवाज.\n\nयामुळे व्हिडिओ अधिक आकर्षक आणि विश्वासार्ह दिसतो.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-015-Q11",
+      "question": "11. HeyGen मध्ये Background आणि Scene कसे सेट करायचे?",
+      "answer": "व्हिडिओचा Background हा विषयानुसार निवडणे आवश्यक आहे.\n\nप्रक्रिया:\n1. Editor मधील Background पर्याय निवडा.\n2. उपलब्ध Background Templates पाहा.\n3. विषयाला योग्य Background निवडा.\n4. आवश्यक असल्यास स्वतःची Image Upload करा.\n5. Avatar ची Position आणि Size व्यवस्थित सेट करा.\n6. उपलब्ध असल्यास Text किंवा अन्य Visual Elements Add करा.\n\nउदाहरण:\n- Educational Video: Classroom Background.\n- Business Video: Office Background.\n- Technology Video: Modern Technology Background.\n- News Video: News Studio Background.\n\nBackground आणि Avatar यांच्यामध्ये योग्य संतुलन असावे. Background मुळे मुख्य Avatar कडे लक्ष विचलित होता कामा नये.",
+      "marks": 2,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-015-Q12",
+      "question": "12. HeyGen मध्ये एकापेक्षा जास्त Scene कसे तयार करायचे?",
+      "answer": "मोठा व्हिडिओ तयार करताना संपूर्ण स्क्रिप्ट एका Scene मध्ये न ठेवता वेगवेगळ्या Scenes मध्ये विभागणे अधिक चांगले.\n\nप्रक्रिया:\n1. पहिला Scene तयार करा.\n2. त्यामध्ये Avatar आणि Script Add करा.\n3. Add Scene किंवा उपलब्ध Scene Management पर्याय वापरा.\n4. दुसऱ्या Scene साठी नवीन Script Add करा.\n5. आवश्यकतेनुसार Background बदला.\n6. सर्व Scenes एकत्र Preview करा.\n\nउदाहरण:\nScene 1: आकर्षक सुरुवात आणि विषयाची ओळख.\nScene 2: मुख्य माहिती.\nScene 3: उदाहरण आणि स्पष्टीकरण.\nScene 4: Conclusion आणि Call to Action.\n\nयामुळे व्हिडिओ एकसुरी न वाटता व्यवस्थित आणि Professional दिसतो.",
+      "marks": 3,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-015-Q13",
+      "question": "13. HeyGen मध्ये व्हिडिओ Generate करण्यापूर्वी काय तपासायचे?",
+      "answer": "व्हिडिओ Generate करण्यापूर्वी संपूर्ण Preview पाहणे आवश्यक आहे.\n\nChecklist:\n1. Avatar योग्य निवडला आहे का?\n2. Script मध्ये Spelling Mistakes आहेत का?\n3. Voice योग्य आहे का?\n4. उच्चार स्पष्ट आहेत का?\n5. Lip Sync योग्य आहे का?\n6. Background योग्य आहे का?\n7. Scene व्यवस्थित आहेत का?\n8. Video Format योग्य आहे का?\n9. व्हिडिओचा आवाज आणि सादरीकरण चांगले आहे का?\n\nसर्व गोष्टी तपासल्यानंतर Generate किंवा Submit पर्यायावर क्लिक करा.\n\nHeyGen आपला व्हिडिओ Process करेल. Processing पूर्ण झाल्यानंतर तयार झालेला व्हिडिओ पाहता येईल.",
+      "marks": 3,
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI-015-Q14",
+      "question": "14. HeyGen मधून तयार झालेला व्हिडिओ Download आणि Share कसा करायचा?",
+      "answer": "व्हिडिओ Generate झाल्यानंतर त्याचे Final Preview तपासा.\n\nप्रक्रिया:\n1. तयार झालेला व्हिडिओ Open करा.\n2. संपूर्ण व्हिडिओ पाहा.\n3. आवाज आणि Avatar चे Expressions तपासा.\n4. आवश्यक असल्यास पुन्हा Edit करा.\n5. Download किंवा Export पर्याय निवडा.\n6. उपलब्ध Resolution आणि Format निवडा.\n7. व्हिडिओ Download करा.\n8. आवश्यकतेनुसार YouTube, Instagram किंवा WhatsApp वर Share करा.\n\nमहत्त्वाचे: Download करण्यापूर्वी व्हिडिओमध्ये चुका नाहीत याची खात्री करा. काही Export Options आणि उच्च Resolution साठी Paid Plan लागू शकतो.",
+      "marks": 2,
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI-015-Q15",
+      "question": "15. ChatGPT आणि HeyGen एकत्र वापरून Professional AI Video कसा तयार करायचा?",
+      "answer": "ChatGPT आणि HeyGen या दोन्ही Tools चा एकत्र वापर केल्यास कमी वेळेत चांगल्या दर्जाचे AI Videos तयार करता येतात.\n\nसंपूर्ण Workflow:\n\nSTEP 1: Topic निवडा.\nआपल्याला कोणत्या विषयावर व्हिडिओ बनवायचा आहे ते ठरवा.\n\nSTEP 2: ChatGPT मध्ये Script तयार करा.\nव्हिडिओच्या कालावधीनुसार आकर्षक स्क्रिप्ट तयार करून घ्या.\n\nSTEP 3: HeyGen साठी Prompt तयार करा.\nChatGPT कडून Script चे HeyGen-ready स्वरूप तयार करून घ्या.\n\nSTEP 4: HeyGen Open करा.\nवेबसाइटवर Login करून Create Video निवडा.\n\nSTEP 5: Avatar निवडा.\nआपल्या विषयाला अनुरूप AI Avatar निवडा.\n\nSTEP 6: Script Paste करा.\nChatGPT कडून तयार केलेली बोलण्याची स्क्रिप्ट HeyGen Script Box मध्ये टाका.\n\nSTEP 7: Voice आणि Background सेट करा.\nयोग्य Language, Voice, Background आणि Scene निवडा.\n\nSTEP 8: Preview करा.\nव्हिडिओ व्यवस्थित दिसतोय आणि ऐकू येतोय का ते तपासा.\n\nSTEP 9: Generate करा.\nGenerate Video वर क्लिक करून व्हिडिओ तयार करा.\n\nSTEP 10: Download आणि Share करा.\nFinal Video Download करून सोशल मीडियावर Publish करा.\n\nनिष्कर्ष:\nChatGPT आपल्याला स्क्रिप्ट आणि नियोजन तयार करण्यास मदत करते, तर HeyGen त्या स्क्रिप्टचे AI Avatar Video मध्ये रूपांतर करते. या दोन्हींच्या मदतीने आपण कॅमेऱ्यासमोर न येता Educational, Business, Marketing आणि Social Media Videos तयार करू शकतो.",
+      "marks": 5,
+      "difficulty": "Advanced"
+    }
+  ],
+  "practicalDemo": {
+    "title": "प्रात्यक्षिक – आपला पहिला HeyGen AI Avatar Video तयार करा",
+    "topic": "AI म्हणजे काय?",
+    "duration": "1 Minute",
+    "chatgptPrompt": "Act as a professional Marathi video script writer and HeyGen AI video expert. Create a 1-minute engaging Marathi video script on the topic 'AI म्हणजे काय?'. Start with a powerful hook, explain the topic in simple Marathi, use short natural sentences suitable for AI Avatar speech, and end with a strong conclusion. Also provide scene suggestions, avatar presentation style, voice tone, and background suggestions separately. Keep the actual speaking script separate from production instructions.",
+    "heygenInstructions": [
+      "HeyGen वेबसाइट Open करा आणि Login करा.",
+      "Create Video निवडा.",
+      "Landscape किंवा Portrait Format निवडा.",
+      "योग्य AI Avatar निवडा.",
+      "ChatGPT मधून मिळालेली बोलण्याची स्क्रिप्ट Copy करा.",
+      "HeyGen मधील Script Box मध्ये Paste करा.",
+      "योग्य Language आणि Voice निवडा.",
+      "Background आणि Scene व्यवस्थित सेट करा.",
+      "Preview करून सर्व गोष्टी तपासा.",
+      "Generate Video वर क्लिक करा.",
+      "व्हिडिओ तयार झाल्यानंतर Download करा."
+    ]
+  },
+  "importantNotes": [
+    "व्हिडिओची स्क्रिप्ट नेहमी ChatGPT मध्ये आधी तयार करा.",
+    "Avatar साठी छोटी आणि नैसर्गिक वाक्ये वापरा.",
+    "स्क्रिप्ट आणि Scene Instructions वेगवेगळ्या ठेवा.",
+    "व्हिडिओच्या उद्देशानुसार Avatar निवडा.",
+    "Generate करण्यापूर्वी Preview नक्की पाहा.",
+    "Free Plan मधील Credits आणि Export मर्यादा तपासा.",
+    "स्वतःचा किंवा इतरांचा फोटो वापरताना आवश्यक परवानगी घ्या."
+  ],
+  "learningOutcome": "या लेक्चरनंतर विद्यार्थी ChatGPT च्या मदतीने व्हिडिओ स्क्रिप्ट तयार करू शकतील, HeyGen साठी योग्य Prompt बनवू शकतील आणि HeyGen मध्ये AI Avatar निवडून स्वतःचा पहिला AI Video तयार करू शकतील.",
+  "certificateUrl": "",
+  "status": "active",
+  "mark": "H",
+  "color": "purple",
+  "schemaVersion": "1.0.0",
+  "contentVersion": "1.0.0",
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "updateHistory": [
+    {
+      "date": "2026-12-05",
+      "version": "1.0.0",
+      "changes": "Created HeyGen AI lesson with 15 Marathi questions and answers, practical demo, ChatGPT prompts, AI Avatar workflow, important notes and learning outcomes. Original supplied ID AI-008 was already assigned; registered as AI-015."
+    }
+  ]
+}
