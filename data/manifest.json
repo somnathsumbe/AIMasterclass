@@ -215,6 +215,21 @@
       "status": "active",
       "mark": "H",
       "color": "purple"
+    },
+    {
+      "id": "AI-016",
+      "name": "ChatGPT + Lovable AI",
+      "slug": "chatgpt-lovable-ai",
+      "category": "AI Website Development",
+      "classTitle": "ChatGPT आणि Lovable AI वापरून स्वतःची Professional Business Website कशी बनवायची?",
+      "lectureNumber": 9,
+      "lectureDate": "2026-12-05",
+      "questionCount": 30,
+      "officialUrl": "https://lovable.dev/",
+      "file": "data/tools/chatgpt-lovable-ai.json",
+      "status": "published",
+      "mark": "🌐",
+      "color": "#6366F1"
     }
   ]
 }
