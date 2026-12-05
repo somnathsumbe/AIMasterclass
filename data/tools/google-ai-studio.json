@@ -4,7 +4,7 @@
   "category": "AI App Development & Vibe Coding",
   "classTitle": "Google AI Studio – Application, Website आणि Games तयार करणे",
   "lectureNumber": 12,
-  "lectureDate": "2026-12-04",
+  "lectureDate": "2026-10-18",
   "officialUrl": "https://aistudio.google.com/",
   "description": "या Chapter मध्ये ChatGPT च्या मदतीने Detailed Master Prompt तयार करून Google AI Studio च्या Build Mode मध्ये Gemini वापरून Web Applications, Websites, Dashboards आणि Browser-based Games कसे तयार करायचे हे शिकणार आहोत. त्यासोबत Preview, Code Review, Testing, Debugging, API Security, Backend Integration आणि Deployment यांची मूलभूत प्रक्रिया समजून घेणार आहोत.",
   "usage": [
