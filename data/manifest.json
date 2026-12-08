@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-08",
   "description": "AI Masterclass tool manifest. Each tool is stored in an independent JSON file.",
   "tools": [
     {
@@ -245,6 +245,22 @@
       "status": "active",
       "mark": "NEW",
       "color": "#8B5CF6"
+    },
+    {
+      "id": "AI-018",
+      "name": "NotebookLM",
+      "slug": "notebooklm-part-2",
+      "category": "AI Research & Knowledge Assistant",
+      "classTitle": "NotebookLM Part 2 – Artificial Brain / Knowledge Brain तयार करणे",
+      "lectureNumber": 8,
+      "lectureDate": "2026-12-07",
+      "questionCount": 40,
+      "officialUrl": "https://notebooklm.google.com/",
+      "file": "data/tools/notebooklm-part-2.json",
+      "status": "active",
+      "mark": "N2",
+      "color": "teal",
+      "part": 2
     }
   ]
 }
