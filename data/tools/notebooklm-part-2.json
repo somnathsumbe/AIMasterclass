@@ -1,0 +1,448 @@
+{
+  "id": "AI-018",
+  "toolName": "NotebookLM",
+  "category": "AI Research & Knowledge Assistant",
+  "classTitle": "NotebookLM Part 2 – Artificial Brain / Knowledge Brain तयार करणे",
+  "lectureNumber": 8,
+  "lectureDate": "2026-12-07",
+  "officialUrl": "https://notebooklm.google.com/",
+  "description": "NotebookLM वापरून Artificial Brain / Knowledge Brain तयार करणे, PDF, Website आणि YouTube Sources मधून माहिती समजून घेणे, prompts, citations, Mind Map आणि Audio Overview वापरणे.",
+  "usage": "विषयानुसार Notebook तयार करा, विश्वसनीय Sources जोडा, RCTRO Prompt वापरा, उत्तरे आणि citations तपासा आणि ज्ञान अद्ययावत ठेवा. गोपनीय माहिती Upload करण्यापूर्वी परवानगी तपासा.",
+  "questions": [
+    {
+      "id": "Q-001",
+      "question": "Artificial Brain किंवा Knowledge Brain म्हणजे काय?",
+      "answer": "विषयाशी संबंधित पुस्तके, PDF, Website, YouTube Transcript आणि Documents एका Notebook मध्ये एकत्र करून तयार केलेली संदर्भाधारित ज्ञानव्यवस्था म्हणजे Knowledge Brain.",
+      "marks": 2,
+      "difficulty": "basic"
+    },
+    {
+      "id": "Q-002",
+      "question": "Knowledge Brain तयार करण्याचा उद्देश काय?",
+      "answer": "विखुरलेली माहिती एकत्र ठेवणे, पटकन शोधणे, वेगवेगळ्या Sources मधील संबंध समजणे आणि अभ्यास किंवा कामासाठी पुन्हा वापरता येणारे ज्ञान तयार करणे.",
+      "marks": 2,
+      "difficulty": "basic"
+    },
+    {
+      "id": "Q-003",
+      "question": "NotebookLM मध्ये कोणते Sources जोडता येतात?",
+      "answer": "समर्थित PDF, Documents, Website URLs, Public YouTube Videos चे उपलब्ध Transcript आणि इतर समर्थित Source प्रकार जोडता येतात. उपलब्धता वेळेनुसार बदलू शकते.",
+      "marks": 2,
+      "difficulty": "basic"
+    },
+    {
+      "id": "Q-004",
+      "question": "मोठ्या PDF चे Analysis कसे कराल?",
+      "answer": "PDF Source म्हणून जोडा. अध्यायनिहाय सारांश, महत्त्वाचे मुद्दे, आकडे, तारखा आणि निष्कर्ष विचारा. महत्त्वाचे दावे मूळ PDF मध्ये तपासा.",
+      "marks": 2,
+      "difficulty": "basic"
+    },
+    {
+      "id": "Q-005",
+      "question": "Government Tender चे Analysis कसे कराल?",
+      "answer": "Tender PDF, Corrigendum आणि Annexures जोडा. Eligibility, EMD, आवश्यक कागदपत्रे, Technical Criteria, Deadline आणि Payment Terms यांचा citations सह तक्ता मागा.",
+      "marks": 2,
+      "difficulty": "basic"
+    },
+    {
+      "id": "Q-006",
+      "question": "Office SOP म्हणजे काय?",
+      "answer": "SOP म्हणजे Standard Operating Procedure—काम करण्याची मान्यताप्राप्त टप्प्याटप्प्याची पद्धत. SOP Sources मुळे प्रक्रिया आणि जबाबदाऱ्या शोधणे सोपे होते.",
+      "marks": 2,
+      "difficulty": "basic"
+    },
+    {
+      "id": "Q-007",
+      "question": "Company Policies वापरताना काय काळजी घ्यावी?",
+      "answer": "अधिकृत आणि अद्ययावत Policy Documents वापरा. जुनी-नवी आवृत्ती वेगळी ठेवा आणि गोपनीय माहिती Upload करण्यापूर्वी संस्थेची परवानगी घ्या.",
+      "marks": 2,
+      "difficulty": "basic"
+    },
+    {
+      "id": "Q-008",
+      "question": "विद्यार्थ्यांसाठी Study Knowledge Brain कसा बनवाल?",
+      "answer": "विषयानुसार Notebook तयार करा. Textbook PDF, Notes आणि Syllabus जोडा. Chapter Summary, प्रश्नोत्तरे, Flashcards आणि Revision Plan मागा.",
+      "marks": 2,
+      "difficulty": "basic"
+    },
+    {
+      "id": "Q-009",
+      "question": "ChatGPT आणि NotebookLM एकत्र कसे वापराल?",
+      "answer": "ChatGPT कडून प्रश्न किंवा Prompt तयार करून घ्या; NotebookLM मध्ये तो वापरून स्वतःच्या Sources वर आधारित उत्तर मिळवा. citations मूळ कागदपत्रांत तपासा.",
+      "marks": 2,
+      "difficulty": "basic"
+    },
+    {
+      "id": "Q-010",
+      "question": "RCTRO Prompt Framework काय आहे?",
+      "answer": "Role, Context, Task, Requirements आणि Output या पाच भागांत Prompt तयार करण्याची पद्धत. यामुळे अपेक्षित काम आणि उत्तराचे स्वरूप स्पष्ट होते.",
+      "marks": 2,
+      "difficulty": "basic"
+    },
+    {
+      "id": "Q-011",
+      "question": "Prompt मध्ये Role कसा द्याल?",
+      "answer": "AI ने कोणत्या तज्ज्ञाच्या भूमिकेत काम करावे ते सांगा. उदा. 'तुम्ही सरकारी Tender चे अनुभवी Document Analyst आहात.'",
+      "marks": 5,
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "Q-012",
+      "question": "Prompt मध्ये Context का आवश्यक आहे?",
+      "answer": "Context मुळे AI ला विषय, उद्दिष्ट, वापरकर्ता आणि Sources समजतात. त्यामुळे उत्तर अधिक संबंधित होते.",
+      "marks": 5,
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "Q-013",
+      "question": "Task स्पष्ट कसे लिहाल?",
+      "answer": "एकावेळी नेमके काम द्या. उदा. 'जोडलेल्या SOP मधून Leave Approval प्रक्रिया क्रमवार समजावून सांगा.'",
+      "marks": 5,
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "Q-014",
+      "question": "Requirements म्हणजे काय?",
+      "answer": "उत्तरासाठीचे नियम—फक्त दिलेले Sources वापरणे, citations देणे, अंदाज न लावणे, माहिती नसल्यास तसे सांगणे इत्यादी.",
+      "marks": 5,
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "Q-015",
+      "question": "Output Format का सांगावा?",
+      "answer": "उत्तर तक्ता, Checklist, FAQ, Executive Summary किंवा Step-by-step स्वरूपात मागितल्यास ते वापरणे आणि पडताळणे सोपे होते.",
+      "marks": 5,
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "Q-016",
+      "question": "Audio Overview चा उपयोग काय?",
+      "answer": "Sources मधील माहितीचे संभाषणात्मक Audio स्वरूपात स्पष्टीकरण मिळू शकते. Revision साठी उपयोगी; महत्त्वाचे दावे मूळ Sources मध्ये तपासा.",
+      "marks": 5,
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "Q-017",
+      "question": "Video Overview कशासाठी?",
+      "answer": "उपलब्ध Video Overview सुविधा Sources मधील माहितीचे दृश्यात्मक स्पष्टीकरण तयार करण्यात मदत करते. तथ्ये मूळ Documents शी पडताळा.",
+      "marks": 5,
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "Q-018",
+      "question": "Mind Map म्हणजे काय?",
+      "answer": "मुख्य विषय आणि त्याचे उपविषय शाखांच्या स्वरूपात दाखवणारे Diagram म्हणजे Mind Map. मोठ्या विषयाची रचना समजण्यासाठी उपयोगी.",
+      "marks": 5,
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "Q-019",
+      "question": "Source Citations कसे तपासाल?",
+      "answer": "उत्तरातील citation उघडून संबंधित मूळ मजकूर वाचा. दावा Source मध्ये आहे का, संदर्भ पूर्ण आहे का आणि विरोधी माहिती आहे का ते तपासा.",
+      "marks": 5,
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "Q-020",
+      "question": "AI चे उत्तर चुकीचे असल्यास काय कराल?",
+      "answer": "प्रश्न अधिक नेमका करा, योग्य Source निवडा, citation तपासा आणि माहिती नसल्यास तसे स्पष्ट सांगण्याची सूचना द्या.",
+      "marks": 5,
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "Q-021",
+      "question": "YouTube Video Source कसा जोडाल?",
+      "answer": "समर्थित Public YouTube URL जोडा. Transcript उपलब्ध असल्यास त्यावर सारांश आणि प्रश्न विचारा. प्रत्येक Video चे Transcript उपलब्ध असेलच असे नाही.",
+      "marks": 5,
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "Q-022",
+      "question": "Website Source वापरताना मर्यादा कोणत्या?",
+      "answer": "Login मागणारी किंवा Dynamic Content असलेली सर्व माहिती मिळेलच असे नाही. Source जोडल्यावर उपलब्ध मजकूर तपासा.",
+      "marks": 5,
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "Q-023",
+      "question": "Swami Vivekananda यांचा Knowledge Brain कसा तयार कराल?",
+      "answer": "विश्वसनीय भाषणे, पुस्तके आणि अधिकृत संस्थांचे लेख जोडा. जीवनप्रवास, विचार आणि कार्य यांचे विभाग करा; उद्धरणांचा मूळ संदर्भ तपासा.",
+      "marks": 5,
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "Q-024",
+      "question": "Dr. Babasaheb Ambedkar यांचा Knowledge Brain कसा बनवाल?",
+      "answer": "मूळ लेखन, भाषणे, संविधान सभेतील अधिकृत नोंदी आणि विश्वासार्ह शैक्षणिक Sources वापरा. ऐतिहासिक दावे व उद्धरणे पडताळा.",
+      "marks": 5,
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "Q-025",
+      "question": "Dhirubhai Ambani यांचा Knowledge Brain कसा बनवाल?",
+      "answer": "विश्वसनीय चरित्रे, मुलाखती, कंपनी अहवाल आणि ऐतिहासिक लेख जोडा. उद्योजकता, नेतृत्व आणि व्यवसाय विस्तार यांचे विश्लेषण करा.",
+      "marks": 5,
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "Q-026",
+      "question": "अनेक Documents ची तुलना कशी कराल?",
+      "answer": "सर्व Documents Sources म्हणून जोडा. समान मुद्दे, फरक, विरोधाभास, तारीख आणि Source Reference असलेला Comparison Table मागा.",
+      "marks": 5,
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "Q-027",
+      "question": "Sources व्यवस्थित कसे Organize कराल?",
+      "answer": "विषयानुसार Notebook किंवा स्पष्ट Source Names वापरा. File Name मध्ये तारीख व Version ठेवा; Duplicate आणि जुने Documents वेगळे ओळखा.",
+      "marks": 5,
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "Q-028",
+      "question": "निवडक Sources वर प्रश्न विचारण्याचा फायदा काय?",
+      "answer": "उत्तराचा संदर्भ मर्यादित आणि अधिक संबंधित राहतो. सर्व Sources मधून उत्तर हवे असल्यास Prompt मध्ये स्पष्ट सांगा.",
+      "marks": 5,
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "Q-029",
+      "question": "जुनी आणि नवीन माहिती कशी हाताळाल?",
+      "answer": "प्रत्येक Source ची तारीख व Version नोंदवा. बदलांचा सारांश मागा आणि सध्याच्या नियमासाठी अधिकृत व लागू आवृत्ती तपासा.",
+      "marks": 5,
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "Q-030",
+      "question": "NotebookLM मधून FAQ कसे तयार कराल?",
+      "answer": "Sources मधील वारंवार विचारले जाणारे प्रश्न आणि उत्तरे citations सह मागा. माहिती नसल्यास अंदाजाने उत्तर देऊ नका असे सांगा.",
+      "marks": 5,
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "Q-031",
+      "question": "Business साठी Knowledge Brain चे उदाहरण द्या.",
+      "answer": "Product Catalogue, Pricing Policy, SOP आणि Customer FAQ एकत्र ठेवा. कर्मचारी संदर्भाधारित माहिती शोधू शकतात; किंमती व नियम अद्ययावत तपासा.",
+      "marks": 5,
+      "difficulty": "important"
+    },
+    {
+      "id": "Q-032",
+      "question": "Career Guidance साठी NotebookLM कसा वापराल?",
+      "answer": "विश्वसनीय Job Descriptions, Skill Frameworks आणि Resume जोडा. आवश्यक Skills व शिकण्यातील अंतर शोधा; सूचना प्रत्यक्ष Job Requirements शी पडताळा.",
+      "marks": 5,
+      "difficulty": "important"
+    },
+    {
+      "id": "Q-033",
+      "question": "Privacy आणि Data Security का महत्त्वाची?",
+      "answer": "Documents मध्ये वैयक्तिक किंवा कंपनीची गोपनीय माहिती असू शकते. Upload करण्यापूर्वी संस्थेची परवानगी, Privacy Settings आणि Data Handling तपासा.",
+      "marks": 5,
+      "difficulty": "important"
+    },
+    {
+      "id": "Q-034",
+      "question": "Copyright असलेले Documents वापरताना काय करावे?",
+      "answer": "वापरण्याचा अधिकार असलेले Sources वापरा. Copyright मजकूर विनापरवानगी वितरित किंवा मोठ्या प्रमाणात पुनरुत्पादित करू नका.",
+      "marks": 5,
+      "difficulty": "important"
+    },
+    {
+      "id": "Q-035",
+      "question": "Master Prompt कसा तयार कराल?",
+      "answer": "Role, Context, Task, Requirements आणि Output Format लिहा. Source-only उत्तर, citations आणि माहिती नसल्यास काय करायचे हे स्पष्ट करा.",
+      "marks": 5,
+      "difficulty": "important"
+    },
+    {
+      "id": "Q-036",
+      "question": "Actionable Summary कशी मागाल?",
+      "answer": "मुख्य निष्कर्ष, कृती, जबाबदार व्यक्ती, Deadline आणि Source Reference तक्त्यात द्या. माहिती उपलब्ध नसल्यास तसे नमूद करा.",
+      "marks": 5,
+      "difficulty": "important"
+    },
+    {
+      "id": "Q-037",
+      "question": "Knowledge Brain ची Practical Workflow कोणती?",
+      "answer": "उद्दिष्ट ठरवा → विश्वसनीय Sources जोडा → Notebook तयार करा → Prompt लिहा → Summary व FAQ बनवा → citations तपासा → Mind Map/Audio तयार करा → Sources अद्ययावत ठेवा.",
+      "marks": 5,
+      "difficulty": "important"
+    },
+    {
+      "id": "Q-038",
+      "question": "NotebookLM वापरताना कोणत्या चुका टाळाव्यात?",
+      "answer": "अविश्वसनीय Sources, अस्पष्ट Prompts, चुकीची Version, citation न तपासणे आणि गोपनीय माहिती विनापरवानगी Upload करणे टाळा.",
+      "marks": 5,
+      "difficulty": "important"
+    },
+    {
+      "id": "Q-039",
+      "question": "या धड्यानंतर कोणती कौशल्ये मिळतील?",
+      "answer": "Knowledge Brain तयार करणे, Sources जोडणे, RCTRO Prompt लिहिणे, Summary/FAQ/Mind Map बनवणे, citations तपासणे आणि माहिती सुरक्षितपणे वापरणे.",
+      "marks": 5,
+      "difficulty": "important"
+    },
+    {
+      "id": "Q-040",
+      "question": "Knowledge Brain ची गुणवत्ता कशी तपासाल?",
+      "answer": "Source Reliability, Coverage, Update Date, Citation Accuracy, विरोधाभास आणि प्रत्यक्ष उपयुक्तता तपासा. काही उत्तरे मूळ Documents मध्ये शोधून चाचणी घ्या.",
+      "marks": 5,
+      "difficulty": "important"
+    }
+  ],
+  "promptFramework": {
+    "name": "RCTRO",
+    "steps": [
+      {
+        "name": "Role",
+        "description": "AI ची भूमिका स्पष्ट करा."
+      },
+      {
+        "name": "Context",
+        "description": "विषय, उद्दिष्ट आणि Sources सांगा."
+      },
+      {
+        "name": "Task",
+        "description": "नेमके काम लिहा."
+      },
+      {
+        "name": "Requirements",
+        "description": "Rules, citations आणि मर्यादा द्या."
+      },
+      {
+        "name": "Output",
+        "description": "उत्तराचा अपेक्षित Format सांगा."
+      }
+    ]
+  },
+  "masterPromptTemplate": "तुम्ही [विषय] मधील अनुभवी Research Analyst आहात. Context: [उद्दिष्ट]. जोडलेल्या Sources चाच आधार घ्या. Task: [काम]. Requirements: प्रत्येक महत्त्वाच्या दाव्याला citation द्या; Source मध्ये माहिती नसल्यास तसे सांगा; अंदाज लावू नका; विरोधाभास वेगळे दाखवा. Output: [तक्ता/Checklist/FAQ/Summary] सोप्या मराठीत द्या.",
+  "individualPromptTemplates": [
+    {
+      "title": "PDF Analysis",
+      "prompt": "PDF चा विभागनिहाय सारांश, महत्त्वाचे मुद्दे आणि citations द्या."
+    },
+    {
+      "title": "Tender Analysis",
+      "prompt": "Eligibility, EMD, कागदपत्रे, अटी आणि Deadline यांचा citations सह तक्ता द्या."
+    },
+    {
+      "title": "Office SOP",
+      "prompt": "SOP मधील प्रक्रिया क्रमवार, जबाबदाऱ्या आणि approvals सह समजावून सांगा."
+    },
+    {
+      "title": "Student Study",
+      "prompt": "Chapter Notes, महत्त्वाच्या संज्ञा, प्रश्नोत्तरे आणि Revision Checklist तयार करा."
+    },
+    {
+      "title": "Biography Brain",
+      "prompt": "जीवनप्रवास, प्रमुख घटना, विचार आणि उद्धरणे Source citations सह द्या."
+    }
+  ],
+  "practicalExamples": [
+    {
+      "title": "Government Tender",
+      "sources": [
+        "Tender PDF",
+        "Corrigendum"
+      ],
+      "expectedOutput": "Eligibility आणि Conditions Table"
+    },
+    {
+      "title": "Office SOP",
+      "sources": [
+        "HR Policy",
+        "SOP"
+      ],
+      "expectedOutput": "Process Steps आणि FAQ"
+    },
+    {
+      "title": "Student Study",
+      "sources": [
+        "Textbook",
+        "Class Notes"
+      ],
+      "expectedOutput": "Chapter Notes आणि Quiz"
+    },
+    {
+      "title": "Swami Vivekananda",
+      "sources": [
+        "Books",
+        "Speeches"
+      ],
+      "expectedOutput": "विचार आणि जीवनप्रवास"
+    },
+    {
+      "title": "Business Brain",
+      "sources": [
+        "Catalogue",
+        "Pricing",
+        "SOP"
+      ],
+      "expectedOutput": "Business Knowledge Base"
+    }
+  ],
+  "knowledgeBrainWorkflow": [
+    "उद्दिष्ट निश्चित करा",
+    "विश्वसनीय Sources गोळा करा",
+    "Notebook तयार करा",
+    "Sources जोडा व व्यवस्थित नावे द्या",
+    "RCTRO Prompt तयार करा",
+    "Summary, FAQ आणि Mind Map तयार करा",
+    "Citations तपासा",
+    "नवीन माहितीने Sources अद्ययावत करा"
+  ],
+  "importantTechnicalNotes": [
+    "Features, Source Types आणि Upload Limits बदलू शकतात; अधिकृत Help तपासा.",
+    "YouTube Source साठी Public Video आणि उपलब्ध Transcript आवश्यक असू शकतो.",
+    "Citation उघडून मूळ मजकूर पडताळा.",
+    "जुने आणि नवीन Source Versions वेगळे ठेवा.",
+    "Confidential माहिती Upload करण्यापूर्वी संस्थेची परवानगी घ्या.",
+    "AI Output हा सहाय्यक संदर्भ आहे; अंतिम निर्णयासाठी अधिकृत कागदपत्रे तपासा."
+  ],
+  "learningOutcomes": [
+    "Knowledge Brain तयार करणे",
+    "PDF, Website आणि YouTube Sources वापरणे",
+    "RCTRO Prompt लिहिणे",
+    "Summary, FAQ आणि Mind Map बनवणे",
+    "Citations पडताळणे",
+    "Privacy आणि Copyright पाळणे"
+  ],
+  "practicalTask": {
+    "title": "Practical Homework",
+    "tasks": [
+      {
+        "title": "Dr. Babasaheb Ambedkar Knowledge Brain",
+        "instructions": "किमान 5 विश्वसनीय Sources जोडा. जीवनप्रवास, शिक्षण, सामाजिक कार्य आणि संविधाननिर्मितीवर Notebook तयार करा. 10 प्रश्न विचारून citations तपासा.",
+        "deliverables": [
+          "Sources ची यादी",
+          "10 प्रश्नोत्तरे",
+          "Summary किंवा Mind Map"
+        ]
+      },
+      {
+        "title": "Dhirubhai Ambani Knowledge Brain",
+        "instructions": "चरित्रे, मुलाखती आणि कंपनी अहवाल वापरून उद्योजकता, नेतृत्व आणि व्यवसाय विस्तार यांचे विश्लेषण करा.",
+        "deliverables": [
+          "Sources ची यादी",
+          "विषयवार Summary",
+          "5 निष्कर्ष आणि citations"
+        ]
+      }
+    ]
+  },
+  "updateHistory": [
+    {
+      "date": "2026-12-07",
+      "version": "1.0.0",
+      "changes": "NotebookLM Part 2 Knowledge Brain lesson added."
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "contentVersion": "1.0.0",
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
+  "certificateUrl": "",
+  "status": "active",
+  "mark": "N2",
+  "color": "teal"
+}
